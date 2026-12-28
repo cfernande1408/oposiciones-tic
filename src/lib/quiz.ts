@@ -8,7 +8,8 @@ export type Opcion = {
 export type Pregunta = {
   id: string;
   numero?: number;
-  tema?: number;
+  tema?: number; // programa del Ayto. de Madrid
+  gsi?: string; // programa GSI, p. ej. "I.8"
   origen?: string;
   verificada?: boolean;
   confianza?: 'alta' | 'media' | 'tribunal' | string;
@@ -24,6 +25,8 @@ export type Pregunta = {
 export type Banco = {
   id: string;
   titulo: string;
+  oficial: boolean; // examen real completo, se puede hacer entero
+  reservado: boolean; // guardado para el final: no entra en tests ni en simulacros
   preguntas: Pregunta[];
 };
 
@@ -38,9 +41,43 @@ export type Sesion = {
   limiteMs: number | null;
   fin: number | null;
   simulacro?: TipoSimulacro['id'];
+  titulo?: string;
 };
 
 export const LETRAS = ['a', 'b', 'c', 'd', 'e'];
+
+export const MINUTOS_EXAMEN_GSI = 100; // BOE-A-2026-24839, anexo IX
+
+// Examen oficial en su orden. Cada anulada se sustituye por la siguiente reserva (101 en adelante).
+export function montarExamenOficial(preguntas: Pregunta[]): Pregunta[] {
+  const orden = [...preguntas].sort((a, b) => (a.numero ?? 0) - (b.numero ?? 0));
+  const reservas = orden.filter((p) => (p.numero ?? 0) > 100 && !p.anulada);
+  return orden
+    .filter((p) => (p.numero ?? 0) <= 100)
+    .map((p) => (p.anulada ? reservas.shift() : p))
+    .filter((p): p is Pregunta => p != null);
+}
+
+// Resumen en texto para pegarlo en el chat del preparador.
+export function resumenTexto(s: Sesion, titulo: string, etiqueta: (p: Pregunta) => string): string {
+  const r = corregir(s);
+  const num = (x: number) => x.toLocaleString('es-ES', {maximumFractionDigits: 2});
+  const lineas = [
+    `RESULTADO: ${titulo}`,
+    `Fecha: ${new Date(s.fin ?? Date.now()).toLocaleDateString('es-ES')}. Tiempo: ${formatoTiempo((s.fin ?? Date.now()) - s.inicio)}`,
+    `Aciertos ${r.aciertos}, errores ${r.errores}, en blanco ${r.blancos}. Netas ${num(r.netas)} de ${r.puntuables}`,
+  ];
+  const mal = s.preguntas
+    .map((p, i) => ({p, i, m: s.respuestas[i]}))
+    .filter(({p, m}) => !p.anulada && (m == null || !p.opciones[m]?.correcta));
+  lineas.push('', mal.length ? 'Falladas y en blanco:' : 'Sin fallos.');
+  mal.forEach(({p, i, m}) =>
+    lineas.push(
+      `${i + 1}. [${p.id}] ${etiqueta(p)} | marqué ${m == null ? 'nada' : LETRAS[m]}, correcta ${LETRAS[indiceCorrecta(p)]}`,
+    ),
+  );
+  return lineas.join('\n');
+}
 
 // Programa Ayto. de Madrid: Grupo I = temas 1-14, Grupo II = 15-69.
 export type Grupo = 'I' | 'II';
@@ -73,9 +110,9 @@ export const SIMULACROS: TipoSimulacro[] = [
   {
     id: 'gsi',
     titulo: 'Simulacro GSI (AGE)',
-    descripcion: '100 preguntas de 4 opciones de los exámenes del INAP. 90 minutos.',
+    descripcion: '100 preguntas al azar de 4 opciones, sin las de exámenes reservados. 100 minutos.',
     total: 100,
-    minutos: 90,
+    minutos: MINUTOS_EXAMEN_GSI,
     opciones: 4,
     grupoI: null,
   },

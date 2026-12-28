@@ -1,9 +1,10 @@
 import React, {useCallback, useEffect, useMemo, useRef, useState} from 'react';
 import clsx from 'clsx';
 import {BANCOS} from '../../data/bancos';
-import {BLOQUES, TEMAS, TODOS_TEMAS, nombreTema} from '../../data/temas';
+import {PROGRAMAS, etiquetaTema, type Programa, type ProgramaId} from '../../data/programas';
 import {
   LETRAS,
+  MINUTOS_EXAMEN_GSI,
   anotar,
   SIMULACROS,
   barajar,
@@ -15,6 +16,8 @@ import {
   formatoTiempo,
   guardarStats,
   indiceCorrecta,
+  montarExamenOficial,
+  resumenTexto,
   type Modo,
   type Pregunta,
   type Sesion,
@@ -24,6 +27,9 @@ import ExplicacionGemini from './Gemini';
 import styles from './styles.module.css';
 
 const TODAS = BANCOS.flatMap((b) => b.preguntas);
+const LIBRES = BANCOS.filter((b) => !b.reservado);
+const K_PROGRAMA = 'opos:programa';
+const tieneTemas = (b: (typeof BANCOS)[number], prog: Programa) => b.preguntas.some((p) => prog.temaDe(p) != null);
 
 export default function Quiz(): React.ReactElement {
   const [stats, setStats] = useState<Stats>({});
@@ -66,18 +72,40 @@ function Configuracion({
   onEmpezar: (s: Sesion) => void;
   onBorrar: () => void;
 }) {
-  const [bancos, setBancos] = useState<string[]>(BANCOS.map((b) => b.id));
+  const [bancos, setBancos] = useState<string[]>(LIBRES.map((b) => b.id));
+  const [programaId, setProgramaId] = useState<ProgramaId>('gsi');
+  const programa = PROGRAMAS[programaId];
   // Temas marcados en el selector. Por defecto, todos; un enlace del plan puede traer otros.
-  const [temas, setTemas] = useState<number[]>(TODOS_TEMAS);
+  const [temas, setTemas] = useState<number[]>(PROGRAMAS.gsi.todos);
   const [desdeEnlace, setDesdeEnlace] = useState(false);
 
-  // Enlaces con el test ya configurado, p. ej. ?temas=9,10&modo=estudio&n=30
-  // Parámetros: temas, bancos, n, modo (estudio|examen), aleatorio (0|1), falladas (1), anuladas (1).
+  const cambiarPrograma = (id: ProgramaId) => {
+    setProgramaId(id);
+    setTemas(PROGRAMAS[id].todos);
+    try {
+      window.localStorage.setItem(K_PROGRAMA, id);
+    } catch {
+      /* almacenamiento no disponible */
+    }
+  };
+
+  // Enlaces con el test ya configurado, p. ej. ?temas=I.8&n=10 (GSI) o ?temas=9,10 (Madrid)
+  // Parámetros: programa (gsi|madrid), temas, bancos, n, modo (estudio|examen), aleatorio (0|1), falladas (1), anuladas (1).
   useEffect(() => {
     const q = new URLSearchParams(window.location.search);
+    let guardado: string | null = null;
+    try {
+      guardado = window.localStorage.getItem(K_PROGRAMA);
+    } catch {
+      /* almacenamiento no disponible */
+    }
+    const pedido = q.get('programa') ?? (q.has('temas') ? (/[IV]/.test(q.get('temas') ?? '') ? 'gsi' : 'madrid') : guardado);
+    const prog = PROGRAMAS[pedido === 'madrid' ? 'madrid' : 'gsi'];
+    setProgramaId(prog.id);
+    setTemas(prog.todos);
     if ([...q.keys()].length === 0) return;
     const lista = (k: string) => (q.get(k) ?? '').split(',').map((x) => x.trim()).filter(Boolean);
-    if (q.has('temas')) setTemas(lista('temas').map(Number).filter((n) => !Number.isNaN(n)));
+    if (q.has('temas')) setTemas(lista('temas').map(prog.leer).filter((n): n is number => n != null));
     if (q.has('bancos')) {
       const pedidos = lista('bancos').filter((b) => BANCOS.some((x) => x.id === b));
       if (pedidos.length) setBancos(pedidos);
@@ -103,25 +131,25 @@ function Configuracion({
   const conteo = useMemo(() => {
     const m = new Map<number, number>();
     TODAS.forEach((p) => {
-      if (p.tema == null || !bancos.includes(p.banco)) return;
+      const t = programa.temaDe(p);
+      if (t == null || !bancos.includes(p.banco)) return;
       if (!anuladas && p.anulada) return;
       if (soloFalladas && stats[p.id]?.last !== 'ko') return;
-      m.set(p.tema, (m.get(p.tema) ?? 0) + 1);
+      m.set(t, (m.get(t) ?? 0) + 1);
     });
     return m;
-  }, [bancos, anuladas, soloFalladas, stats]);
+  }, [programa, bancos, anuladas, soloFalladas, stats]);
 
   const pool = useMemo(
     () =>
       TODAS.filter(
         (p) =>
           bancos.includes(p.banco) &&
-          p.tema != null &&
-          temas.includes(p.tema) &&
+          temas.includes(programa.temaDe(p) ?? -1) &&
           (anuladas || !p.anulada) &&
           (!soloFalladas || stats[p.id]?.last === 'ko'),
       ),
-    [bancos, temas, anuladas, soloFalladas, stats],
+    [programa, bancos, temas, anuladas, soloFalladas, stats],
   );
 
   const falladas = useMemo(() => Object.values(stats).filter((s) => s.last === 'ko').length, [stats]);
@@ -158,9 +186,58 @@ function Configuracion({
         )}
       </p>
 
+      <fieldset className={styles.grupo}>
+        <legend>Oposición</legend>
+        <div className={styles.segmentado} role="radiogroup">
+          {Object.values(PROGRAMAS).map((g) => (
+            <label key={g.id} className={clsx(styles.segmento, programaId === g.id && styles.segmentoActivo)}>
+              <input
+                type="radio"
+                name="programa"
+                value={g.id}
+                checked={programaId === g.id}
+                onChange={() => cambiarPrograma(g.id)}
+              />
+              <span className={styles.segmentoTitulo}>{g.nombre}</span>
+              <span className={styles.segmentoTexto}>{g.detalle}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
       <div className={styles.simulacros}>
-        {SIMULACROS.map((t) => {
-          const disponibles = TODAS.filter((p) => !p.anulada && p.opciones.length === t.opciones).length;
+        {programaId === 'gsi' &&
+          BANCOS.filter((b) => b.oficial)
+            .sort((a, b) => Number(a.reservado) - Number(b.reservado))
+            .map((b) => {
+            const lista = montarExamenOficial(b.preguntas);
+            const empezarOficial = () => {
+              const aviso = `«${b.titulo}» está reservado para el tramo final. ¿Seguro que quieres hacerlo ahora?`;
+              if (b.reservado && !window.confirm(aviso)) return;
+              onEmpezar({...nuevaSesion('examen', lista), limiteMs: MINUTOS_EXAMEN_GSI * 60_000, titulo: b.titulo});
+            };
+            return (
+              <div key={b.id} className={styles.simulacro}>
+                <div>
+                  <h2 className={styles.simulacroTitulo}>{b.titulo}</h2>
+                  <p className={styles.simulacroTexto}>
+                    {b.reservado
+                      ? 'Reservado para los simulacros finales. No sale en ningún otro test.'
+                      : `Examen completo: ${lista.length} preguntas en ${MINUTOS_EXAMEN_GSI} minutos.`}
+                  </p>
+                </div>
+                <div className={styles.simulacroBotones}>
+                  <button className={b.reservado ? styles.secundario : styles.primario} onClick={empezarOficial}>
+                    {b.reservado ? 'Hacer igualmente' : 'Empezar'}
+                  </button>
+                </div>
+              </div>
+            );
+          })}
+        {SIMULACROS.filter((t) => t.id === programaId).map((t) => {
+          const libres = LIBRES.flatMap((b) => b.preguntas);
+          const disponibles = libres.filter((p) => !p.anulada && p.tema != null && p.opciones.length === t.opciones).length;
+          if (disponibles < t.total) return null;
           return (
             <div key={t.id} className={styles.simulacro}>
               <div>
@@ -173,7 +250,7 @@ function Configuracion({
                   className={styles.primario}
                   disabled={disponibles === 0}
                   onClick={() => {
-                    const lista = crearSimulacro(t, TODAS, barajar);
+                    const lista = crearSimulacro(t, libres, barajar);
                     onEmpezar({...nuevaSesion('examen', lista), limiteMs: t.minutos * 60_000, simulacro: t.id});
                   }}>
                   Empezar
@@ -182,7 +259,7 @@ function Configuracion({
                   className={styles.secundario}
                   disabled={disponibles === 0}
                   onClick={() => {
-                    const lista = crearSimulacro(t, TODAS, barajar);
+                    const lista = crearSimulacro(t, libres, barajar);
                     onEmpezar({...nuevaSesion('estudio', lista), simulacro: t.id});
                   }}>
                   Con corrección al momento
@@ -218,7 +295,7 @@ function Configuracion({
 
       <fieldset className={styles.grupo}>
         <legend>Bancos</legend>
-        {BANCOS.map((b) => (
+        {LIBRES.filter((b) => tieneTemas(b, programa)).map((b) => (
           <label key={b.id} className={styles.check}>
             <input
               type="checkbox"
@@ -234,7 +311,7 @@ function Configuracion({
         ))}
       </fieldset>
 
-      <SelectorTemas temas={temas} setTemas={setTemas} conteo={conteo} />
+      <SelectorTemas programa={programa} temas={temas} setTemas={setTemas} conteo={conteo} />
 
       <div className={styles.fila}>
         <label className={clsx(styles.campo, styles.campoCorto)}>
@@ -273,7 +350,7 @@ function Configuracion({
 
       {desdeEnlace && (
         <p id="test-desde-enlace" className={styles.desdeEnlace} role="status">
-          Test configurado desde el plan de estudio. Revisa y pulsa Empezar.
+          Test configurado desde un enlace. Revisa y pulsa Empezar.
         </p>
       )}
       <div className={styles.acciones}>
@@ -297,10 +374,12 @@ function Configuracion({
 }
 
 function SelectorTemas({
+  programa,
   temas,
   setTemas,
   conteo,
 }: {
+  programa: Programa;
   temas: number[];
   setTemas: (t: number[]) => void;
   conteo: Map<number, number>;
@@ -308,24 +387,17 @@ function SelectorTemas({
   const sel = new Set(temas);
   const ordenados = [...temas].sort((a, b) => a - b);
   const resumen =
-    temas.length === TODOS_TEMAS.length
+    temas.length === programa.todos.length
       ? 'Todos los temas'
       : temas.length === 0
         ? 'Ningún tema'
         : temas.length <= 8
-          ? `${temas.length === 1 ? '1 tema' : `${temas.length} temas`}: ${ordenados.join(', ')}`
+          ? `${temas.length === 1 ? '1 tema' : `${temas.length} temas`}: ${ordenados.map(programa.codigo).join(', ')}`
           : `${temas.length} temas`;
   const total = temas.reduce((a, t) => a + (conteo.get(t) ?? 0), 0);
   const alternar = (ts: number[], on: boolean) =>
     setTemas(on ? [...new Set([...temas, ...ts])] : temas.filter((t) => !ts.includes(t)));
-  const grupoI = BLOQUES[0].temas;
-  const grupoII = TODOS_TEMAS.filter((t) => !grupoI.includes(t));
-  const atajos: [string, number[]][] = [
-    ['Todos', TODOS_TEMAS],
-    ['Grupo I', grupoI],
-    ['Grupo II', grupoII],
-    ['Ninguno', []],
-  ];
+  const atajos: [string, number[]][] = [['Todos', programa.todos], ...programa.atajos, ['Ninguno', []]];
 
   return (
     <fieldset className={styles.grupo}>
@@ -343,7 +415,7 @@ function SelectorTemas({
               </button>
             ))}
           </div>
-          {BLOQUES.map((b) => {
+          {programa.bloques.map((b) => {
             const marcados = b.temas.filter((t) => sel.has(t)).length;
             const todos = marcados === b.temas.length;
             return (
@@ -368,7 +440,7 @@ function SelectorTemas({
                       <label className={clsx(styles.check, !(conteo.get(t) ?? 0) && styles.sinPreguntas)}>
                         <input type="checkbox" checked={sel.has(t)} onChange={(e) => alternar([t], e.target.checked)} />
                         <span className={styles.temaNombre}>
-                          {t}. {TEMAS[t]}
+                          {programa.codigo(t)}. {programa.titulos[t]}
                         </span>
                         <span className={styles.cuenta}>{conteo.get(t) ?? 0}</span>
                       </label>
@@ -514,7 +586,9 @@ function EnCurso({
     <section className={styles.panel} aria-label={estudio ? 'Test en modo estudio' : 'Examen'}>
       <div className={styles.cabecera}>
         <span className={styles.modo}>
-          {sesion.simulacro
+          {sesion.titulo
+            ? sesion.titulo
+            : sesion.simulacro
             ? `Simulacro ${sesion.simulacro === 'gsi' ? 'GSI' : 'Madrid'}${estudio ? ' con corrección' : ''}`
             : estudio
               ? 'Estudio'
@@ -648,7 +722,7 @@ function PreguntaVista({
       {!sinEnunciado && (
         <>
           <p className={styles.meta}>
-            {nombreTema(p.tema)}
+            {etiquetaTema(p)}
             {(banco || p.numero != null) && (
               <span className={styles.origen}>
                 {banco?.titulo}
@@ -732,6 +806,30 @@ function PreguntaVista({
 /* Resultados                                                         */
 /* ------------------------------------------------------------------ */
 
+function CopiarResultado({sesion}: {sesion: Sesion}) {
+  const [estado, setEstado] = useState<'listo' | 'copiado' | 'manual'>('listo');
+  const titulo = sesion.titulo ?? (sesion.simulacro ? `Simulacro ${sesion.simulacro}` : `Test en modo ${sesion.modo}`);
+  const texto = resumenTexto(sesion, titulo, etiquetaTema);
+  const copiar = async () => {
+    try {
+      await navigator.clipboard.writeText(texto);
+      setEstado('copiado');
+    } catch {
+      setEstado('manual');
+    }
+  };
+  return (
+    <div>
+      <button className={styles.secundario} onClick={copiar}>
+        {estado === 'copiado' ? 'Copiado' : 'Copiar resultado para el preparador'}
+      </button>
+      {estado === 'manual' && (
+        <textarea readOnly rows={8} style={{width: '100%', marginTop: '0.75rem'}} aria-label="Resultado" value={texto} />
+      )}
+    </div>
+  );
+}
+
 function Resultados({
   sesion,
   onNueva,
@@ -766,7 +864,9 @@ function Resultados({
   return (
     <section className={styles.panel} aria-labelledby="res-titulo">
       <h1 id="res-titulo" className={styles.titulo}>
-        {sesion.simulacro
+        {sesion.titulo
+          ? `${sesion.titulo}: corregido`
+          : sesion.simulacro
           ? `${SIMULACROS.find((t) => t.id === sesion.simulacro)?.titulo} corregido`
           : sesion.modo === 'examen'
             ? 'Examen corregido'
@@ -831,6 +931,8 @@ function Resultados({
           </div>
         )}
       </div>
+
+      <CopiarResultado sesion={sesion} />
 
       <Hoja sesion={sesion} revelar completa />
 

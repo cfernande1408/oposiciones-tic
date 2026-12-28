@@ -1,0 +1,365 @@
+{
+ "meta": {
+  "id": "gsi-i8",
+  "titulo": "GSI I.8: Leyes 39 y 40/2015 y EBEP (preguntas propias)",
+  "nota": "Primera tanda: 10 preguntas. Pendientes de cotejar con el texto consolidado del BOE."
+ },
+ "preguntas": [
+  {
+   "id": "gsi-i8-001",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Según el artículo 21 de la Ley 39/2015, cuando la norma reguladora de un procedimiento fija el plazo máximo para notificar la resolución expresa, ese plazo:",
+   "opciones": [
+    {
+     "texto": "No podrá exceder de tres meses en ningún caso.",
+     "correcta": false,
+     "explicacion": "Tres meses es el plazo supletorio, el que se aplica cuando la norma no fija ninguno (art. 21.3). No es el tope.",
+     "fuente": "Ley 39/2015 art. 21.3"
+    },
+    {
+     "texto": "No podrá exceder de seis meses, salvo que una norma con rango de ley o el Derecho de la Unión Europea establezcan uno mayor.",
+     "correcta": true,
+     "explicacion": "Es la regla del tope: seis meses, ampliable solo por ley o por Derecho de la UE.",
+     "fuente": "Ley 39/2015 art. 21.2"
+    },
+    {
+     "texto": "No podrá exceder de seis meses, salvo que un reglamento justifique uno mayor.",
+     "correcta": false,
+     "explicacion": "El tope sí es de seis meses, pero un reglamento no puede superarlo: hace falta una ley o el Derecho de la UE.",
+     "fuente": "Ley 39/2015 art. 21.2"
+    },
+    {
+     "texto": "No podrá exceder de un año, salvo en procedimientos iniciados de oficio.",
+     "correcta": false,
+     "explicacion": "La ley no fija un tope de un año ni distingue aquí por la forma de inicio.",
+     "fuente": "Ley 39/2015 art. 21.2"
+    }
+   ],
+   "nota": "Trampa típica: confundir el tope (6 meses) con el plazo supletorio (3 meses)."
+  },
+  {
+   "id": "gsi-i8-002",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En un procedimiento iniciado a solicitud del interesado, vence el plazo máximo sin que se haya notificado resolución expresa. ¿En cuál de estos casos el silencio es desestimatorio?",
+   "opciones": [
+    {
+     "texto": "Solicitud de una autorización sin norma específica sobre el silencio.",
+     "correcta": false,
+     "explicacion": "Sin norma específica se aplica la regla general de los procedimientos a solicitud: silencio estimatorio.",
+     "fuente": "Ley 39/2015 art. 24.1"
+    },
+    {
+     "texto": "En todos, porque la regla general es el silencio negativo.",
+     "correcta": false,
+     "explicacion": "Es al revés: en los procedimientos a solicitud, la regla general es el silencio positivo.",
+     "fuente": "Ley 39/2015 art. 24.1"
+    },
+    {
+     "texto": "En ninguno, porque el silencio siempre es positivo cuando inicia el interesado.",
+     "correcta": false,
+     "explicacion": "La regla general es positiva, pero el art. 24.1 recoge excepciones.",
+     "fuente": "Ley 39/2015 art. 24.1"
+    },
+    {
+     "texto": "Procedimiento de responsabilidad patrimonial de la Administración.",
+     "correcta": true,
+     "explicacion": "Es una de las excepciones del art. 24.1, junto con el derecho de petición, el dominio o servicio público, el medio ambiente, la impugnación de actos y la revisión de oficio iniciada a solicitud.",
+     "fuente": "Ley 39/2015 art. 24.1"
+    }
+   ]
+  },
+  {
+   "id": "gsi-i8-003",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Se notifica un acto el miércoles 31 de marzo y el interesado dispone de un mes para actuar. Si el 30 de abril es día hábil, ¿cuándo vence el plazo?",
+   "opciones": [
+    {
+     "texto": "El 30 de abril.",
+     "correcta": true,
+     "explicacion": "El plazo por meses concluye el mismo día ordinal de la notificación en el mes de vencimiento. Como abril no tiene día 31, vence el último día del mes.",
+     "fuente": "Ley 39/2015 art. 30.4"
+    },
+    {
+     "texto": "El 1 de mayo.",
+     "correcta": false,
+     "explicacion": "Es el error de contar desde el día siguiente y sumar un mes completo. El vencimiento toma el ordinal del día de la notificación, no el siguiente.",
+     "fuente": "Ley 39/2015 art. 30.4"
+    },
+    {
+     "texto": "A los treinta días hábiles de la notificación.",
+     "correcta": false,
+     "explicacion": "Los plazos por meses se cuentan de fecha a fecha y no se convierten en días hábiles.",
+     "fuente": "Ley 39/2015 art. 30.4"
+    },
+    {
+     "texto": "El 29 de abril.",
+     "correcta": false,
+     "explicacion": "No se resta ningún día: se toma el mismo ordinal y, si no existe, el último día del mes.",
+     "fuente": "Ley 39/2015 art. 30.4"
+    }
+   ],
+   "nota": "Si el último día fuera inhábil, el plazo se prorrogaría al primer día hábil siguiente (art. 30.5)."
+  },
+  {
+   "id": "gsi-i8-004",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Sobre la ampliación ordinaria de plazos del artículo 32 de la Ley 39/2015, señale la afirmación correcta:",
+   "opciones": [
+    {
+     "texto": "Puede acordarse después de vencido el plazo si el interesado lo justifica.",
+     "correcta": false,
+     "explicacion": "La petición y la decisión deben producirse antes del vencimiento. Un plazo vencido no se puede ampliar.",
+     "fuente": "Ley 39/2015 art. 32.3"
+    },
+    {
+     "texto": "Permite duplicar el plazo inicialmente previsto.",
+     "correcta": false,
+     "explicacion": "El límite es la mitad del plazo inicial, no el doble.",
+     "fuente": "Ley 39/2015 art. 32.1"
+    },
+    {
+     "texto": "No puede exceder de la mitad del plazo y no debe perjudicar derechos de tercero.",
+     "correcta": true,
+     "explicacion": "Son las dos condiciones de la regla general: como máximo la mitad, y sin perjuicio de terceros.",
+     "fuente": "Ley 39/2015 art. 32.1"
+    },
+    {
+     "texto": "Solo puede concederse a petición de los interesados.",
+     "correcta": false,
+     "explicacion": "También puede concederla de oficio la Administración, salvo precepto en contrario.",
+     "fuente": "Ley 39/2015 art. 32.1"
+    }
+   ]
+  },
+  {
+   "id": "gsi-i8-005",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Un acto administrativo dictado con desviación de poder es, con carácter general:",
+   "opciones": [
+    {
+     "texto": "Nulo de pleno derecho.",
+     "correcta": false,
+     "explicacion": "La nulidad se limita a los casos tasados del art. 47. La desviación de poder no está entre ellos.",
+     "fuente": "Ley 39/2015 art. 47"
+    },
+    {
+     "texto": "Anulable.",
+     "correcta": true,
+     "explicacion": "Es anulable cualquier infracción del ordenamiento jurídico, incluida la desviación de poder.",
+     "fuente": "Ley 39/2015 art. 48.1"
+    },
+    {
+     "texto": "Válido, aunque puede generar responsabilidad disciplinaria.",
+     "correcta": false,
+     "explicacion": "El vicio sí afecta a la validez: el acto es anulable.",
+     "fuente": "Ley 39/2015 art. 48.1"
+    },
+    {
+     "texto": "Inexistente.",
+     "correcta": false,
+     "explicacion": "La Ley 39/2015 distingue entre nulidad y anulabilidad. No regula la inexistencia como categoría.",
+     "fuente": "Ley 39/2015 arts. 47 y 48"
+    }
+   ],
+   "nota": "Es una pregunta clásica: la expresión «desviación de poder» aparece en el art. 48.1, no en el 47."
+  },
+  {
+   "id": "gsi-i8-006",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En el recurso de alzada contra un acto expreso, los plazos para interponerlo y para resolverlo son, respectivamente:",
+   "opciones": [
+    {
+     "texto": "Un mes y un mes.",
+     "correcta": false,
+     "explicacion": "Es la combinación del recurso potestativo de reposición, no la de alzada.",
+     "fuente": "Ley 39/2015 art. 124"
+    },
+    {
+     "texto": "Tres meses y un mes.",
+     "correcta": false,
+     "explicacion": "Están intercambiados: se interpone en un mes y se resuelve en tres.",
+     "fuente": "Ley 39/2015 art. 122"
+    },
+    {
+     "texto": "Dos meses y tres meses.",
+     "correcta": false,
+     "explicacion": "Dos meses es el plazo general del recurso contencioso-administrativo, no el de alzada.",
+     "fuente": "Ley 39/2015 art. 122"
+    },
+    {
+     "texto": "Un mes y tres meses.",
+     "correcta": true,
+     "explicacion": "Un mes para interponer si el acto es expreso y tres meses para resolver y notificar.",
+     "fuente": "Ley 39/2015 art. 122"
+    }
+   ],
+   "nota": "Alzada: 1 y 3. Reposición: 1 y 1. Si el acto no es expreso, se pueden interponer en cualquier momento."
+  },
+  {
+   "id": "gsi-i8-007",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Según el artículo 9 de la Ley 40/2015, ¿cuál de estas competencias NO puede delegarse en ningún caso?",
+   "opciones": [
+    {
+     "texto": "La adopción de disposiciones de carácter general.",
+     "correcta": true,
+     "explicacion": "Está en la lista de materias indelegables del art. 9.2.",
+     "fuente": "Ley 40/2015 art. 9.2.b)"
+    },
+    {
+     "texto": "La gestión ordinaria de un servicio común.",
+     "correcta": false,
+     "explicacion": "Es una competencia delegable: no aparece entre las prohibiciones del art. 9.2.",
+     "fuente": "Ley 40/2015 art. 9"
+    },
+    {
+     "texto": "La tramitación de expedientes en un órgano que no dependa jerárquicamente del delegante.",
+     "correcta": false,
+     "explicacion": "La delegación cabe aunque el órgano delegado no dependa jerárquicamente del delegante.",
+     "fuente": "Ley 40/2015 art. 9.1"
+    },
+    {
+     "texto": "La resolución de solicitudes de ciudadanos.",
+     "correcta": false,
+     "explicacion": "No figura entre las materias indelegables con carácter general.",
+     "fuente": "Ley 40/2015 art. 9.2"
+    }
+   ]
+  },
+  {
+   "id": "gsi-i8-008",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En relación con la avocación regulada en la Ley 40/2015, señale la afirmación correcta:",
+   "opciones": [
+    {
+     "texto": "Transfiere de forma permanente la titularidad de la competencia al órgano superior.",
+     "correcta": false,
+     "explicacion": "La avocación es para uno o varios asuntos concretos. No traslada la titularidad.",
+     "fuente": "Ley 40/2015 art. 10.1"
+    },
+    {
+     "texto": "No necesita motivación, por la relación jerárquica entre los órganos.",
+     "correcta": false,
+     "explicacion": "Se exige acuerdo motivado, que debe notificarse a los interesados, si los hay, antes de la resolución final o a la vez que ella.",
+     "fuente": "Ley 40/2015 art. 10.2"
+    },
+    {
+     "texto": "Contra el acuerdo de avocación no cabe recurso, aunque puede impugnarse en el que se interponga contra la resolución del procedimiento.",
+     "correcta": true,
+     "explicacion": "No tiene recurso autónomo, pero sus defectos se pueden alegar al recurrir la resolución final.",
+     "fuente": "Ley 40/2015 art. 10.2"
+    },
+    {
+     "texto": "Es el encargo de actividades materiales o técnicas a otro órgano por razones de eficacia.",
+     "correcta": false,
+     "explicacion": "Esa es la encomienda de gestión, del art. 11.",
+     "fuente": "Ley 40/2015 art. 11"
+    }
+   ]
+  },
+  {
+   "id": "gsi-i8-009",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Según el artículo 10 del TREBEP, el nombramiento de funcionarios interinos por exceso o acumulación de tareas tiene un plazo máximo de:",
+   "opciones": [
+    {
+     "texto": "Tres años, ampliable doce meses por las leyes de Función Pública.",
+     "correcta": false,
+     "explicacion": "Es el límite de los programas de carácter temporal, no el de la acumulación de tareas.",
+     "fuente": "TREBEP (RDL 5/2015) art. 10.1.c)"
+    },
+    {
+     "texto": "Seis meses, dentro de un período de doce meses.",
+     "correcta": false,
+     "explicacion": "Era el límite anterior a la Ley 20/2021. El texto vigente es más amplio.",
+     "fuente": "TREBEP (RDL 5/2015) art. 10.1.d)"
+    },
+    {
+     "texto": "Doce meses, dentro de un período de dieciocho meses.",
+     "correcta": false,
+     "explicacion": "El período de referencia es correcto, pero el máximo son nueve meses.",
+     "fuente": "TREBEP (RDL 5/2015) art. 10.1.d)"
+    },
+    {
+     "texto": "Nueve meses, dentro de un período de dieciocho meses.",
+     "correcta": true,
+     "explicacion": "Es el límite vigente para el exceso o acumulación de tareas.",
+     "fuente": "TREBEP (RDL 5/2015) art. 10.1.d)"
+    }
+   ],
+   "nota": "Regla para memorizar: 9 dentro de 18."
+  },
+  {
+   "id": "gsi-i8-010",
+   "gsi": "I.8",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Según el artículo 97 del TREBEP, ¿cuándo prescriben las faltas graves y las sanciones impuestas por faltas leves, respectivamente?",
+   "opciones": [
+    {
+     "texto": "A los tres años y a los seis meses.",
+     "correcta": false,
+     "explicacion": "Tres años es para las muy graves. Seis meses es para la falta leve, no para su sanción.",
+     "fuente": "TREBEP (RDL 5/2015) art. 97.1"
+    },
+    {
+     "texto": "A los dos años y al año.",
+     "correcta": true,
+     "explicacion": "Faltas: 3 años, 2 años y 6 meses. Sanciones: 3 años, 2 años y 1 año.",
+     "fuente": "TREBEP (RDL 5/2015) art. 97.1"
+    },
+    {
+     "texto": "A los dos años y a los seis meses.",
+     "correcta": false,
+     "explicacion": "La falta grave está bien, pero la sanción por falta leve prescribe al año. Los seis meses son de la falta.",
+     "fuente": "TREBEP (RDL 5/2015) art. 97.1"
+    },
+    {
+     "texto": "Al año y al año.",
+     "correcta": false,
+     "explicacion": "Las faltas graves prescriben a los dos años.",
+     "fuente": "TREBEP (RDL 5/2015) art. 97.1"
+    }
+   ],
+   "nota": "La única diferencia entre las dos series está en las leves: falta, 6 meses; sanción, 1 año."
+  }
+ ]
+}

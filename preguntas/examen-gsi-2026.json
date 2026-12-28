@@ -2,6 +2,8 @@
   "meta": {
     "id": "examen-gsi-2026",
     "titulo": "Examen GSI (AGE), 23 de mayo de 2026",
+    "oficial": true,
+    "reservado": true,
     "cuestionario": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario-GSI-L%201ej.pdf",
     "formato": "100 preguntas + 5 de reserva (101-105), 4 opciones, error resta 1/3",
     "nota": "Respuestas de la plantilla definitiva del INAP. Temas mapeados al programa del Ayto. de Madrid para mezclarse en el simulacro."

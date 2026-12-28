@@ -1,0 +1,3898 @@
+{
+ "meta": {
+  "id": "examen-gsi-2022",
+  "titulo": "Examen GSI (AGE), convocatoria de 2022",
+  "oficial": true,
+  "cuestionario": "https://sede.inap.gob.es/documents/59312/2194953/Cuestionario_GSI-L_INAP.pdf/c7f32350-c713-c77a-e5c0-4e5cdda130e5",
+  "plantilla": "https://sede.inap.gob.es/documents/59312/2194953/Plantilla+DEFINITIVA+respuestas+GSI-L_INAP.pdf/4b2c0913-84c7-0d76-103c-1ed45c591d22",
+  "formato": "100 preguntas + 5 de reserva (101-105), 4 opciones, error resta 1/3",
+  "nota": "Realizado el 16/09/2023. Respuestas de la plantilla definitiva. Asignación a temas GSI no oficial."
+ },
+ "preguntas": [
+  {
+   "id": "examen-gsi-2022-001",
+   "numero": 1,
+   "gsi": "I.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Conforme al artículo 55 de la Constitución Española de 1978, ¿qué derecho de los siguientes podrá ser suspendido cuando se declare el estado de excepción?",
+   "opciones": [
+    {
+     "texto": "La asistencia de abogado al detenido en las diligencias policiales y judiciales.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El derecho a la intimidad personal.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El derecho a la huelga de los trabajadores.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El derecho de asociación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-002",
+   "numero": 2,
+   "gsi": "I.3",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Una moción de censura para exigir responsabilidad política al Gobierno:",
+   "opciones": [
+    {
+     "texto": "Deberá ser propuesta por, como mínimo, una quinta parte de los senadores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Deberá ser propuesta al menos por la décima parte de los diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La moción de censura puede adoptarse por mayoría simple.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Debe ser propuesta al menos por la quinta parte de los diputados.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-003",
+   "numero": 3,
+   "gsi": "I.3",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "De acuerdo con el artículo 97 de la Constitución Española de 1978, el ejercicio de la potestad reglamentaria es ejercida por:",
+   "opciones": [
+    {
+     "texto": "El Congreso de los Diputados.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El Senado.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El Consejo de Estado.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El Gobierno, de acuerdo con la Constitución y las leyes.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-004",
+   "numero": 4,
+   "gsi": "I.4",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "De acuerdo con la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, ¿se debe tener en cuenta la condición del solicitante de la información a la hora de acceder a la información pública?",
+   "opciones": [
+    {
+     "texto": "Dependiendo de la condición del solicitante se podrá aceptar o denegar el acceso a la información pública.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Todas las personas tienen derecho a acceder a la información pública, en los términos previstos en el artículo 105. b) de la Constitución Española de 1978.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Salvo en lo que afecte a la seguridad y la defensa no hay limitaciones del derecho de acceso.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "No hay limitaciones del derecho de acceso en base al artículo 14 de la Constitución Española de 1978.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-005",
+   "numero": 5,
+   "gsi": "I.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Atendiendo a lo establecido en la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, ¿cuál de las siguientes respuestas es la correcta?",
+   "opciones": [
+    {
+     "texto": "El Sistema para la Autonomía y Atención a la Dependencia se configura como una red de utilización pública que integra, de forma coordinada, centros y servicios sólo públicos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La integración en el Sistema para la Autonomía y Atención a la Dependencia de los centros y servicios que formen parte de la red del Sistema, no supondrá alteración alguna en el régimen jurídico de su titularidad.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El Gobierno no podrá establecer medidas de protección a favor de los españoles no residentes en España.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El Gobierno establecerá, sin previo acuerdo de nadie, las condiciones de acceso al Sistema de Atención a la Dependencia de los emigrantes españoles retornados.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-006",
+   "numero": 6,
+   "gsi": "I.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Con el fin de lograr los objetivos fijados, el Plan de Digitalización de las Administraciones Públicas 2021-2025 se estructura en tres ejes estratégicos. ¿Cuáles son estos?",
+   "opciones": [
+    {
+     "texto": "Eje 1. Acceso de todos los ciudadanos a las sedes electrónicas. Eje 2. Transformación digital de Comunidades y Ayuntamientos. Eje 3: Proyectos de alto impacto en la digitalización del Sector Público.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Eje 1. Transformación digital del Estado. Eje 2. Transformación digital de las Autoridades Administrativas Independientes. Eje 3. Transformación digital de los Organismos Autónomos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Eje 1. Descarbonizar las actividades de las Administraciones Públicas. Eje 2. Transformación digital de las Comunidades Autónomas. Eje 3. Transformación digital de las Entidades Locales.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Eje 1. Transformación digital de la Administración General del Estado. Eje 2. Proyectos de alto impacto en la digitalización del Sector Público. Eje 3.Transformación digital y modernización del Ministerio de Política Territorial, Comunidades Autónomas y Entidades Locales.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-007",
+   "numero": 7,
+   "gsi": "I.7",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Los derechos recogidos en el Capítulo II del Título III de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales son:",
+   "opciones": [
+    {
+     "texto": "Derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Derecho de información, acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Derecho de acceso, rectificación, limitación del tratamiento, portabilidad y oposición.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Derecho de acceso, rectificación, supresión, limitación del tratamiento, corresponsabilidad, portabilidad y oposición.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-008",
+   "numero": 8,
+   "gsi": "I.8",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En relación a la identificación y firma de los interesados en el procedimiento administrativo, según el Capítulo II del Título I de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, podemos afirmar que:",
+   "opciones": [
+    {
+     "texto": "Los interesados podrán identificarse electrónicamente ante las Administraciones Públicas solamente a través de sistemas basados en certificados electrónicos cualificados de firma electrónica.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Las administraciones públicas requerirán a los interesados el uso obligatorio de firma para realizar consultas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los interesados podrán firmar a través de cualquier medio que permita acreditar la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Las Administraciones Públicas procurarán que los interesados puedan relacionarse con la Administración a través de medios electrónicos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-009",
+   "numero": 9,
+   "gsi": "I.8",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "No están obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas:",
+   "opciones": [
+    {
+     "texto": "Las personas jurídicas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Las entidades sin personalidad jurídica.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los notarios y registradores de la propiedad y mercantiles.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Las personas físicas.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-010",
+   "numero": 10,
+   "gsi": "I.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es la red de comunicaciones que interconecta los sistemas de información de las Administraciones Públicas españolas y permite el intercambio de información y servicios?",
+   "opciones": [
+    {
+     "texto": "Red TESTA.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Red SARA.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Red NEREA.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "RESGAL.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-011",
+   "numero": 11,
+   "gsi": "II.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Dentro del grupo MIMD (Multiple Instruction streams, Multiple Data streams) se fueron identificando nuevas estructuras que no se ajustaban a la clasificación de Flynn. En relación con ello, Andrew Tannembaum:",
+   "opciones": [
+    {
+     "texto": "Hizo una clasificación anterior a la de Flynn, que fue completada por este.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Hizo una clasificación más precisa que la de Flynn, basada en el acoplamiento entre procesadores.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Hizo una clasificación más precisa que la de Flynn, basada en la independencia y el desacoplamiento de los procesadores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Hizo una clasificación que distinguía tres categorías dentro de los sistemas: SMP (Multiprocesador simétrico), MMC (Monoprocesador de Memoria Compartida) y MPP (Procesador Masivamente Paralelo).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-012",
+   "numero": 12,
+   "gsi": "II.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Indica cuál de los siguientes servidores NO es un servidor en cuanto a su formato:",
+   "opciones": [
+    {
+     "texto": "Servidores rack.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Computadores de altas prestaciones o HPC.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Servidor grain mill.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Servidor blade.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-013",
+   "numero": 13,
+   "gsi": "II.2",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuáles son los modos de funcionamientos del sistema UNIX?",
+   "opciones": [
+    {
+     "texto": "Modo usuario y modo proceso.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Modo microkernel y modo kernel.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Modo usuario y modo kernel.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Modo proceso y modo microkernel.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-014",
+   "numero": 14,
+   "gsi": "II.2",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Completa la frase correctamente: \"El kernel de windows …",
+   "opciones": [
+    {
+     "texto": "… tiene un hilo actual y un hilo futuro que se bloquea en un semáforo, evento, etc.\".",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "… no tiene ningún hilo de planificación central\".",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "… tiene un hilo actual de planificación siempre en ejecución\".",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "… tiene dos hilos de planificación central\".",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-015",
+   "numero": 15,
+   "gsi": "II.3",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": true,
+   "enunciado": "Al ser Open Source, PHP se ha usado de manera extensa para desarrollar productos comerciales de éxito en el mercado. ¿Cuál de los siguientes NO es un producto basado en PHP?",
+   "opciones": [
+    {
+     "texto": "WordPress 5.5",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Jenkins",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Drupal 9",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Odoo 13",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-016",
+   "numero": 16,
+   "gsi": "II.4",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "De las afirmaciones que se indican a continuación, ¿cuál de ellas NO responde a una definición de Inteligencia de Negocio o Business Intelligence (BI)?",
+   "opciones": [
+    {
+     "texto": "Las estrategias, acciones y herramientas para la creación de conocimiento mediante el análisis de la información de la organización.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Dispositivo software que proporciona servicios de aplicación a computadoras clientes.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Metodología y uso de tecnologías que transforman los datos en información para mejorar la toma de decisiones.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Reunir, depurar y transformar datos que se puedan analizar con la finalidad de mejorar la toma de decisiones internas, para crear ventajas competitivas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-017",
+   "numero": 17,
+   "gsi": "II.4",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes respuestas incluye alguna tecnología que NO forma parte de la Inteligencia de Negocio o Business Intelligence (BI)?",
+   "opciones": [
+    {
+     "texto": "Data warehouse y análisis OLAP.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cuadro de mando y minería de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "OLTP y DNS.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Análisis OLAP y Dashboards de visualización de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-018",
+   "numero": 18,
+   "gsi": "II.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Indique la respuesta correcta en relación a los componentes de proceso de un SGBD:",
+   "opciones": [
+    {
+     "texto": "Interfaces, modelo de referencia, compilador y precompilador DML.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Compilador DML, precompilador DML, intérprete DDL y motor de ejecución.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Gestor de ficheros, compilador y precompilador DML y gestor de transacciones.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Estructuras de datos, gestor de transacciones, intérprete DDL y motor de ejecución.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-019",
+   "numero": 19,
+   "gsi": "II.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "\"Cualquier información almacenada en la base de datos debe poder ser accesible de manera unívoca mediante un nombre de tabla, un nombre de columna y el valor de la clave primaria para la fila en la que está almacenada la información en cuestión\". Según las Reglas de Codd, nos estaríamos refiriendo a:",
+   "opciones": [
+    {
+     "texto": "La regla fundamental.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La regla de la información.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La regla del acceso garantizado.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La regla del tratamiento sistemático de los valores nulos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-020",
+   "numero": 20,
+   "gsi": "II.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La arquitectura de tres capas consiste en:",
+   "opciones": [
+    {
+     "texto": "Distribución, física y lógica.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Presentación, almacenamiento y red.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Presentación, lógica y almacenamiento.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Procesamiento, lógica y base de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-021",
+   "numero": 21,
+   "gsi": "II.7",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": true,
+   "enunciado": "¿Cuál de las siguientes NO es una herramienta de registro de contenedores?",
+   "opciones": [
+    {
+     "texto": "Harbor.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Docker hub.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Terraform.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Google Cloud Registry.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-022",
+   "numero": 22,
+   "gsi": "III.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué significan las siglas CI/CD en el contexto del desarrollo software?",
+   "opciones": [
+    {
+     "texto": "Continuous Inclusion/Continuous Deployment.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Continuous Insertion/Continuous Delivery.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Continuous Insertion/Continuous Deployment.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Continuous Integration/Continuous Delivery.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-023",
+   "numero": 23,
+   "gsi": "II.7",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Los registros de imágenes de contenedores pueden ser públicos o privados, estar alojados por terceros o en nuestras instalaciones. ¿Cuándo debería usarse un registro de contenedores público?",
+   "opciones": [
+    {
+     "texto": "Para mantener el registro on-premise.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Para pequeños proyectos open source.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cuando la seguridad es una prioridad.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los contenedores de registros públicos no se deberían usar.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-024",
+   "numero": 24,
+   "gsi": "II.8",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Las funciones de la capa de sesión en el modelo OSI son:",
+   "opciones": [
+    {
+     "texto": "Cifrado y compresión de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Segmentación, confirmación y multiplexación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Control del diálogo y recuperación de errores.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Direccionamiento, encaminamiento y control de tráfico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-025",
+   "numero": 25,
+   "gsi": "II.8",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es el orden correcto de las capas que forman el modelo OSI?",
+   "opciones": [
+    {
+     "texto": "Físico, Enlace, Red, Transporte, Presentación, Sesión, Aplicación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Físico, Red, Enlace, Transporte, Sesión, Presentación, Aplicación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Físico, Enlace, Red, Transporte, Sesión, Presentación, Aplicación.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Físico, Red, Transporte, Presentación, Sesión, Aplicación, Usuario.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-026",
+   "numero": 26,
+   "gsi": "II.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Si un XML cumple con la sintaxis pero no tiene ningún XML Schema se dice que:",
+   "opciones": [
+    {
+     "texto": "Está bien formado.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Está bien formado y es válido.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "No está bien formado.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "No está bien formado pero es válido.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-027",
+   "numero": 27,
+   "gsi": "II.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es la definición correcta de XLink?",
+   "opciones": [
+    {
+     "texto": "Lenguaje que permite construir expresiones para recorrer y procesar un documento XML.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Lenguaje que permite crear elementos XML que describen relaciones cruzadas entre documentos, imágenes y archivos.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Método de direccionamiento de fragmentos de un documento XML, está construido sobre XPath.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Lenguaje que permite acceder a los datos contenidos en los XML.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-028",
+   "numero": 28,
+   "gsi": "II.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Acorde a MAGERIT v3, una vez identificado y valorado el riesgo residual actual, se procede a su tratamiento. ¿Cuál NO es una estrategia de tratamiento del riesgo?",
+   "opciones": [
+    {
+     "texto": "Mitigar.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Asumir.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Compartir/transferir.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Todas son estrategias de tratamiento del riesgo.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-029",
+   "numero": 29,
+   "gsi": "I.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En virtud de la Disposición Transitoria del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (ENS), los sistemas de información del ámbito de aplicación de este real decreto, preexistentes a su entrada en vigor, dispondrán de:",
+   "opciones": [
+    {
+     "texto": "Veinticuatro meses para alcanzar su plena adecuación al ENS, incluidos aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Veinticuatro meses para alcanzar su plena adecuación al ENS, a excepción de aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Dieciocho meses para alcanzar su plena adecuación al ENS, a excepción de aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Doce meses para alcanzar su plena adecuación al ENS, a excepción de aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-030",
+   "numero": 30,
+   "gsi": "I.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Según el artículo 31 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (ENS), los sistemas de información comprendidos en el ámbito de aplicación de este real decreto serán objeto de una auditoría regular ordinaria que verifique el cumplimiento de los requerimientos del ENS:",
+   "opciones": [
+    {
+     "texto": "Al menos cada dieciocho meses, pudiendo extenderse durante seis meses adicionales cuando concurran impedimentos de fuerza mayor no imputables a la entidad titular del sistema o sistemas de información concernidos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Al menos cada dos años, sin posibilidad de extensión.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Al menos cada dos años, pudiendo extenderse durante tres meses cuando concurran impedimentos de fuerza mayor no imputables a la entidad titular del sistema o sistemas de información concernidos.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Al menos cada doce meses, pudiendo extenderse en periodos de seis meses, hasta un máximo de treinta y seis cuando concurran impedimentos de fuerza mayor no imputables a la entidad titular del sistema o sistemas de información concernidos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-031",
+   "numero": 31,
+   "gsi": "II.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué significan las siglas ERP?",
+   "opciones": [
+    {
+     "texto": "Emergency Recovery Planning.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Elastic Research Pipiline.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Enterprise Resource Planning.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Emergency Recovery Period.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-032",
+   "numero": 32,
+   "gsi": "II.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es la diferencia entre ERP y CRM?",
+   "opciones": [
+    {
+     "texto": "Mientras ERP sirve para planificar los recursos empresariales, CRM se utiliza para gestionar la relación con los clientes.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Mientras CRM sirve para gestionar claves, ERP se utiliza para gestionar proveedores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Mientras CRM sirve para gestionar clientes, ERP se utiliza para gestionar proveedores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "No hay diferencias.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-033",
+   "numero": 33,
+   "gsi": "II.14",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En virtud del artículo 97.4 del Real Decreto Legislativo 1/1996, de 12 de abril, por el que se aprueba el texto refundido de la Ley de Propiedad Intelectual, regularizando, aclarando y armonizando las disposiciones legales vigentes sobre la materia, cuando un trabajador asalariado cree un programa de ordenador, en el ejercicio de las funciones que le han sido confiadas o siguiendo las instrucciones de su empresario, la titularidad de los derechos de explotación correspondientes al programa de ordenador así creado corresponderán:",
+   "opciones": [
+    {
+     "texto": "Exclusivamente al trabajador, como así lo ampara la protección civil y penal del derecho de autor.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Al trabajador en lo relativo al programa fuente y al empresario en relación con el programa objeto, salvo pacto en contrario.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Al empresario en lo relativo al programa fuente y al trabajador en relación con el programa objeto, salvo pacto en contrario.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Exclusivamente al empresario, salvo pacto en contrario.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-034",
+   "numero": 34,
+   "gsi": "II.15",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál NO es un método de ordenación de alternativas?",
+   "opciones": [
+    {
+     "texto": "Método de ponderación lineal.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Método de utilidad multiatributo.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Método de la entropía.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Método de las relaciones de superación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-035",
+   "numero": 35,
+   "gsi": "II.15",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál NO es un método de normalización de puntuaciones?",
+   "opciones": [
+    {
+     "texto": "Fracción del ideal.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Fracción del máximo.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Fracción del mínimo.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Fracción de la suma.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-036",
+   "numero": 36,
+   "gsi": "II.16",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes NO es un estándar referente a los Sistemas de Gestión Documental?",
+   "opciones": [
+    {
+     "texto": "Modelo DMS-OAPIS",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "ISO 30300",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Modelo OAIS",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "CMIS de OASIS",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-037",
+   "numero": 37,
+   "gsi": "II.16",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Respecto a la Gestión Documental en las Administraciones Públicas:",
+   "opciones": [
+    {
+     "texto": "No se encuentra contemplada.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Las AA.PP. pueden utilizar estos sistemas para trabajar con documentos y expedientes administrativos, en aplicación de las leyes 39/2015 y 40/2015.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se han definido unos principios, pero todavía no hay una implantación específica.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Está pendiente de la transposición de una directiva europea.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-038",
+   "numero": 38,
+   "gsi": "II.16",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes es un CMS orientado al entorno educativo?",
+   "opciones": [
+    {
+     "texto": "WordPress.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Magnolia.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Pixelpost.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Moodle.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-039",
+   "numero": 39,
+   "gsi": "III.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es el nombre del estándar ISO que define los procesos de ciclo de vida de software de una organización?",
+   "opciones": [
+    {
+     "texto": "ISO 9001",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "ISO 12207",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "ISO 27000",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "ISO 27001",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-040",
+   "numero": 40,
+   "gsi": "III.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones con respecto al modelo de ciclo de vida en cascada es correcta?",
+   "opciones": [
+    {
+     "texto": "Se compone de una serie de fases paralelas en un primer nivel, que deben quedar finalizadas antes de iniciar las fases del nivel siguiente.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "No contempla la división en fases. Se compone de un conjunto de actividades secuenciales.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se compone de una serie de fases sucesivas, cada una de las cuales es completada antes de avanzar a la siguiente.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Está especialmente orientado a sistemas que no requieran proporcionar entregables intermedios.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-041",
+   "numero": 41,
+   "gsi": "III.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es el orden de las fases definidas para el modelo de ciclo de vida en espiral?",
+   "opciones": [
+    {
+     "texto": "Planificación, Análisis de riesgos, Ingeniería y Evaluación.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Evaluación, Planificación, Ingeniería y Análisis de riesgos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Planificación, Ingeniería, Análisis de riesgos y Evaluación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Ingeniería, Planificación, Análisis de riesgos y Evaluación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-042",
+   "numero": 42,
+   "gsi": "III.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes actividades se realiza en la rama ascendente del modelo de ciclo de vida en V?",
+   "opciones": [
+    {
+     "texto": "Preparación de pruebas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Ejecución de pruebas.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Definición de requisitos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Diseño técnico del sistema.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-043",
+   "numero": 43,
+   "gsi": "III.2",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Uno de los siguientes NO es un proceso de la estructura principal de la metodología METRICA v3. Señale cual:",
+   "opciones": [
+    {
+     "texto": "Planificación de Sistemas de Información.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Desarrollo de Sistemas de Información.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Mantenimiento de Sistemas de Información.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Metodología de Sistemas de Información.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-044",
+   "numero": 44,
+   "gsi": "III.2",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Acorde a METRICA v3, respecto a la Actividad EVS1: \"Establecimiento del alcance del sistema\" y, en concreto, en la Tarea EVS 1.2: \"Identificación del alcance del sistema\", señale los participantes en la misma:",
+   "opciones": [
+    {
+     "texto": "Jefe de Proyecto.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Comité de Dirección, Jefe de Proyecto y Analistas.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Comité de Dirección y Analistas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Únicamente el Comité de Dirección.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-045",
+   "numero": 45,
+   "gsi": "II.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En el diseño de un SGBD, nos referimos por reglas ACID a:",
+   "opciones": [
+    {
+     "texto": "Atomicidad, Consistencia, Integridad y Duración.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Atomicidad, Consistencia, Aislamiento y Duración o persistencia.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Autenticación, Integridad, Confidencialidad y Disponibilidad.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Aislamiento, Consistencia, Integridad y Duración o persistencia.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-046",
+   "numero": 46,
+   "gsi": "II.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La arquitectura ANSI/SPARC de tres niveles proporciona una separación clara entre la vista lógica de los usuarios, la estructura conceptual de la base de datos y la implementación física. Esta separación permite cambios independientes en cada nivel sin afectar a los demás niveles, lo que facilita la modularidad, el mantenimiento y la evolución de la base de datos en un entorno empresarial. ¿Cuáles son los niveles definidos?",
+   "opciones": [
+    {
+     "texto": "Externo, Conceptual e Interno.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Lógico, Conceptual y Físico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Vista, Modelo y Controlador.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Externo, Conceptual y Lógico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-047",
+   "numero": 47,
+   "gsi": "III.4",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En una base de datos relacional, ¿qué concepto corresponde a \"si una tupla de una relación R1 hace referencia a una relación R2, debe referirse a una tupla que exista realmente en R2\"?",
+   "opciones": [
+    {
+     "texto": "Integridad referencial.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Integridad de dominio.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Integridad de clave.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Integridad de identidad de la entidad.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-048",
+   "numero": 48,
+   "gsi": "II.17",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La Inteligencia Artificial Distribuida (IAD) estudia la solución cooperativa de problemas por un grupo de agentes distribuidos. Tal cooperación se basa en que ninguno posee la información para resolver completamente el problema y donde un agente tiene como característica la de ser una entidad mas o menos autónoma, con conocimientos propios y de su entorno, así como con la posibilidad de interactuar con dicho entorno y otros agentes. Indique cual de los siguientes NO es un tipo de problemas estudiado con técnicas IAD:",
+   "opciones": [
+    {
+     "texto": "Cómo capacitar a los agentes para razonar y rebatir los resultados obtenidos por otros agentes.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cómo descomponer, asignar y sintetizar los resultados de los problemas entre un grupo de agentes inteligentes.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cómo capacitar a los agentes para que se comuniquen e interactúen (lenguajes de comunicación o protocolos).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cómo asegurar que los agentes actúen coherentemente al tomar decisiones o realizar acciones.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-049",
+   "numero": 49,
+   "gsi": "II.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "El objetivo del proyecto de la Web Semántica es que toda esta información sea comprensible no sólo por humanos, sino también por computadoras. Para conseguir esto se deberá codificar la semántica de los documentos web mediante lenguajes de metadatos y ontologías. Esta semántica permitirá que agentes inteligentes puedan \"entender\" el significado de los documentos, con lo que podrían asistir a usuarios. ¿Cuál de los siguientes NO es un lenguaje utilizado en la Web Semántica?",
+   "opciones": [
+    {
+     "texto": "OWL.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "XML.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "OntoFlag.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "RDF.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-050",
+   "numero": 50,
+   "gsi": "III.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Durante la fase de construcción del sistema de información contemplada en METRICA v3, ¿cuál de los siguientes NO es un participante?",
+   "opciones": [
+    {
+     "texto": "Usuarios finales.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Programadores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Administrador de bases de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Equipo de formación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-051",
+   "numero": 51,
+   "gsi": "III.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "RMI (Remote Method Invocation) permite a los objetos correr en distintas computadoras o en procesos separados para comunicarse con algún otro objeto vía llamadas a métodos remotos. ¿Cuáles de los siguientes son componentes de RMI?",
+   "opciones": [
+    {
+     "texto": "Skeletons, stubs, capa de referencia remota y transporte.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "DCE, RPC y COM.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "OMA, OMG e interfaces de dominio.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Broker, IDL y condensador de interfaces de referencias empotradas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-052",
+   "numero": 52,
+   "gsi": "III.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Tomando como referencia la metodología METRICA v3, para construir un software fiable y de calidad se deben seguir 7 fases (PSI, EVS, ASI, DSI, CSI, IAS y MSI). ¿En qué fases se centran las tareas de documentación?",
+   "opciones": [
+    {
+     "texto": "Es una tarea transversal a todas las fases.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En la fase PSI (Planificación del Sistema de Información) y en la fase EVS (Estudio de Viabilidad del Sistema).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En la fase ASI (Análisis del Sistema de Información), en la fase DSI (Diseño del Sistema de Información) y en la fase CSI (Construcción del Sistema de Información).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En la fase IAS (Implantación y Aceptación del Sistema) y en la fase MSI (Mantenimiento del Sistema de Información).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-053",
+   "numero": 53,
+   "gsi": "III.8",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": true,
+   "enunciado": "¿Cuál de las siguientes NO es una técnica utilizada en la fase de Mantenimiento de Sistemas de Información, según METRICA v3?",
+   "opciones": [
+    {
+     "texto": "Pruebas de regresión.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Catalogación.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Análisis de impacto.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Presentación y aprobación del sistema.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-054",
+   "numero": 54,
+   "gsi": "III.8",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes NO es un tipo de migración de aplicaciones?",
+   "opciones": [
+    {
+     "texto": "Migración a la nube.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Reprompting.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Refronting.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Rehosting.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-055",
+   "numero": 55,
+   "gsi": "III.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En un diagrama de comunicación UML, en el que un objeto :Agenda envía un mensaje crearEvento(DescripcionEvento desc, int prioridad) a un objeto :Calendario, ¿qué tipo de relación existe entre las clases Calendario y DescripcionEvento?",
+   "opciones": [
+    {
+     "texto": "Navegabilidad.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Dependencia.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Realización.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Herencia.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-056",
+   "numero": 56,
+   "gsi": "III.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones con respecto a los patrones de diseño es correcta?",
+   "opciones": [
+    {
+     "texto": "Se pueden clasificar como patrones de creación, de estructura y de comportamiento.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Su ámbito siempre son las clases, nunca los objetos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Son equivalentes a los frameworks.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "El patrón “Builder” es un patrón de comportamiento.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-057",
+   "numero": 57,
+   "gsi": "III.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En una arquitectura JEE de tres niveles, ¿dónde se ejecutan los componentes Enterprise Java Beans (EJB)?",
+   "opciones": [
+    {
+     "texto": "En el navegador del cliente.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En el servidor web.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En el servidor JEE.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En el servidor de base de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-058",
+   "numero": 58,
+   "gsi": "III.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes componentes NO forma parte de la arquitectura de Java Server Faces (JSF)?",
+   "opciones": [
+    {
+     "texto": "Depurador.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Validador.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Conversor.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Renderizador.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-059",
+   "numero": 59,
+   "gsi": "III.11",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Un lenguaje de programación que permita desarrollar aplicaciones de .NET Framework cumple las especificaciones de:",
+   "opciones": [
+    {
+     "texto": "Custom Language Runtime (CLR).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Native Language Generator (NLgen).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Base Class Language (BCL).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Common Language Infraestructure (CLI).",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-060",
+   "numero": 60,
+   "gsi": "III.11",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es el gestor de paquetes utilizado por .NET?",
+   "opciones": [
+    {
+     "texto": "PACMAN.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Synaptic.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "NuGet.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "YUM.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-061",
+   "numero": 61,
+   "gsi": "III.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes protocolos se utiliza para registrar y publicar servicios web?",
+   "opciones": [
+    {
+     "texto": "UDDI.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "HTML.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "SOAP.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "WSDL.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-062",
+   "numero": 62,
+   "gsi": "III.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones con respecto a JSON (Javascript Object Notation) es INCORRECTA?",
+   "opciones": [
+    {
+     "texto": "JSON está basado en un subconjunto del estándar ECMA-262.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "JSON está constituido por dos estructuras principales: una colección de pares de nombre/valor, y una lista ordenada de valores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "JSON se basa en el uso de etiquetas y atributos que permiten definir propiedades.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los mensajes JSON tienen un formato muy simple, lo que facilita una velocidad de procesamiento alta.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-063",
+   "numero": 63,
+   "gsi": "III.13",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "ISO/IEC 25000 es una familia de normas que tiene por objetivo la creación de un marco de trabajo común para evaluar la calidad de un producto sotfware. También se la conoce con el nombre de:",
+   "opciones": [
+    {
+     "texto": "SPICE (Software Process Improvement and Capability dEtermination).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "CAFES (Commun frAmework For Evaluation Software).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "SQuaRE (System and Software Quality Requirements and Evaluation).",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "SQAE (Software Quality Assessment Exercise).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-064",
+   "numero": 64,
+   "gsi": "III.13",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La metodología Goal-Question-Metrics (GQM) define tres niveles:",
+   "opciones": [
+    {
+     "texto": "Nivel órganico, nivel semiacoplado, nivel empotrado.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Nivel conceptual, nivel operacional, nivel cuantitativo.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Nivel básico, nivel intermedio, nivel detallado.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Nivel inicial, nivel medio, nivel avanzado.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-065",
+   "numero": 65,
+   "gsi": "III.14",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "El Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público:",
+   "opciones": [
+    {
+     "texto": "Tiene por objeto garantizar los requisitos de accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se aplica a todo el sector público estatal, autonómico y local con la excepción de la Administración de Justicia.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Define accesibilidad como el conjunto de principios y técnicas que se deben respetar al diseñar, construir y mantener los sitios web exclusivamente.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "No incluye como contenido accesible de los sitios web y de las aplicaciones para dispositivos móviles los procesos de identificación, autenticación, firma y pago.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-066",
+   "numero": 66,
+   "gsi": "III.14",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "El logotipo de imagen institucional del Gobierno de España, según la Guía de Comunicación Digital para la Administración General del Estado:",
+   "opciones": [
+    {
+     "texto": "Se construye para páginas web por medio de la composición de la bandera de la Unión Europea, la bandera de España y el escudo de España, con la denominación “Gobierno de España” exclusivamente.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se construye para páginas web por medio de la composición de la bandera de la Unión Europea, la bandera de España y el escudo de España, con la denominación “Gobierno de España” y la del Departamento Ministerial u Organismo responsable.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Para dispositivos monocromos, los logotipos irán en blanco y negro pero nunca en gris.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Será obligatorio incluirlo en la firma del correo electrónico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-067",
+   "numero": 67,
+   "gsi": "III.15",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cómo se denomina la división de datos y distribución entre diferentes servidores que utiliza MongoDB para escalar una base de datos horizontalmente?",
+   "opciones": [
+    {
+     "texto": "Partition.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Splitting.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Slicing.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Sharding.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-068",
+   "numero": 68,
+   "gsi": "III.15",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué plataforma permite hacer analítica Big Data e inteligencia artificial con Spark de una forma sencilla y colaborativa?",
+   "opciones": [
+    {
+     "texto": "Databricks Lakehouse Platform.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Data Lake Lakehouse Platform.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Data Mart Lakehouse Platform.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Data Warehouse Lakehouse Platform.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-069",
+   "numero": 69,
+   "gsi": "II.2",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Dentro de las funciones del sistema operativo, existen varios tipos de planificación del procesador. La planificación no apropiativa es:",
+   "opciones": [
+    {
+     "texto": "Aquella en la cual, una vez que a un proceso le toca su turno de ejecución, ya no puede ser suspendido y no se le puede arrebatar la CPU. Este esquema puede ser peligroso, ya que si el proceso contiene ciclos infinitos, el resto de los procesos pueden quedar aplazados indefinidamente.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Aquella en la cual, una vez que a un proceso le toca su turno de ejecución, ya no puede ser suspendido y no se le puede arrebatar la CPU. Este esquema nunca genera ciclos infinitos, porque el resto de los procesos no quedarán aplazados indefinidamente y eventualmente entrarán a ejecutarse.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Aquella en la que existe un reloj que lanza interrupciones periódicas en las cuales el planificador toma el control y se decide si el mismo proceso seguirá ejecutándose o se le da su turno a otro proceso.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Aquella en la que existe un reloj que lanza interrupciones periódicas en las cuales el planificador toma el control y basándose en algoritmos de prioridades, se decide si el mismo proceso seguirá ejecutándose o se le da su turno a otro proceso.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-070",
+   "numero": 70,
+   "gsi": "II.2",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Sobre la estrategia para cargar páginas (o segmentos) a la memoria RAM, se usan comúnmente dos estrategias: carga de páginas por demanda y carga de páginas anticipada. La estrategia de carga por demanda consiste en que:",
+   "opciones": [
+    {
+     "texto": "Las páginas solamente son llevadas a RAM si fueron solicitadas, es decir, si se hizo referencia a una dirección situada dentro de ellas.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se trata de predecir qué páginas serán solicitadas en el futuro inmediato y cargarlas de antemano, para que cuando se pidan ya no ocurran fallos de página.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se aproveche el fenómeno de localidad y que las páginas que se cargan previamente sean aquéllas que contienen direcciones contiguas a la dirección que se acaba de referenciar.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cuando se hace referencia a una dirección cuya página ya está en RAM, se cargan algunas páginas adyacentes.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-071",
+   "numero": 71,
+   "gsi": "II.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Según la arquitectura ANSI/SQL, a la capacidad para modificar el esquema en un nivel del sistema sin tener que modificar el esquema del nivel inmediato superior se le denomina:",
+   "opciones": [
+    {
+     "texto": "Modificación responsable.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Aislamiento de esquemas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Independencia de datos.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Compromiso de autonomía.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-072",
+   "numero": 72,
+   "gsi": "II.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué sentencia debemos utilizar para borrar el contenido de una tabla sin eliminar la estructura?",
+   "opciones": [
+    {
+     "texto": "DROP TABLE nombre_tabla",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "TRUNCATE TABLE nombre_tabla",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "DELETE TABLE nombre_tabla",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "ERASE TABLE nombre_tabla",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-073",
+   "numero": 73,
+   "gsi": "IV.4",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La matriz de prioridades de ITIL organiza los incidentes, las solicitudes, los problemas y los cambios en función de dos factores:",
+   "opciones": [
+    {
+     "texto": "Volumen de negocio afectado y duración del incidente.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Tiempo de recuperación y feedback de los usuarios.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Impacto y urgencia.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Número de incidentes y ocurrencia de los incidentes.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-074",
+   "numero": 74,
+   "gsi": "IV.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál es el nivel mínimo de recuperación que debe tener una actividad para que la consideremos como recuperada, aunque el nivel de servicio no sea el óptimo?",
+   "opciones": [
+    {
+     "texto": "ROL (Revised Operating Level).",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "RPO (Recovery Point Objective).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "MTD (Maximum Tolerable Downtime).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "RTO (Recovery Time Objective).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-075",
+   "numero": 75,
+   "gsi": "IV.4",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cómo se denomina la prueba que se realiza sobre un componente de hardware, generalmente sobre la CPU y GPU, para evaluar su rendimiento?",
+   "opciones": [
+    {
+     "texto": "KPI (Key Performance Indicators).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Benchmark.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "MIV (Media Impact Value).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "SCF (Stress Capacity Proof).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-076",
+   "numero": 76,
+   "gsi": "II.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La guía CCN-STIC 887G trata sobre la configuración segura y gestión de las cargas de trabajo en:",
+   "opciones": [
+    {
+     "texto": "AWS.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "AZURE.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "IBM Cloud.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Google Cloud.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-077",
+   "numero": 77,
+   "gsi": "IV.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Dado un sistema RAID-0, formado por un disco de 1 TB de capacidad y 1 disco de 500 GB, el tamaño de almacenamiento disponible, aproximadamente, será de:",
+   "opciones": [
+    {
+     "texto": "500 GB.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "1,5 TB.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "1 TB.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "2 TB.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-078",
+   "numero": 78,
+   "gsi": "IV.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La diferencia entre iSCSI (Internet Small Computer System Interface) y FCoE (Fibre Channel over Ethernet) es que:",
+   "opciones": [
+    {
+     "texto": "iSCSI encapsula el tráfico en tramas Ethernet, FCoE en tramas TCP/IP.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "iSCSI encapsula el tráfico en tramas TCP/IP, FCoE en tramas Ethernet.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "iSCSI es un estándar más reciente, ambas encapsulan en tramas TCP/IP.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Son nombres comerciales, ambas encapsulan en tramas Ethernet.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-079",
+   "numero": 79,
+   "gsi": "IV.5",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En un almacenamiento SAN, el término LUN se refiere a:",
+   "opciones": [
+    {
+     "texto": "Un identificador único de dispositivo de almacenamiento.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un identificador único de máquina virtual.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un identificador único para cada servidor.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un identificador único del puerto de comunicaciones.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-080",
+   "numero": 80,
+   "gsi": "IV.6",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "De los siguientes Centros de Proceso de Datos, tiene mayor eficiencia energética el que obtenga un:",
+   "opciones": [
+    {
+     "texto": "PUE de 1,3",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "PUE de 0,5",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "PUE de 5",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "PUE de 10",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-081",
+   "numero": 81,
+   "gsi": "II.1",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Un hipervisor de tipo 2, respecto a la virtualización:",
+   "opciones": [
+    {
+     "texto": "Ocupa el lugar de un sistema operativo host y programa los recursos de las máquinas virtuales directamente en el hardware.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "También llamado “nativo”, permite múltiples lenguajes de programación.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se encuentra en fase de diseño y estandarización (julio 2023).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se ejecuta en un sistema operativo convencional como una capa de software o una aplicación.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-082",
+   "numero": 82,
+   "gsi": "IV.11",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "La tecnología inalámbrica Bluetooth:",
+   "opciones": [
+    {
+     "texto": "Usa la banda de 5 GHz.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Usa la banda de 6 GHz.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Usa modulación GFSK.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Usa modulación APSK.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-083",
+   "numero": 83,
+   "gsi": "IV.11",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Zigbee es:",
+   "opciones": [
+    {
+     "texto": "Un fabricante de routers inalámbricos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un protocolo de comunicación inalámbrica.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un protocolo de cifrado de datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Una versión del S.O. Android.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-084",
+   "numero": 84,
+   "gsi": "IV.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En relación al ámbito de seguridad de la red de una organización, podríamos afirmar que:",
+   "opciones": [
+    {
+     "texto": "IDS (Intrusion Detection System) es un servidor en la red que bloquea los accesos no autorizados.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "IPS (Intrusion Prevention System) es un software que se utiliza para proteger a los sistemas de ataques y accesos no autorizados.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "SIEM (Security Information and Event Management) es la figura responsable encargada de atender las peticiones de acceso a los recursos de la organización.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "IGS (Intrusion Gateway System) combina las tareas de un IDS y un IPS, proporcionando un análisis en tiempo real de las alertas de seguridad generadas por los distintos dispositivos hardware y software de la red.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-085",
+   "numero": 85,
+   "gsi": "IV.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En una red MPLS (Multiprotocol Label Switching), el camino virtual predefinido entre dos puntos se denomina:",
+   "opciones": [
+    {
+     "texto": "LSP (Label Switched Path).",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "LSR (Label Switched Route).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "FEC (Forwarding Equivalence Class).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "FER (Forwarding Exchange Route).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-086",
+   "numero": 86,
+   "gsi": "IV.9",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué es un SNMP Trap?",
+   "opciones": [
+    {
+     "texto": "Un intento de acceso no autorizado a un dispositivo de nuestra red.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Una alerta síncrona, en respuesta a una petición de un agente SNMP.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Una alerta asíncrona, sin solicitud de un agente SNMP.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un error crítico del servicio de captura SNMP de Microsoft.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-087",
+   "numero": 87,
+   "gsi": "IV.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Se considera que un UTM (Unified Threat Management) es:",
+   "opciones": [
+    {
+     "texto": "Un protocolo de gestión de amenazas.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Lo mismo que un firewall de nueva generación (NGFW).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un dispositivo que combina múltiples funciones o servicios de seguridad (como firewall, antivirus, filtrado de contenido) en un solo dispositivo.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un protocolo de nivel de transporte.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-088",
+   "numero": 88,
+   "gsi": "IV.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En cuanto al protocolo de enrutamiento RIPv2, ¿cuál es el límite máximo de saltos para que una ruta a una red se considere alcanzable?",
+   "opciones": [
+    {
+     "texto": "15 saltos.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "7 saltos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "16 saltos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "8 saltos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-089",
+   "numero": 89,
+   "gsi": "IV.10",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "En cuanto al protocolo de enrutamiento OSPF, ¿qué información contendrá un router de un área STUB dentro de su tabla de enrutamiento?",
+   "opciones": [
+    {
+     "texto": "Una única entrada que indica al router ABR del área como router por defecto para todo el tráfico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Dos únicas entradas. Una al router ABR del área como router por defecto, y otra al router ASBR como router de salida de la organización.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Una entrada por cada una de las redes a las que está directamente conectado y una ruta al router ABR del área como router por defecto para el resto del tráfico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Una entrada por cada una de las redes a las que está directamente conectado, una entrada por cada una de las redes que forman parte del resto del sistema OSPF y una ruta por defecto para las rutas externas.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-090",
+   "numero": 90,
+   "gsi": "IV.11",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones sobre el protocolo 802.11 es correcta?",
+   "opciones": [
+    {
+     "texto": "Las 4 direcciones MAC en una cabecera MAC 802.11 no se utilizan siempre.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La combinación de los campos ToDS=0 y FromDS=0 en la cabecera MAC significa que el campo datos no llevara contenido.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La combinación de los campos ToDS=1 y FromDS=1 en la cabecera MAC significa que emisor y receptor estén en el mismo BSS (Basic Service Set).",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los paquetes RTS, CTS y ACK son paquetes de gestión de red.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-091",
+   "numero": 91,
+   "gsi": "IV.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": true,
+   "enunciado": "¿Cuál de los siguientes NO es un ataque de suplantación de identidad?",
+   "opciones": [
+    {
+     "texto": "Hijacking.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Smurf.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "IP-spoofing.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Phising.",
+     "correcta": false,
+     "explicacion": "Pregunta anulada por el tribunal.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-092",
+   "numero": 92,
+   "gsi": "IV.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes sistemas correspondería con un sistema de autenticación fuerte?",
+   "opciones": [
+    {
+     "texto": "Un sistema que utilice usuario y contraseña.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un sistema que utilice usuario, contraseña y token digital.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un sistema que utilice identificación biométrica.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un sistema que utilice usuario y código numérico.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-093",
+   "numero": 93,
+   "gsi": "IV.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes opciones es la más adecuada?",
+   "opciones": [
+    {
+     "texto": "Las listas de control de acceso (ACL) se deben colocar cerca del destino si son extendidas y cerca del origen si son estándar.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Tanto las listas de control de acceso (ACL) estándar como extendidas se deben colocar cerca del origen.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Tanto las listas de control de acceso (ACL) estándar como extendidas se deben colocar cerca del destino.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Las listas de control de acceso (ACL) se deben colocar cerca del destino si son estándar.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-094",
+   "numero": 94,
+   "gsi": "IV.13",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuáles de las siguientes son capas del modelo de la Plataforma según la norma UNE 178104?",
+   "opciones": [
+    {
+     "texto": "Adquisición/Interconexión.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Seguridad.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Transmisión.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Datos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-095",
+   "numero": 95,
+   "gsi": "IV.13",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué es la IOT?",
+   "opciones": [
+    {
+     "texto": "Es una red móvil de tecnología 5G.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Es una red de televisión sobre IP.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Es una red que interconecta todo tipo de dispositivos y objetos.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Es una red dedicada a la interconexión de operadores.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-096",
+   "numero": 96,
+   "gsi": "IV.14",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones es INCORRECTA?",
+   "opciones": [
+    {
+     "texto": "En la arquitectura TISPAN el subsistema NASS es el responsable del acceso a la red basado en perfiles de usuario.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En la arquitectura TISPAN el subsistema RACS es el responsable de la reserva de recursos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En la arquitectura TISPAN el subsistema NASS es el responsable de la asignación estática de direcciones IP.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En la arquitectura TISPAN el subsistema RACS cubre aspectos relacionados con las calidad de servicio extremo a extremo.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-097",
+   "numero": 97,
+   "gsi": "IV.15",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Que tecnología de acceso utiliza UMTS en su interfaz radio UTRA?",
+   "opciones": [
+    {
+     "texto": "TDMA.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "WCDMA.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "OFDM.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "OFDMA.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-098",
+   "numero": 98,
+   "gsi": "IV.15",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿En qué banda de frecuencias se encuadran las redes 3G en España?",
+   "opciones": [
+    {
+     "texto": "700 MHz, 1.500 MHz y 3.500 MHz.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "800 MHz, 1.500 MHz, 1.800 MHz y 2.600 MHz.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "900 MHz y 1.800 MHz.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "900 MHz y 2.100 MHz.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-099",
+   "numero": 99,
+   "gsi": "IV.16",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Qué recomendación de la ITU-R define la codificación de vídeo muy eficiente?",
+   "opciones": [
+    {
+     "texto": "H.323",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "H.265",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "H.321",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "H.264",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-100",
+   "numero": 100,
+   "gsi": "IV.14",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones es INCORRECTA con respecto al protocolo RSVP?",
+   "opciones": [
+    {
+     "texto": "Es un protocolo de reserva de recursos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Se describe en la RFC 2205.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Es un protocolo de la capa de transporte.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Permite reservar recursos para flujos bidireccionales.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-101",
+   "numero": 101,
+   "gsi": "IV.14",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de las siguientes afirmaciones es INCORRECTA con respecto a la Recomendación UIT-T Q.24: recepción de señales multifrecuencia de aparatos de teclado?",
+   "opciones": [
+    {
+     "texto": "La recepción de las señales MFPT no debe ser afectada por la aplicación del tono de indicación a marcar.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La central debe poder comprobar la presencia simultánea de una y sólo una frecuencia del grupo superior y una y sólo una frecuencia del grupo inferior.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Cada señal consiste en dos frecuencias tomadas de dos grupos de frecuencias mutuamente excluyentes (uno de frecuencias superiores y otro de frecuencias inferiores), de tres frecuencias cada uno.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "La central debe responder a las señales cuyas frecuencias se sitúen dentro de las tolerancias para la emisión MFPT.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-102",
+   "numero": 102,
+   "gsi": "IV.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "De las siguientes funciones del Consejo de Seguridad Nacional, conforme al artículo 5 del Real Decreto 43/2021, de 26 de enero, por el que se desarrolla el Real Decreto-ley 12/2018, de 7 de septiembre, de seguridad de las redes y sistemas de información, indique aquella que es INCORRECTA:",
+   "opciones": [
+    {
+     "texto": "Comunicar a la Comisión Europea la lista de los operadores de servicios esenciales nacionales establecidos para cada sector y subsector e informar a los puntos de contacto único de otros Estados sobre la intención de identificación de un operador de servicios esenciales de otro Estado miembro que ofrezca servicios en España.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Comunicar oportunamente a la Comisión Nacional para la Protección de las Infraestructuras Críticas las actualizaciones derivadas de cambios de operadores en la provisión de servicios esenciales básicos, que activarán las correspondientes notificaciones de alta o baja como operadores con incidencia en la Defensa Nacional tanto a los propios operadores como a sus equipos de respuesta a incidentes de seguridad de referencia.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Recabar de las autoridades competentes un informe anual sobre el tipo y número de incidentes comunicados, sus efectos en los servicios prestados o en otros servicios y su carácter nacional o transfronterizo dentro de la Unión Europea.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Elaborar un informe anual resumido sobre las notificaciones recibidas para remitir al grupo de cooperación antes del 15 de febrero de cada año y, posteriormente, a las autoridades competentes y a los equipos de respuesta a incidentes de seguridad de referencia, para su conocimiento.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-103",
+   "numero": 103,
+   "gsi": "I.7",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Con base en el Título X de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuál de las siguientes afirmaciones es correcta:",
+   "opciones": [
+    {
+     "texto": "Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los usuarios tienen derecho a la seguridad de las comunicaciones que transmitan y reciban a través de Internet, salvo en el caso en que éstas hubieran tenido lugar en un ámbito laboral, en cuyo caso el empresario ostentará el pleno derecho de acceso a dichas comunicaciones.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Los proveedores de servicios de Internet proporcionarán una oferta transparente de servicios en función de los condicionantes particulares técnicos y económicos.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "En materia de educación digital, no será necesario que los planes de estudio de los títulos universitarios garanticen la formación en el uso y seguridad de los medios digitales y en la garantía de los derechos fundamentales en Internet, al presumirse que el alumnado ya accede a la formación con estas competencias adquiridas con anterioridad.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-104",
+   "numero": 104,
+   "gsi": "II.17",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "Minimax es:",
+   "opciones": [
+    {
+     "texto": "Una estrategia de búsqueda ciega utilizada en diversos sistemas de IA.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Una versión muy preliminar de GPT 3.5",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un algoritmo utilizado en teoría de juegos y toma de decisiones para encontrar la estrategia óptima en situaciones de competencia o conflicto entre dos jugadores o agentes.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Un sistema de aprendizaje experto basado en Inteligencia Artificial Borrosa.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  },
+  {
+   "id": "examen-gsi-2022-105",
+   "numero": 105,
+   "gsi": "III.12",
+   "origen": "examen-gsi-2022",
+   "verificada": true,
+   "confianza": "tribunal",
+   "anulada": false,
+   "enunciado": "¿Cuál de los siguientes NO es un token de seguridad definido en las especificaciones Web Services Security (WS- Security)?",
+   "opciones": [
+    {
+     "texto": "Username Token.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Binary Security Token.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "Certificate Token.",
+     "correcta": true,
+     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    },
+    {
+     "texto": "SAML Token.",
+     "correcta": false,
+     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "fuente": "Plantilla definitiva del INAP"
+    }
+   ],
+   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+  }
+ ]
+}

@@ -33,6 +33,12 @@ export const BANCOS: Banco[] = ctx
         return true;
       })
       .map((p) => ({...p, banco: id}));
-    return {id, titulo: meta.titulo ?? fichero, preguntas};
+    return {
+      id,
+      titulo: meta.titulo ?? fichero,
+      oficial: meta.oficial === true,
+      reservado: meta.reservado === true,
+      preguntas,
+    };
   })
   .sort((a, b) => a.titulo.localeCompare(b.titulo, 'es'));

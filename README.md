@@ -39,6 +39,15 @@ Deja un `.json` en `preguntas/` y aparece solo en la web. Formato:
 }
 ```
 
+Cada pregunta lleva `tema` (número del programa de Madrid), `gsi` (tema de GSI, por ejemplo `"I.8"`) o los dos.
+
+En `meta` se puede añadir:
+
+- `"oficial": true`: examen real completo. Se puede hacer entero, en 100 minutos y con las anuladas sustituidas por reservas.
+- `"reservado": true`: se guarda para los simulacros finales y no sale en ningún otro test.
+
+Enlaces directos a un test: `?temas=I.8&n=10` (GSI) o `?temas=9,10&n=30` (Madrid).
+
 Los `id` deben ser únicos entre todos los bancos. `npm run check:preguntas` valida el formato.
 
 ## Apuntes
