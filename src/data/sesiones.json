@@ -47,12 +47,35 @@
   },
   {
     "fecha": "2026-12-31",
-    "titulo": "III.1, día 1: ciclo de vida de los sistemas",
+    "titulo": "III.1, día 2: ciclo de vida de los sistemas",
+    "pasos": [
+      {
+        "tipo": "tarea",
+        "texto": "Escribe el esquema del tema de memoria y a mano (30 min)"
+      },
+      {
+        "tipo": "test",
+        "texto": "Repite las 10 preguntas",
+        "banco": "gsi-iii1"
+      },
+      {
+        "tipo": "repaso",
+        "texto": "Repasa las que sigas fallando"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Copia el resultado y pégalo en el chat del preparador"
+      }
+    ]
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "III.4, día 1: modelado y diseño de bases de datos",
     "pasos": [
       {
         "tipo": "test",
         "texto": "Haz 10 preguntas sin haber estudiado",
-        "banco": "gsi-iii1"
+        "banco": "gsi-iii4"
       },
       {
         "tipo": "tarea",
@@ -65,35 +88,21 @@
     ]
   },
   {
-    "fecha": "2027-01-01",
-    "titulo": "III.1, día 2: ciclo de vida de los sistemas",
+    "fecha": "2027-01-02",
+    "titulo": "III.4, día 2, y repaso de la semana",
     "pasos": [
       {
         "tipo": "tarea",
-        "texto": "Escribe el esquema del tema de memoria y a mano (30 min)"
+        "texto": "Escribe el esquema de III.4 de memoria y a mano (30 min)"
       },
       {
         "tipo": "test",
-        "texto": "Repite las 10 preguntas de ayer",
-        "banco": "gsi-iii1"
+        "texto": "Repite las 10 preguntas de III.4",
+        "banco": "gsi-iii4"
       },
       {
         "tipo": "repaso",
-        "texto": "Repasa las que sigas fallando"
-      }
-    ]
-  },
-  {
-    "fecha": "2027-01-02",
-    "titulo": "Repaso de la semana: I.8 y III.1",
-    "pasos": [
-      {
-        "tipo": "repaso",
-        "texto": "Repasa todas tus falladas"
-      },
-      {
-        "tipo": "tarea",
-        "texto": "Prepara el simulacro de mañana: 100 minutos sin interrupciones"
+        "texto": "Repasa todas tus falladas de la semana"
       }
     ]
   },

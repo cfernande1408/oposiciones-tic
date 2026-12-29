@@ -1,0 +1,721 @@
+{
+ "meta": {
+  "id": "gsi-iii4",
+  "titulo": "GSI III.4: modelado y diseño de bases de datos",
+  "ia": true,
+  "nota": "Primera tanda: 10 preguntas generadas por IA a partir del temario."
+ },
+ "preguntas": [
+  {
+   "id": "gsi-iii4-001",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En el modelo entidad-relación, ¿qué caracteriza a una entidad débil por identificación?",
+   "opciones": [
+    {
+     "texto": "No tiene ningún atributo propio.",
+     "correcta": false,
+     "explicacion": "Sí puede tener atributos. Lo que no tiene es una clave que la identifique por sí sola.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Necesita la clave de la entidad de la que depende para identificarse.",
+     "correcta": true,
+     "explicacion": "Su identificador se forma con la clave de la fuerte y un atributo propio, llamado discriminante.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Solo puede participar en relaciones N:M.",
+     "correcta": false,
+     "explicacion": "Se une a la fuerte con una relación 1:N.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Puede existir aunque desaparezca la entidad fuerte.",
+     "correcta": false,
+     "explicacion": "Al contrario: si se borra la fuerte, la débil deja de tener sentido.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "Una entidad débil depende de otra. Hay dos grados: depender solo para existir, o también para identificarse.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Por existencia",
+      "Por identificación"
+     ],
+     "filas": [
+      [
+       "¿Necesita a la fuerte para existir?",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "¿Tiene clave propia?",
+       "Sí",
+       "No, usa la de la fuerte"
+      ],
+      [
+       "Ejemplo",
+       "Empleado y sus préstamos con código único",
+       "Edificio y sus aulas: aula 12 del edificio B"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Aula 12",
+      "texto": "¿de qué edificio? Si hace falta preguntarlo, es débil por identificación."
+     }
+    ],
+    "nota": "toda dependencia por identificación es también por existencia, pero no al revés.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-002",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Al pasar a tablas una relación N:M entre ALUMNO y MÓDULO, lo correcto es:",
+   "opciones": [
+    {
+     "texto": "Añadir la clave de MÓDULO como clave ajena en ALUMNO.",
+     "correcta": false,
+     "explicacion": "Solo permitiría un módulo por alumno.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Añadir la clave de ALUMNO como clave ajena en MÓDULO.",
+     "correcta": false,
+     "explicacion": "Solo permitiría un alumno por módulo.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Crear una tabla nueva cuya clave incluya las claves de ALUMNO y de MÓDULO.",
+     "correcta": true,
+     "explicacion": "Cada fila de la tabla nueva es una pareja de alumno y módulo.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Unir las dos entidades en una sola tabla.",
+     "correcta": false,
+     "explicacion": "Repetiría los datos de alumnos y módulos.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "La cardinalidad decide dónde va la clave ajena o si hace falta otra tabla.",
+    "tabla": {
+     "titulo": "De la relación a la tabla",
+     "columnas": [
+      "Relación",
+      "Qué se hace"
+     ],
+     "filas": [
+      [
+       "1:1",
+       "Clave ajena en una de las dos, o una sola tabla"
+      ],
+      [
+       "1:N",
+       "Clave ajena en el lado N"
+      ],
+      [
+       "N:M",
+       "Tabla nueva con las dos claves"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Muchos con muchos",
+      "texto": "necesitan un intermediario."
+     },
+     {
+      "titulo": "Matrícula",
+      "texto": "es la tabla que sale entre alumno y módulo."
+     }
+    ],
+    "nota": "los atributos de la relación, como la nota, van en la tabla nueva.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-003",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En una relación 1:N entre DEPARTAMENTO (1) y EMPLEADO (N), ¿dónde se coloca la clave ajena?",
+   "opciones": [
+    {
+     "texto": "En EMPLEADO.",
+     "correcta": true,
+     "explicacion": "Cada empleado apunta a su único departamento.",
+     "fuente": "—"
+    },
+    {
+     "texto": "En DEPARTAMENTO.",
+     "correcta": false,
+     "explicacion": "Un departamento tiene muchos empleados y no cabrían en una sola columna.",
+     "fuente": "—"
+    },
+    {
+     "texto": "En las dos tablas.",
+     "correcta": false,
+     "explicacion": "Sería redundante y podría crear contradicciones.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Siempre en una tercera tabla.",
+     "correcta": false,
+     "explicacion": "Solo es necesaria en las N:M, aunque a veces se use en las 1:N opcionales.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "La clave ajena va en el lado de los muchos, porque ahí cada fila apunta a una sola cosa.",
+    "tabla": {
+     "columnas": [
+      "Tabla",
+      "Filas",
+      "¿Clave ajena?"
+     ],
+     "filas": [
+      [
+       "DEPARTAMENTO",
+       "Una por departamento",
+       "No"
+      ],
+      [
+       "EMPLEADO",
+       "Una por empleado",
+       "Sí, id_departamento"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "El hijo lleva el apellido",
+      "texto": "la N guarda la referencia al 1."
+     }
+    ],
+    "nota": "si el empleado puede no tener departamento, la clave ajena admite nulos.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-004",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Una tabla guarda en la columna TELÉFONOS varios números separados por comas. ¿Qué forma normal incumple?",
+   "opciones": [
+    {
+     "texto": "La cuarta.",
+     "correcta": false,
+     "explicacion": "La 4FN trata de dependencias multivaluadas entre columnas distintas.",
+     "fuente": "—"
+    },
+    {
+     "texto": "La tercera.",
+     "correcta": false,
+     "explicacion": "La 3FN trata de dependencias transitivas.",
+     "fuente": "—"
+    },
+    {
+     "texto": "La segunda.",
+     "correcta": false,
+     "explicacion": "La 2FN trata de dependencias parciales de la clave.",
+     "fuente": "—"
+    },
+    {
+     "texto": "La primera.",
+     "correcta": true,
+     "explicacion": "La 1FN exige valores atómicos: uno por celda.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "Cada forma normal elimina un problema concreto. Si reconoces el problema, reconoces la forma.",
+    "tabla": {
+     "titulo": "Qué arregla cada una",
+     "columnas": [
+      "Forma",
+      "Elimina"
+     ],
+     "filas": [
+      [
+       "1FN",
+       "Valores múltiples en una celda"
+      ],
+      [
+       "2FN",
+       "Dependencias parciales de la clave"
+      ],
+      [
+       "3FN",
+       "Dependencias transitivas"
+      ],
+      [
+       "FNBC",
+       "Determinantes que no son clave"
+      ],
+      [
+       "4FN",
+       "Dependencias multivaluadas"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "La clave, toda la clave y nada más que la clave",
+      "texto": "1FN, 2FN y 3FN en ese orden."
+     }
+    ],
+    "nota": "cada forma exige cumplir todas las anteriores.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-005",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En la tabla LÍNEA (id_pedido, id_producto, cantidad, nombre_producto), con clave (id_pedido, id_producto), ¿qué problema hay?",
+   "opciones": [
+    {
+     "texto": "No está en 1FN, porque la clave es compuesta.",
+     "correcta": false,
+     "explicacion": "Una clave compuesta es válida en 1FN.",
+     "fuente": "—"
+    },
+    {
+     "texto": "No está en 2FN, porque nombre_producto depende solo de id_producto.",
+     "correcta": true,
+     "explicacion": "Depende de una parte de la clave: es una dependencia parcial.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Está en 3FN y no tiene ningún problema.",
+     "correcta": false,
+     "explicacion": "Si incumple la 2FN, no puede estar en 3FN.",
+     "fuente": "—"
+    },
+    {
+     "texto": "No está en 2FN, porque cantidad depende de toda la clave.",
+     "correcta": false,
+     "explicacion": "Eso es justo lo correcto: cantidad necesita pedido y producto.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "La 2FN exige que cada dato dependa de toda la clave. Solo puede fallar cuando la clave es compuesta.",
+    "tabla": {
+     "columnas": [
+      "Atributo",
+      "Depende de",
+      "¿Correcto?"
+     ],
+     "filas": [
+      [
+       "cantidad",
+       "Pedido y producto",
+       "Sí"
+      ],
+      [
+       "nombre_producto",
+       "Solo producto",
+       "No, va a PRODUCTO"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Clave simple",
+      "texto": "si está en 1FN, ya cumple la 2FN."
+     }
+    ],
+    "nota": "se arregla llevando nombre_producto a una tabla PRODUCTO.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-006",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En EMPLEADO (id, nombre, id_dept, nombre_dept), con clave id, nombre_dept depende de id_dept. ¿Qué forma normal incumple?",
+   "opciones": [
+    {
+     "texto": "La primera.",
+     "correcta": false,
+     "explicacion": "Todos los valores son atómicos.",
+     "fuente": "—"
+    },
+    {
+     "texto": "La segunda.",
+     "correcta": false,
+     "explicacion": "La clave es simple, así que no hay dependencias parciales.",
+     "fuente": "—"
+    },
+    {
+     "texto": "La tercera.",
+     "correcta": true,
+     "explicacion": "nombre_dept depende de la clave a través de id_dept: es una dependencia transitiva.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Ninguna.",
+     "correcta": false,
+     "explicacion": "Hay redundancia: el nombre del departamento se repite en cada empleado.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "En la 3FN ningún atributo que no sea clave puede depender de otro que tampoco lo sea.",
+    "tabla": {
+     "columnas": [
+      "",
+      "2FN",
+      "3FN"
+     ],
+     "filas": [
+      [
+       "Problema",
+       "Dependencia parcial",
+       "Dependencia transitiva"
+      ],
+      [
+       "Depende de",
+       "Un trozo de la clave",
+       "Otro atributo no clave"
+      ],
+      [
+       "Clave",
+       "Compuesta",
+       "Cualquiera"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Transitiva",
+      "texto": "A lleva a B y B lleva a C: id, id_dept, nombre_dept."
+     },
+     {
+      "titulo": "El amigo de mi amigo",
+      "texto": "no es un dato mío."
+     }
+    ],
+    "nota": "Métrica v3 considera suficiente llegar a la 3FN.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-007",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Qué condición exige la forma normal de Boyce-Codd (FNBC)?",
+   "opciones": [
+    {
+     "texto": "Que todo determinante sea clave candidata.",
+     "correcta": true,
+     "explicacion": "Es su definición, algo más estricta que la 3FN.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Que no haya dependencias multivaluadas.",
+     "correcta": false,
+     "explicacion": "Es la condición de la 4FN.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Que todas las claves sean simples.",
+     "correcta": false,
+     "explicacion": "Ninguna forma normal lo exige.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Que no haya valores nulos.",
+     "correcta": false,
+     "explicacion": "Los nulos se tratan con las reglas de integridad, no con la FNBC.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "Un determinante es lo que decide el valor de otro atributo. En FNBC solo pueden decidir las claves candidatas.",
+    "tabla": {
+     "columnas": [
+      "",
+      "3FN",
+      "FNBC"
+     ],
+     "filas": [
+      [
+       "Vigila",
+       "Atributos no clave",
+       "Todos los determinantes"
+      ],
+      [
+       "Exigencia",
+       "Menor",
+       "Mayor"
+      ],
+      [
+       "Al descomponer",
+       "Conserva las dependencias",
+       "Puede perder alguna"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "FNBC",
+      "texto": "solo mandan las claves."
+     }
+    ],
+    "nota": "toda tabla en FNBC está en 3FN, pero no al revés. La diferencia aparece con claves candidatas compuestas que se solapan.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-008",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Una transacción ejecuta dos veces la misma consulta con WHERE. La segunda vez aparecen filas nuevas, insertadas y confirmadas por otra. ¿Qué fenómeno es?",
+   "opciones": [
+    {
+     "texto": "Lectura sucia.",
+     "correcta": false,
+     "explicacion": "Sería leer datos sin confirmar, y aquí ya estaban confirmados.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Lectura no repetible.",
+     "correcta": false,
+     "explicacion": "Sería ver cambiada o borrada una fila que ya habías leído.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Actualización perdida.",
+     "correcta": false,
+     "explicacion": "Sería que una escritura pisara a otra.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Lectura fantasma.",
+     "correcta": true,
+     "explicacion": "Aparecen filas nuevas que cumplen la condición.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "Fíjate en qué ha cambiado: un dato sin confirmar, una fila que ya viste o el conjunto de filas.",
+    "tabla": {
+     "titulo": "Problemas de concurrencia",
+     "columnas": [
+      "Fenómeno",
+      "Qué ves"
+     ],
+     "filas": [
+      [
+       "Lectura sucia",
+       "Un dato que otro aún no confirmó"
+      ],
+      [
+       "No repetible",
+       "La misma fila, con otro valor"
+      ],
+      [
+       "Fantasma",
+       "Filas nuevas en el resultado"
+      ],
+      [
+       "Actualización perdida",
+       "Tu cambio, pisado por otro"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Fantasma",
+      "texto": "aparece alguien que antes no estaba."
+     },
+     {
+      "titulo": "No repetible",
+      "texto": "el mismo de antes, pero cambiado."
+     }
+    ],
+    "nota": "UPDATE de otra transacción suele dar lectura no repetible; INSERT, fantasma.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-009",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Según el estándar SQL, ¿cuál es el nivel de aislamiento menos estricto que evita lecturas sucias y no repetibles, aunque permite fantasmas?",
+   "opciones": [
+    {
+     "texto": "READ UNCOMMITTED.",
+     "correcta": false,
+     "explicacion": "Permite los tres fenómenos.",
+     "fuente": "—"
+    },
+    {
+     "texto": "READ COMMITTED.",
+     "correcta": false,
+     "explicacion": "Evita las sucias, pero permite las no repetibles.",
+     "fuente": "—"
+    },
+    {
+     "texto": "REPEATABLE READ.",
+     "correcta": true,
+     "explicacion": "Evita sucias y no repetibles. Según el estándar, aún permite fantasmas.",
+     "fuente": "—"
+    },
+    {
+     "texto": "SERIALIZABLE.",
+     "correcta": false,
+     "explicacion": "Evita los tres: no es el menos estricto que cumple lo pedido.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "Los niveles suben como una escalera: cada uno evita un fenómeno más.",
+    "tabla": {
+     "titulo": "La escalera del aislamiento",
+     "columnas": [
+      "Nivel",
+      "Evita"
+     ],
+     "filas": [
+      [
+       "READ UNCOMMITTED",
+       "Nada"
+      ],
+      [
+       "READ COMMITTED",
+       "Sucia"
+      ],
+      [
+       "REPEATABLE READ",
+       "Sucia y no repetible"
+      ],
+      [
+       "SERIALIZABLE",
+       "Sucia, no repetible y fantasma"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "El nombre lo dice",
+      "texto": "«repetible» evita la no repetible y «committed», leer sin confirmar."
+     }
+    ],
+    "nota": "cuanto más aislamiento, menos concurrencia. Algunos gestores evitan los fantasmas ya en REPEATABLE READ, pero el examen suele ir al estándar.",
+    "fuente": "Tema III.4"
+   }
+  },
+  {
+   "id": "gsi-iii4-010",
+   "gsi": "III.4",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Sobre el protocolo de bloqueo en dos fases (2PL), señale la afirmación correcta:",
+   "opciones": [
+    {
+     "texto": "Garantiza que nunca haya interbloqueos.",
+     "correcta": false,
+     "explicacion": "No los evita: dos transacciones pueden quedarse esperando la una a la otra.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Una transacción no puede pedir bloqueos nuevos después de liberar el primero.",
+     "correcta": true,
+     "explicacion": "Primero crece y después decrece, sin volver atrás.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Prohíbe los bloqueos compartidos.",
+     "correcta": false,
+     "explicacion": "Admite compartidos para leer y exclusivos para escribir.",
+     "fuente": "—"
+    },
+    {
+     "texto": "Es una técnica optimista que solo comprueba conflictos al final.",
+     "correcta": false,
+     "explicacion": "2PL es pesimista: bloquea antes de acceder.",
+     "fuente": "—"
+    }
+   ],
+   "teoria": {
+    "texto": "Las dos fases son pedir y soltar. En cuanto sueltas un bloqueo, ya no puedes pedir más.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Pesimista (2PL)",
+      "Optimista"
+     ],
+     "filas": [
+      [
+       "Supone",
+       "Habrá conflictos",
+       "Habrá pocos"
+      ],
+      [
+       "Actúa",
+       "Bloquea antes",
+       "Valida al confirmar"
+      ],
+      [
+       "Interbloqueo",
+       "Posible",
+       "No"
+      ],
+      [
+       "Conviene con",
+       "Muchas escrituras",
+       "Muchas lecturas"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Primero lleno la mochila",
+      "texto": "luego la vacío. No vuelvo a llenarla."
+     }
+    ],
+    "nota": "2PL asegura la serialización, no la ausencia de interbloqueos. No lo confundas con 2PC, la confirmación en dos fases de las bases de datos distribuidas.",
+    "fuente": "Conocimiento general: el bloqueo en dos fases no está en los apuntes de III.4"
+   }
+  }
+ ]
+}
