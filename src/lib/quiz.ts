@@ -5,6 +5,15 @@ export type Opcion = {
   fuente: string;
 };
 
+// Resumen propio de la norma o del tema. Se ve al corregir, se acierte o se falle.
+export type Teoria = {
+  texto: string; // la idea o diferencia clave
+  tabla?: {titulo?: string; columnas: string[]; filas: string[][]};
+  trucos?: {titulo: string; texto: string}[];
+  nota?: string;
+  fuente: string;
+  url?: string;
+};
 export type Pregunta = {
   id: string;
   numero?: number;
@@ -18,7 +27,7 @@ export type Pregunta = {
   codigo?: string;
   contexto?: string;
   opciones: Opcion[];
-  teoria?: {texto: string; fuente: string; url?: string}; // resumen de la norma o del tema
+  teoria?: Teoria;
   nota?: string;
   banco: string;
 };

@@ -698,7 +698,7 @@ button.opcionBoton:hover {
 
 .correccion h3 {
   font-size: 1rem;
-  margin: 0 0 0.4rem;
+  margin: 1rem 0 0.4rem;
 }
 
 .correccion p {
@@ -1035,4 +1035,45 @@ button.opcionBoton:hover {
 .pasoHecho span {
   text-decoration: line-through;
   color: var(--grafito-suave);
+}
+
+.tablaTeoria {
+  display: table;
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  hyphens: auto;
+  overflow-wrap: break-word;
+  margin-bottom: 1rem;
+}
+
+.tablaTeoria tr {
+  background: transparent;
+}
+
+.tablaTeoria th,
+.tablaTeoria td {
+  border: 1px solid var(--linea);
+  padding: 0.4rem 0.45rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.tablaTeoria thead th {
+  background: var(--papel-2);
+}
+
+.trucos {
+  padding-left: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.trucos li {
+  margin-bottom: 0.4rem;
+}
+
+.correccion h3:first-child {
+  margin-top: 0;
 }

@@ -733,8 +733,50 @@ function Correccion({pregunta: p, respuesta}: {pregunta: Pregunta; respuesta: nu
       ))}
       {p.teoria && (
         <>
-          <h3>Teoría</h3>
+          <h3>La clave</h3>
           <p>{p.teoria.texto}</p>
+          {p.teoria.tabla && (
+            <>
+              <h3>{p.teoria.tabla.titulo ?? 'Tabla comparativa'}</h3>
+              <div className={styles.tablaScroll}>
+                <table className={styles.tablaTeoria}>
+                  <thead>
+                    <tr>
+                      {p.teoria.tabla.columnas.map((c, i) => (
+                        <th key={i} scope="col">
+                          {c}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {p.teoria.tabla.filas.map((f, i) => (
+                      <tr key={i}>
+                        {f.map((c, j) => (j === 0 ? <th key={j} scope="row">{c}</th> : <td key={j}>{c}</td>))}
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
+          {p.teoria.trucos && (
+            <>
+              <h3>Para no confundirte</h3>
+              <ul className={styles.trucos}>
+                {p.teoria.trucos.map((t) => (
+                  <li key={t.titulo}>
+                    <strong>{t.titulo}:</strong> {t.texto}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {p.teoria.nota && (
+            <p>
+              <strong>Ojo:</strong> {p.teoria.nota}
+            </p>
+          )}
           <p className={styles.fuente}>
             {p.teoria.url ? (
               <a href={p.teoria.url} target="_blank" rel="noreferrer">

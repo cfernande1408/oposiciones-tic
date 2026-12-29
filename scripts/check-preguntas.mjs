@@ -39,6 +39,8 @@ for (const f of ficheros) {
     else ids.set(p.id, f);
     if (!p.enunciado) fallo(f, `${ref} sin enunciado`);
     if (p.teoria && (!p.teoria.texto || !p.teoria.fuente)) fallo(f, `${ref} tiene una teoría sin texto o sin fuente`);
+    const tabla = p.teoria?.tabla;
+    if (tabla && tabla.filas.some((x) => x.length !== tabla.columnas.length)) fallo(f, `${ref}: la tabla de teoría tiene filas con distinto número de columnas`);
     if (p.tema == null && !p.gsi) fallo(f, `${ref} necesita "tema" (Madrid) o "gsi"`);
     if (p.gsi && !temaGsiValido(p.gsi)) fallo(f, `${ref} tiene un tema GSI no válido: ${p.gsi}`);
     if (!Array.isArray(p.opciones) || p.opciones.length < 2) {

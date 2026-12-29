@@ -41,7 +41,7 @@ Deja un `.json` en `preguntas/` y aparece solo en la web. Formato:
 
 Cada pregunta lleva `tema` (número del programa de Madrid), `gsi` (tema de GSI, por ejemplo `"I.8"`) o los dos.
 
-`teoria` es opcional: `{"texto", "fuente", "url"}`. Sale debajo de las opciones al corregir. El texto es un resumen propio, no una copia de los apuntes.
+`teoria` es opcional: `texto` (la idea clave) y `fuente`, más `tabla` (`columnas` y `filas`), `trucos` (`titulo` y `texto`), `nota` y `url` si aportan. Sale debajo de las opciones al corregir. El texto es un resumen propio, no una copia de los apuntes.
 
 En `meta` se puede añadir:
 

@@ -40,11 +40,50 @@
     }
    ],
    "teoria": {
-    "texto": "La Administración debe resolver y notificar siempre. El plazo máximo es el que fije la norma del procedimiento, con un tope de 6 meses que solo pueden superar una norma con rango de ley o el Derecho de la UE. Si la norma no fija plazo, se aplican 3 meses. Se cuenta desde el acuerdo de inicio si es de oficio, o desde la entrada de la solicitud en el registro electrónico si es a solicitud.",
+    "texto": "Hay dos cifras y responden a preguntas distintas. Los 6 meses son el tope que una norma puede fijar. Los 3 meses son el plazo que se aplica cuando la norma no dice nada.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Tope máximo",
+      "Plazo supletorio"
+     ],
+     "filas": [
+      [
+       "¿Cuánto?",
+       "6 meses",
+       "3 meses"
+      ],
+      [
+       "¿Cuándo se aplica?",
+       "La norma del procedimiento fija un plazo",
+       "La norma no fija ningún plazo"
+      ],
+      [
+       "¿Se puede superar?",
+       "Sí, por norma con rango de ley o Derecho de la UE",
+       "No procede: es el plazo por defecto"
+      ],
+      [
+       "Artículo",
+       "21.2",
+       "21.3"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "6, el techo",
+      "texto": "la norma puede poner menos, pero no más. Solo una ley o la UE suben el techo."
+     },
+     {
+      "titulo": "3, el relleno",
+      "texto": "cubre el hueco cuando la norma se calla."
+     }
+    ],
+    "nota": "el plazo cuenta desde el acuerdo de inicio si es de oficio, y desde la entrada de la solicitud en el registro electrónico si es a solicitud.",
     "fuente": "Ley 39/2015, art. 21, apartados 1 a 3",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
-   },
-   "nota": "Trampa típica: confundir el tope (6 meses) con el plazo supletorio (3 meses)."
+   }
   },
   {
    "id": "gsi-i8-002",
@@ -81,8 +120,44 @@
     }
    ],
    "teoria": {
-    "texto": "En los procedimientos a solicitud del interesado, el silencio es estimatorio como regla general. Es desestimatorio en los casos que señala el artículo: derecho de petición, transferencia de facultades sobre dominio o servicio público, actividades que puedan dañar el medio ambiente, responsabilidad patrimonial, impugnación de actos y revisión de oficio iniciada a solicitud. En los procedimientos de oficio rige el art. 25.",
-    "fuente": "Ley 39/2015, arts. 24.1 y 25",
+    "texto": "Lo primero es mirar quién inició el procedimiento. Si lo inició el interesado, el silencio es positivo como regla general, con una lista de excepciones. Si lo inició la Administración, las reglas son otras.",
+    "tabla": {
+     "titulo": "Efecto según quién inicia",
+     "columnas": [
+      "Inicio",
+      "Efecto del silencio"
+     ],
+     "filas": [
+      [
+       "A solicitud, regla general",
+       "Estimatorio (positivo)"
+      ],
+      [
+       "A solicitud, excepciones",
+       "Desestimatorio (negativo)"
+      ],
+      [
+       "De oficio, con posibles derechos favorables",
+       "Los comparecidos pueden entender desestimadas sus pretensiones"
+      ],
+      [
+       "De oficio, sancionador o de gravamen",
+       "Caducidad"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Pido y callan",
+      "texto": "en principio, me lo han concedido."
+     },
+     {
+      "titulo": "Excepciones",
+      "texto": "petición, dominio o servicio público, medio ambiente, responsabilidad patrimonial, recursos y revisión de oficio."
+     }
+    ],
+    "nota": "hay una excepción dentro de los recursos. Si recurres en alzada una desestimación por silencio y tampoco te contestan en plazo, la alzada se entiende estimada, salvo en las materias exceptuadas.",
+    "fuente": "Ley 39/2015, arts. 24 y 25",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
    }
   },
@@ -121,11 +196,55 @@
     }
    ],
    "teoria": {
-    "texto": "Los plazos por días son hábiles si no se dice otra cosa: no cuentan sábados, domingos ni festivos. Los plazos por meses o años empiezan al día siguiente de la notificación y vencen el mismo día ordinal en que se produjo. Si ese día no existe en el mes de vencimiento, vencen el último día del mes. Si el último día es inhábil, pasan al primer día hábil siguiente.",
+    "texto": "Los plazos por días y por meses se cuentan de forma distinta. En días se saltan los inhábiles. En meses se va de fecha a fecha, y el vencimiento es el mismo número de día en que se notificó.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Por días",
+      "Por meses o años"
+     ],
+     "filas": [
+      [
+       "Empieza",
+       "El día siguiente a la notificación",
+       "El día siguiente a la notificación"
+      ],
+      [
+       "Qué cuenta",
+       "Solo días hábiles, salvo que se diga otra cosa",
+       "Todos los días, de fecha a fecha"
+      ],
+      [
+       "Vence",
+       "Al agotar los días",
+       "El mismo número de día de la notificación"
+      ],
+      [
+       "Si ese día no existe",
+       "No aplica",
+       "El último día del mes"
+      ],
+      [
+       "Último día inhábil",
+       "Primer día hábil siguiente",
+       "Primer día hábil siguiente"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Mismo número",
+      "texto": "notificado el 15, vence el 15. Que el cómputo empiece el 16 no cambia el vencimiento."
+     },
+     {
+      "titulo": "31 en un mes de 30",
+      "texto": "te quedas en el 30, no saltas al día 1."
+     }
+    ],
+    "nota": "los sábados son inhábiles, igual que los domingos y los festivos.",
     "fuente": "Ley 39/2015, art. 30, apartados 2, 4 y 5",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
-   },
-   "nota": "Si el último día fuera inhábil, el plazo se prorrogaría al primer día hábil siguiente (art. 30.5)."
+   }
   },
   {
    "id": "gsi-i8-004",
@@ -162,8 +281,48 @@
     }
    ],
    "teoria": {
-    "texto": "La Administración puede ampliar un plazo, de oficio o a petición de los interesados, hasta la mitad del plazo inicial y sin perjudicar a terceros. La petición y la decisión tienen que producirse antes de que venza. El acuerdo se notifica a los interesados.",
-    "fuente": "Ley 39/2015, art. 32, apartados 1 y 3",
+    "texto": "Ampliar un plazo es añadir tiempo, como mucho la mitad del inicial y siempre antes de que venza. No la confundas con la tramitación de urgencia, que hace lo contrario: reduce los plazos a la mitad.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Ampliación",
+      "Urgencia"
+     ],
+     "filas": [
+      [
+       "Efecto",
+       "Suma hasta la mitad del plazo",
+       "Reduce los plazos a la mitad"
+      ],
+      [
+       "Quién la activa",
+       "De oficio o a petición del interesado",
+       "De oficio o a petición del interesado"
+      ],
+      [
+       "Límite",
+       "Antes de vencer y sin perjudicar a terceros",
+       "No afecta a solicitudes ni a recursos"
+      ],
+      [
+       "Artículo",
+       "32",
+       "33"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Plazo de 10 días",
+      "texto": "ampliado llega como máximo a 15. Con urgencia se queda en 5."
+     },
+     {
+      "titulo": "Plazo vencido",
+      "texto": "ya no se puede ampliar: no se resucita."
+     }
+    ],
+    "nota": "el art. 32 tiene reglas propias para incidencias técnicas y ciberincidentes, en los apartados 4 y 5.",
+    "fuente": "Ley 39/2015, arts. 32 y 33",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32"
    }
   },
@@ -202,11 +361,55 @@
     }
    ],
    "teoria": {
-    "texto": "Son nulos solo los actos de la lista del art. 47: lesión de derechos susceptibles de amparo, incompetencia manifiesta por materia o territorio, contenido imposible, infracción penal, omisión total del procedimiento y otros casos previstos por ley. Cualquier otra infracción del ordenamiento, incluida la desviación de poder, hace el acto anulable. El defecto de forma solo anula si impide al acto alcanzar su fin o causa indefensión.",
+    "texto": "La nulidad es la excepción y tiene una lista cerrada. La anulabilidad es la regla general para el resto de infracciones, incluida la desviación de poder.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Nulidad de pleno derecho",
+      "Anulabilidad"
+     ],
+     "filas": [
+      [
+       "Casos",
+       "Los del art. 47 y los que fije una ley",
+       "Cualquier otra infracción del ordenamiento"
+      ],
+      [
+       "Ejemplos",
+       "Contenido imposible, delito, sin procedimiento",
+       "Desviación de poder, defecto de forma con indefensión"
+      ],
+      [
+       "Incompetencia",
+       "Manifiesta, por materia o territorio",
+       "Las demás, como la jerárquica"
+      ],
+      [
+       "¿Se puede convalidar?",
+       "No",
+       "Sí"
+      ],
+      [
+       "Artículo",
+       "47",
+       "48"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Nulo",
+      "texto": "lo gravísimo. Si no está en la lista del art. 47, no es nulo."
+     },
+     {
+      "titulo": "Desviación de poder",
+      "texto": "usar una potestad para un fin distinto del previsto. Suena grave, pero es anulable."
+     }
+    ],
+    "nota": "el defecto de forma solo anula si el acto no puede alcanzar su fin o si deja indefenso al interesado.",
     "fuente": "Ley 39/2015, arts. 47.1 y 48",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
-   },
-   "nota": "Es una pregunta clásica: la expresión «desviación de poder» aparece en el art. 48.1, no en el 47."
+   }
   },
   {
    "id": "gsi-i8-006",
@@ -243,11 +446,60 @@
     }
    ],
    "teoria": {
-    "texto": "Alzada: contra actos que no agotan la vía administrativa. Un mes para interponerla si el acto es expreso, en cualquier momento si no lo es, y tres meses para resolver. Reposición: potestativa, contra actos que sí la agotan. Un mes para interponerla si el acto es expreso y un mes para resolver.",
+    "texto": "La diferencia principal está en si el acto pone fin o no a la vía administrativa, y en quién resuelve el recurso.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Alzada",
+      "Reposición"
+     ],
+     "filas": [
+      [
+       "¿Cuándo?",
+       "El acto no pone fin a la vía administrativa",
+       "El acto sí pone fin a la vía administrativa"
+      ],
+      [
+       "¿Es obligatorio?",
+       "Sí, antes de ir al juez",
+       "No, es potestativo"
+      ],
+      [
+       "¿Quién resuelve?",
+       "El superior jerárquico",
+       "El mismo órgano que dictó el acto"
+      ],
+      [
+       "Interponer",
+       "1 mes si el acto es expreso",
+       "1 mes si el acto es expreso"
+      ],
+      [
+       "Resolver",
+       "3 meses",
+       "1 mes"
+      ],
+      [
+       "Artículos",
+       "121 y 122",
+       "123 y 124"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Alzada",
+      "texto": "alzas la vista hacia el jefe. Como hay que subir un piso, tarda más: 3 meses."
+     },
+     {
+      "titulo": "Reposición",
+      "texto": "se repone en el mismo sitio. Lo mira el mismo órgano, así que basta con 1 mes."
+     }
+    ],
+    "nota": "si interpones reposición, no puedes ir al contencioso hasta que se resuelva o se desestime por silencio. Si el acto no es expreso, ambos recursos se pueden interponer en cualquier momento.",
     "fuente": "Ley 39/2015, arts. 121 a 124",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
-   },
-   "nota": "Alzada: 1 y 3. Reposición: 1 y 1. Si el acto no es expreso, se pueden interponer en cualquier momento."
+   }
   },
   {
    "id": "gsi-i8-007",
@@ -284,7 +536,47 @@
     }
    ],
    "teoria": {
-    "texto": "La delegación transfiere el ejercicio de la competencia, no la titularidad, y cabe aunque el órgano delegado no dependa del delegante. No se pueden delegar: las relaciones con la Jefatura del Estado, la Presidencia del Gobierno, las Cortes y las instituciones autonómicas equivalentes; las disposiciones de carácter general; la resolución de recursos en el órgano que dictó el acto recurrido; y lo que prohíba una ley.",
+    "texto": "Delegar es ceder el ejercicio de una competencia, no su titularidad. Casi todo se puede delegar, salvo una lista corta de materias.",
+    "tabla": {
+     "titulo": "Qué se puede delegar",
+     "columnas": [
+      "Materia",
+      "¿Se puede delegar?"
+     ],
+     "filas": [
+      [
+       "Relaciones con la Jefatura del Estado, el Gobierno, las Cortes y las instituciones autonómicas",
+       "No"
+      ],
+      [
+       "Disposiciones de carácter general",
+       "No"
+      ],
+      [
+       "Resolver recursos en el órgano que dictó el acto recurrido",
+       "No"
+      ],
+      [
+       "Lo que prohíba una norma con rango de ley",
+       "No"
+      ],
+      [
+       "El resto de competencias",
+       "Sí, aunque no haya dependencia jerárquica"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Regla de las tres R",
+      "texto": "Relaciones con las altas instituciones, Reglamentos y Recursos contra uno mismo no se delegan."
+     },
+     {
+      "titulo": "Delegar no es regalar",
+      "texto": "los actos del delegado se consideran dictados por el órgano delegante."
+     }
+    ],
+    "nota": "la delegación se publica en el boletín oficial y se puede revocar en cualquier momento. Salvo que una ley lo autorice, lo recibido por delegación no se vuelve a delegar.",
     "fuente": "Ley 40/2015, art. 9, apartados 1 y 2",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
    }
@@ -324,8 +616,47 @@
     }
    ],
    "teoria": {
-    "texto": "Un órgano superior puede asumir uno o varios asuntos concretos de un órgano dependiente cuando lo aconsejen circunstancias técnicas, económicas, sociales, jurídicas o territoriales. Exige acuerdo motivado y notificado a los interesados, si los hay. Ese acuerdo no se recurre por separado: se impugna al recurrir la resolución final. No la confundas con la encomienda de gestión (art. 11), que encarga actividades materiales o técnicas.",
-    "fuente": "Ley 40/2015, arts. 10 y 11",
+    "texto": "En la avocación, el superior se queda con un asunto concreto de un órgano inferior. En la delegación, la competencia pasa a otro órgano de forma general. En la encomienda no se mueve la competencia, solo el trabajo material. En ninguna de las tres cambia la titularidad.",
+    "tabla": {
+     "columnas": [
+      "Figura",
+      "Qué pasa",
+      "Alcance"
+     ],
+     "filas": [
+      [
+       "Avocación (art. 10)",
+       "El superior asume un asunto del inferior",
+       "Uno o varios asuntos"
+      ],
+      [
+       "Delegación (art. 9)",
+       "Otro órgano ejerce la competencia",
+       "General"
+      ],
+      [
+       "Encomienda (art. 11)",
+       "Otro hace tareas materiales o técnicas",
+       "Actividades concretas"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Avocar",
+      "texto": "es llamar hacia arriba: «este expediente me lo quedo yo»."
+     },
+     {
+      "titulo": "Delegar",
+      "texto": "es soltar hacia otro: «ocúpate tú de esto»."
+     },
+     {
+      "titulo": "Encomendar",
+      "texto": "es encargar el trabajo: «prepáramelo, pero decido yo»."
+     }
+    ],
+    "nota": "el acuerdo de avocación debe estar motivado y notificarse a los interesados. No tiene recurso propio: se discute al recurrir la resolución final.",
+    "fuente": "Ley 40/2015, arts. 9 a 11",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a10"
    }
   },
@@ -364,11 +695,46 @@
     }
    ],
    "teoria": {
-    "texto": "Hay cuatro supuestos de interinidad: plaza vacante, con un máximo de 3 años; sustitución transitoria del titular, el tiempo estrictamente necesario; programas temporales, hasta 3 años ampliables 12 meses por ley de Función Pública; y exceso o acumulación de tareas, hasta 9 meses dentro de un período de 18.",
+    "texto": "Hay cuatro motivos para nombrar funcionarios interinos y cada uno tiene su propio límite. El examen suele cambiar el plazo de uno por el de otro.",
+    "tabla": {
+     "titulo": "Motivos y plazos",
+     "columnas": [
+      "Motivo",
+      "Duración máxima"
+     ],
+     "filas": [
+      [
+       "Plaza vacante",
+       "3 años"
+      ],
+      [
+       "Sustitución del titular",
+       "El tiempo estrictamente necesario"
+      ],
+      [
+       "Programa temporal",
+       "3 años, ampliables 12 meses por ley de Función Pública"
+      ],
+      [
+       "Exceso o acumulación de tareas",
+       "9 meses dentro de un período de 18"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "9 en 18",
+      "texto": "la acumulación de tareas ocupa como máximo la mitad del período."
+     },
+     {
+      "titulo": "3 y 3",
+      "texto": "vacante y programa comparten los 3 años, pero solo el programa se amplía 12 meses."
+     }
+    ],
+    "nota": "el límite antiguo de la acumulación de tareas era de 6 meses en 12. Si ves esa opción, es la trampa.",
     "fuente": "TREBEP, art. 10.1",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
-   },
-   "nota": "Regla para memorizar: 9 dentro de 18."
+   }
   },
   {
    "id": "gsi-i8-010",
@@ -405,11 +771,51 @@
     }
    ],
    "teoria": {
-    "texto": "Prescripción de las faltas: muy graves, 3 años; graves, 2 años; leves, 6 meses. Prescripción de las sanciones: por faltas muy graves, 3 años; por graves, 2 años; por leves, 1 año. La falta cuenta desde que se comete, o desde que cesa si es continuada. La sanción, desde que es firme la resolución.",
+    "texto": "Faltas y sanciones prescriben casi igual. Solo cambian en las leves: la falta prescribe a los 6 meses y la sanción, al año.",
+    "tabla": {
+     "titulo": "Plazos de prescripción",
+     "columnas": [
+      "Gravedad",
+      "La falta",
+      "La sanción"
+     ],
+     "filas": [
+      [
+       "Muy grave",
+       "3 años",
+       "3 años"
+      ],
+      [
+       "Grave",
+       "2 años",
+       "2 años"
+      ],
+      [
+       "Leve",
+       "6 meses",
+       "1 año"
+      ],
+      [
+       "Desde cuándo",
+       "Desde que se comete",
+       "Desde que es firme la resolución"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "3, 2 y se parte",
+      "texto": "la cuenta baja 3, 2, 1. Solo la falta leve rompe la serie y se queda en medio año."
+     },
+     {
+      "titulo": "Falta o sanción",
+      "texto": "lee bien el enunciado: el examen mezcla las dos en la misma pregunta."
+     }
+    ],
+    "nota": "si la falta es continuada, el plazo empieza cuando deja de cometerse.",
     "fuente": "TREBEP, art. 97",
     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a97"
-   },
-   "nota": "La única diferencia entre las dos series está en las leves: falta, 6 meses; sanción, 1 año."
+   }
   }
  ]
 }
