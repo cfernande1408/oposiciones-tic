@@ -24,7 +24,11 @@
     "pasos": [
       {
         "tipo": "tarea",
-        "texto": "Escribe el esquema del tema de memoria y a mano (30 min)"
+        "texto": "Estudia el esquema de I.8 que tienes en el chat (30 min)"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Escríbelo de memoria y a mano, y compáralo (30 min)"
       },
       {
         "tipo": "test",
@@ -34,6 +38,10 @@
       {
         "tipo": "repaso",
         "texto": "Repasa las que sigas fallando"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Copia el resultado y pégalo en el chat del preparador"
       }
     ]
   },
