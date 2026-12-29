@@ -39,6 +39,11 @@
      "fuente": "Ley 39/2015 art. 21.2"
     }
    ],
+   "teoria": {
+    "texto": "La Administración debe resolver y notificar siempre. El plazo máximo es el que fije la norma del procedimiento, con un tope de 6 meses que solo pueden superar una norma con rango de ley o el Derecho de la UE. Si la norma no fija plazo, se aplican 3 meses. Se cuenta desde el acuerdo de inicio si es de oficio, o desde la entrada de la solicitud en el registro electrónico si es a solicitud.",
+    "fuente": "Ley 39/2015, art. 21, apartados 1 a 3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a21"
+   },
    "nota": "Trampa típica: confundir el tope (6 meses) con el plazo supletorio (3 meses)."
   },
   {
@@ -74,7 +79,12 @@
      "explicacion": "Es una de las excepciones del art. 24.1, junto con el derecho de petición, el dominio o servicio público, el medio ambiente, la impugnación de actos y la revisión de oficio iniciada a solicitud.",
      "fuente": "Ley 39/2015 art. 24.1"
     }
-   ]
+   ],
+   "teoria": {
+    "texto": "En los procedimientos a solicitud del interesado, el silencio es estimatorio como regla general. Es desestimatorio en los casos que señala el artículo: derecho de petición, transferencia de facultades sobre dominio o servicio público, actividades que puedan dañar el medio ambiente, responsabilidad patrimonial, impugnación de actos y revisión de oficio iniciada a solicitud. En los procedimientos de oficio rige el art. 25.",
+    "fuente": "Ley 39/2015, arts. 24.1 y 25",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a24"
+   }
   },
   {
    "id": "gsi-i8-003",
@@ -110,6 +120,11 @@
      "fuente": "Ley 39/2015 art. 30.4"
     }
    ],
+   "teoria": {
+    "texto": "Los plazos por días son hábiles si no se dice otra cosa: no cuentan sábados, domingos ni festivos. Los plazos por meses o años empiezan al día siguiente de la notificación y vencen el mismo día ordinal en que se produjo. Si ese día no existe en el mes de vencimiento, vencen el último día del mes. Si el último día es inhábil, pasan al primer día hábil siguiente.",
+    "fuente": "Ley 39/2015, art. 30, apartados 2, 4 y 5",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a30"
+   },
    "nota": "Si el último día fuera inhábil, el plazo se prorrogaría al primer día hábil siguiente (art. 30.5)."
   },
   {
@@ -145,7 +160,12 @@
      "explicacion": "También puede concederla de oficio la Administración, salvo precepto en contrario.",
      "fuente": "Ley 39/2015 art. 32.1"
     }
-   ]
+   ],
+   "teoria": {
+    "texto": "La Administración puede ampliar un plazo, de oficio o a petición de los interesados, hasta la mitad del plazo inicial y sin perjudicar a terceros. La petición y la decisión tienen que producirse antes de que venza. El acuerdo se notifica a los interesados.",
+    "fuente": "Ley 39/2015, art. 32, apartados 1 y 3",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a32"
+   }
   },
   {
    "id": "gsi-i8-005",
@@ -181,6 +201,11 @@
      "fuente": "Ley 39/2015 arts. 47 y 48"
     }
    ],
+   "teoria": {
+    "texto": "Son nulos solo los actos de la lista del art. 47: lesión de derechos susceptibles de amparo, incompetencia manifiesta por materia o territorio, contenido imposible, infracción penal, omisión total del procedimiento y otros casos previstos por ley. Cualquier otra infracción del ordenamiento, incluida la desviación de poder, hace el acto anulable. El defecto de forma solo anula si impide al acto alcanzar su fin o causa indefensión.",
+    "fuente": "Ley 39/2015, arts. 47.1 y 48",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a48"
+   },
    "nota": "Es una pregunta clásica: la expresión «desviación de poder» aparece en el art. 48.1, no en el 47."
   },
   {
@@ -217,6 +242,11 @@
      "fuente": "Ley 39/2015 art. 122"
     }
    ],
+   "teoria": {
+    "texto": "Alzada: contra actos que no agotan la vía administrativa. Un mes para interponerla si el acto es expreso, en cualquier momento si no lo es, y tres meses para resolver. Reposición: potestativa, contra actos que sí la agotan. Un mes para interponerla si el acto es expreso y un mes para resolver.",
+    "fuente": "Ley 39/2015, arts. 121 a 124",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a122"
+   },
    "nota": "Alzada: 1 y 3. Reposición: 1 y 1. Si el acto no es expreso, se pueden interponer en cualquier momento."
   },
   {
@@ -252,7 +282,12 @@
      "explicacion": "No figura entre las materias indelegables con carácter general.",
      "fuente": "Ley 40/2015 art. 9.2"
     }
-   ]
+   ],
+   "teoria": {
+    "texto": "La delegación transfiere el ejercicio de la competencia, no la titularidad, y cabe aunque el órgano delegado no dependa del delegante. No se pueden delegar: las relaciones con la Jefatura del Estado, la Presidencia del Gobierno, las Cortes y las instituciones autonómicas equivalentes; las disposiciones de carácter general; la resolución de recursos en el órgano que dictó el acto recurrido; y lo que prohíba una ley.",
+    "fuente": "Ley 40/2015, art. 9, apartados 1 y 2",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a9"
+   }
   },
   {
    "id": "gsi-i8-008",
@@ -287,7 +322,12 @@
      "explicacion": "Esa es la encomienda de gestión, del art. 11.",
      "fuente": "Ley 40/2015 art. 11"
     }
-   ]
+   ],
+   "teoria": {
+    "texto": "Un órgano superior puede asumir uno o varios asuntos concretos de un órgano dependiente cuando lo aconsejen circunstancias técnicas, económicas, sociales, jurídicas o territoriales. Exige acuerdo motivado y notificado a los interesados, si los hay. Ese acuerdo no se recurre por separado: se impugna al recurrir la resolución final. No la confundas con la encomienda de gestión (art. 11), que encarga actividades materiales o técnicas.",
+    "fuente": "Ley 40/2015, arts. 10 y 11",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566#a10"
+   }
   },
   {
    "id": "gsi-i8-009",
@@ -323,6 +363,11 @@
      "fuente": "TREBEP (RDL 5/2015) art. 10.1.d)"
     }
    ],
+   "teoria": {
+    "texto": "Hay cuatro supuestos de interinidad: plaza vacante, con un máximo de 3 años; sustitución transitoria del titular, el tiempo estrictamente necesario; programas temporales, hasta 3 años ampliables 12 meses por ley de Función Pública; y exceso o acumulación de tareas, hasta 9 meses dentro de un período de 18.",
+    "fuente": "TREBEP, art. 10.1",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a10"
+   },
    "nota": "Regla para memorizar: 9 dentro de 18."
   },
   {
@@ -359,6 +404,11 @@
      "fuente": "TREBEP (RDL 5/2015) art. 97.1"
     }
    ],
+   "teoria": {
+    "texto": "Prescripción de las faltas: muy graves, 3 años; graves, 2 años; leves, 6 meses. Prescripción de las sanciones: por faltas muy graves, 3 años; por graves, 2 años; por leves, 1 año. La falta cuenta desde que se comete, o desde que cesa si es continuada. La sanción, desde que es firme la resolución.",
+    "fuente": "TREBEP, art. 97",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a97"
+   },
    "nota": "La única diferencia entre las dos series está en las leves: falta, 6 meses; sanción, 1 año."
   }
  ]

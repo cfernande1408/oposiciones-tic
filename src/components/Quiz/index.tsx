@@ -701,6 +701,55 @@ function Hoja({
 /* Pregunta con sus opciones                                          */
 /* ------------------------------------------------------------------ */
 
+function Razon({opcion: o, letra}: {opcion: Pregunta['opciones'][number]; letra: string}) {
+  return (
+    <div className={styles.razon}>
+      <p>
+        <strong>{letra}.</strong> {o.explicacion}
+      </p>
+      {o.fuente && o.fuente !== '—' && <p className={styles.fuente}>Fuente: {o.fuente}</p>}
+    </div>
+  );
+}
+
+// Debajo de las opciones: por qué, teoría y, plegado, el resto de opciones.
+function Correccion({pregunta: p, respuesta}: {pregunta: Pregunta; respuesta: number | null}) {
+  const correcta = indiceCorrecta(p);
+  const principales = [...new Set([correcta, respuesta ?? -1])].filter((j) => j >= 0);
+  const resto = p.opciones.map((_, j) => j).filter((j) => !principales.includes(j));
+  return (
+    <section className={styles.correccion} aria-label="Explicación">
+      {principales.length > 0 && <h3>Por qué</h3>}
+      {principales.map((j) => (
+        <Razon key={j} opcion={p.opciones[j]} letra={LETRAS[j]} />
+      ))}
+      {p.teoria && (
+        <>
+          <h3>Teoría</h3>
+          <p>{p.teoria.texto}</p>
+          <p className={styles.fuente}>
+            {p.teoria.url ? (
+              <a href={p.teoria.url} target="_blank" rel="noreferrer">
+                {p.teoria.fuente}
+              </a>
+            ) : (
+              p.teoria.fuente
+            )}
+          </p>
+        </>
+      )}
+      {resto.length > 0 && (
+        <details>
+          <summary>Por qué no las otras</summary>
+          {resto.map((j) => (
+            <Razon key={j} opcion={p.opciones[j]} letra={LETRAS[j]} />
+          ))}
+        </details>
+      )}
+    </section>
+  );
+}
+
 function PreguntaVista({
   pregunta: p,
   respuesta,
@@ -776,19 +825,17 @@ function PreguntaVista({
               ) : (
                 <div className={styles.opcionBoton}>{contenido}</div>
               )}
-              {revelada && (
-                <div className={styles.explicacion}>
-                  <p className={styles.veredicto}>
-                    {o.correcta ? 'Correcta' : elegida ? 'Tu respuesta, incorrecta' : 'Incorrecta'}
-                  </p>
-                  <p>{o.explicacion}</p>
-                  {o.fuente && o.fuente !== '—' && <p className={styles.fuente}>Fuente: {o.fuente}</p>}
-                </div>
+              {revelada && !p.anulada && (o.correcta || elegida) && (
+                <p className={clsx(styles.veredicto, styles.veredictoOpcion)}>
+                  {o.correcta ? (elegida ? 'Tu respuesta, correcta' : 'Correcta') : 'Tu respuesta, incorrecta'}
+                </p>
               )}
             </li>
           );
         })}
       </ol>
+
+      {revelada && <Correccion pregunta={p} respuesta={respuesta} />}
 
       {revelada && (p.nota || p.confianza === 'media') && (
         <aside className={styles.nota}>

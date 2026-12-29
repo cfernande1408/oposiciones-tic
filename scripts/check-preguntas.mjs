@@ -38,6 +38,7 @@ for (const f of ficheros) {
     else if (ids.has(p.id)) fallo(f, `id ${p.id} repetido (también en ${ids.get(p.id)})`);
     else ids.set(p.id, f);
     if (!p.enunciado) fallo(f, `${ref} sin enunciado`);
+    if (p.teoria && (!p.teoria.texto || !p.teoria.fuente)) fallo(f, `${ref} tiene una teoría sin texto o sin fuente`);
     if (p.tema == null && !p.gsi) fallo(f, `${ref} necesita "tema" (Madrid) o "gsi"`);
     if (p.gsi && !temaGsiValido(p.gsi)) fallo(f, `${ref} tiene un tema GSI no válido: ${p.gsi}`);
     if (!Array.isArray(p.opciones) || p.opciones.length < 2) {

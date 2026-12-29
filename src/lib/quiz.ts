@@ -18,6 +18,7 @@ export type Pregunta = {
   codigo?: string;
   contexto?: string;
   opciones: Opcion[];
+  teoria?: {texto: string; fuente: string; url?: string}; // resumen de la norma o del tema
   nota?: string;
   banco: string;
 };

@@ -41,6 +41,8 @@ Deja un `.json` en `preguntas/` y aparece solo en la web. Formato:
 
 Cada pregunta lleva `tema` (número del programa de Madrid), `gsi` (tema de GSI, por ejemplo `"I.8"`) o los dos.
 
+`teoria` es opcional: `{"texto", "fuente", "url"}`. Sale debajo de las opciones al corregir. El texto es un resumen propio, no una copia de los apuntes.
+
 En `meta` se puede añadir:
 
 - `"oficial": true`: examen real completo. Se puede hacer entero, en 100 minutos y con las anuladas sustituidas por reservas.

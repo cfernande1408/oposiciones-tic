@@ -684,13 +684,36 @@ button.opcionBoton:hover {
   color: var(--grafito-suave);
 }
 
-.explicacion {
-  padding: 0 0.9rem 0.85rem calc(0.9rem + 2.1rem + 0.85rem);
-  font-size: 0.95rem;
+.veredictoOpcion {
+  margin: 0;
+  padding: 0 0.9rem 0.7rem calc(0.9rem + 2.1rem + 0.85rem);
 }
 
-.explicacion p {
+.correccion {
+  margin-top: 1rem;
+  padding: 1rem;
+  border: 1.5px solid var(--linea);
+  border-radius: 10px;
+}
+
+.correccion h3 {
+  font-size: 1rem;
+  margin: 0 0 0.4rem;
+}
+
+.correccion p {
   margin-bottom: 0.35rem;
+}
+
+.razon,
+.correccion h3 ~ .fuente {
+  margin-bottom: 1rem;
+}
+
+.correccion summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.35rem 0;
 }
 
 .veredicto {
