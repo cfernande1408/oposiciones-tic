@@ -1,7 +1,8 @@
 {
  "meta": {
   "id": "gsi-i8",
-  "titulo": "GSI I.8: Leyes 39 y 40/2015 y EBEP (preguntas propias)",
+  "titulo": "GSI I.8: Leyes 39 y 40/2015 y EBEP",
+  "ia": true,
   "nota": "Primera tanda: 10 preguntas. Pendientes de cotejar con el texto consolidado del BOE."
  },
  "preguntas": [

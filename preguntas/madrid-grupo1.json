@@ -1,7 +1,8 @@
 {
   "meta": {
     "id": "madrid-grupo1",
-    "titulo": "Grupo I Madrid: Ley de Capitalidad y ROGA (preguntas propias)",
+    "titulo": "Grupo I Madrid: Ley de Capitalidad y ROGA",
+    "ia": true,
     "fuentes": [
       "https://www.boe.es/eli/es/l/2006/07/04/22/con",
       "https://www.madrid.es/UnidadWeb/UGNormativas/Normativa/2004/Ficheros/ANM23202004.pdf"

@@ -23,13 +23,19 @@ import {
   type Sesion,
   type Stats,
 } from '../../lib/quiz';
-import {marcarPaso} from '../../lib/sesiones';
+import {hoyLocal, marcarPaso} from '../../lib/sesiones';
 import ExplicacionGemini from './Gemini';
 import SesionHoy from './SesionHoy';
 import styles from './styles.module.css';
 
 const TODAS = BANCOS.flatMap((b) => b.preguntas);
 const LIBRES = BANCOS.filter((b) => !b.reservado);
+type Origen = 'todas' | 'examen' | 'ia';
+const ORIGENES: Record<Origen, {titulo: string; texto: string}> = {
+  todas: {titulo: 'Todas', texto: 'Mezcla exámenes reales y preguntas de IA.'},
+  examen: {titulo: 'De exámenes', texto: 'Preguntas reales del INAP o del Ayuntamiento.'},
+  ia: {titulo: 'Generadas por IA', texto: 'Escritas a partir del temario y del estilo de los exámenes.'},
+};
 const K_PROGRAMA = 'opos:programa';
 const tieneTemas = (b: (typeof BANCOS)[number], prog: Programa) => b.preguntas.some((p) => prog.temaDe(p) != null);
 
@@ -81,6 +87,22 @@ function Configuracion({
 }) {
   const [bancos, setBancos] = useState<string[]>(LIBRES.map((b) => b.id));
   const [programaId, setProgramaId] = useState<ProgramaId>('gsi');
+  const [origen, setOrigen] = useState<Origen>('todas');
+  const [hoy, setHoy] = useState('');
+  useEffect(() => setHoy(hoyLocal()), []);
+  // Bancos que entran en las prácticas con el origen elegido y la fecha de hoy.
+  const activos = useMemo(
+    () =>
+      new Set(
+        LIBRES.filter(
+          (b) =>
+            bancos.includes(b.id) &&
+            (!b.practicaDesde || hoy >= b.practicaDesde) &&
+            (origen === 'todas' || b.ia === (origen === 'ia')),
+        ).map((b) => b.id),
+      ),
+    [bancos, origen, hoy],
+  );
   const programa = PROGRAMAS[programaId];
   // Temas marcados en el selector. Por defecto, todos; un enlace del plan puede traer otros.
   const [temas, setTemas] = useState<number[]>(PROGRAMAS.gsi.todos);
@@ -139,24 +161,24 @@ function Configuracion({
     const m = new Map<number, number>();
     TODAS.forEach((p) => {
       const t = programa.temaDe(p);
-      if (t == null || !bancos.includes(p.banco)) return;
+      if (t == null || !activos.has(p.banco)) return;
       if (!anuladas && p.anulada) return;
       if (soloFalladas && stats[p.id]?.last !== 'ko') return;
       m.set(t, (m.get(t) ?? 0) + 1);
     });
     return m;
-  }, [programa, bancos, anuladas, soloFalladas, stats]);
+  }, [programa, activos, anuladas, soloFalladas, stats]);
 
   const pool = useMemo(
     () =>
       TODAS.filter(
         (p) =>
-          bancos.includes(p.banco) &&
+          activos.has(p.banco) &&
           temas.includes(programa.temaDe(p) ?? -1) &&
           (anuladas || !p.anulada) &&
           (!soloFalladas || stats[p.id]?.last === 'ko'),
       ),
-    [programa, bancos, temas, anuladas, soloFalladas, stats],
+    [programa, activos, temas, anuladas, soloFalladas, stats],
   );
 
   const falladas = useMemo(() => Object.values(stats).filter((s) => s.last === 'ko').length, [stats]);
@@ -282,7 +304,25 @@ function Configuracion({
         })}
       </div>
 
-      <h2 className={styles.subtituloForm}>O prepara un test a tu medida</h2>
+      <h2 className={styles.subtituloForm}>Prácticas</h2>
+
+      <fieldset className={styles.grupo}>
+        <legend>Origen de las preguntas</legend>
+        <div className={styles.segmentado} role="radiogroup">
+          {(Object.keys(ORIGENES) as Origen[]).map((o) => (
+            <label key={o} className={clsx(styles.segmento, origen === o && styles.segmentoActivo)}>
+              <input type="radio" name="origen" value={o} checked={origen === o} onChange={() => setOrigen(o)} />
+              <span className={styles.segmentoTitulo}>{ORIGENES[o].titulo}</span>
+              <span className={styles.segmentoTexto}>{ORIGENES[o].texto}</span>
+            </label>
+          ))}
+        </div>
+        {origen !== 'examen' && (
+          <p className={styles.avisoIa}>
+            Las preguntas de IA llevan una etiqueta y pueden tener errores. Si una no te cuadra, manda la norma enlazada.
+          </p>
+        )}
+      </fieldset>
 
       <fieldset className={styles.grupo}>
         <legend>Modo</legend>
@@ -303,7 +343,7 @@ function Configuracion({
 
       <fieldset className={styles.grupo}>
         <legend>Bancos</legend>
-        {LIBRES.filter((b) => tieneTemas(b, programa)).map((b) => (
+        {LIBRES.filter((b) => tieneTemas(b, programa) && (origen === 'todas' || b.ia === (origen === 'ia'))).map((b) => (
           <label key={b.id} className={styles.check}>
             <input
               type="checkbox"
@@ -313,7 +353,14 @@ function Configuracion({
               }
             />
             <span>
-              {b.titulo} <span className={styles.tenue}>({b.preguntas.length})</span>
+              {b.titulo}{' '}
+              <span className={styles.tenue}>
+                ({b.preguntas.length}
+                {b.practicaDesde && hoy < b.practicaDesde
+                  ? `, disponible en prácticas desde el ${b.practicaDesde.split('-').reverse().join('/')}`
+                  : ''}
+                )
+              </span>
             </span>
           </label>
         ))}
@@ -820,6 +867,11 @@ function PreguntaVista({
     <article className={styles.pregunta}>
       {!sinEnunciado && (
         <>
+          {banco && (
+            <span className={clsx(styles.sello, banco.ia ? styles.selloIa : styles.selloExamen)}>
+              {banco.ia ? 'Generada por IA' : 'Examen real'}
+            </span>
+          )}
           <p className={styles.meta}>
             {etiquetaTema(p)}
             {(banco || p.numero != null) && (

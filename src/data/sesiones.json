@@ -3,26 +3,105 @@
     "fecha": "2026-12-29",
     "titulo": "I.8, día 1: Leyes 39 y 40/2015 y EBEP",
     "pasos": [
-      {"tipo": "test", "texto": "Haz 10 preguntas sin haber estudiado", "banco": "gsi-i8"},
-      {"tipo": "tarea", "texto": "Lee en los apuntes solo los artículos que hayas fallado (60 min)"},
-      {"tipo": "tarea", "texto": "Copia el resultado y pégalo en el chat del preparador"}
+      {
+        "tipo": "test",
+        "texto": "Haz 10 preguntas sin haber estudiado",
+        "banco": "gsi-i8"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Lee en los apuntes solo los artículos que hayas fallado (60 min)"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Copia el resultado y pégalo en el chat del preparador"
+      }
     ]
   },
   {
     "fecha": "2026-12-30",
     "titulo": "I.8, día 2: Leyes 39 y 40/2015 y EBEP",
     "pasos": [
-      {"tipo": "tarea", "texto": "Escribe el esquema del tema de memoria y a mano (30 min)"},
-      {"tipo": "test", "texto": "Repite las 10 preguntas de ayer", "banco": "gsi-i8"},
-      {"tipo": "repaso", "texto": "Repasa las que sigas fallando"}
+      {
+        "tipo": "tarea",
+        "texto": "Escribe el esquema del tema de memoria y a mano (30 min)"
+      },
+      {
+        "tipo": "test",
+        "texto": "Repite las 10 preguntas de ayer",
+        "banco": "gsi-i8"
+      },
+      {
+        "tipo": "repaso",
+        "texto": "Repasa las que sigas fallando"
+      }
+    ]
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "III.1, día 1: ciclo de vida de los sistemas",
+    "pasos": [
+      {
+        "tipo": "test",
+        "texto": "Haz 10 preguntas sin haber estudiado",
+        "banco": "gsi-iii1"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Lee en los apuntes solo lo que hayas fallado (60 min)"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Copia el resultado y pégalo en el chat del preparador"
+      }
+    ]
+  },
+  {
+    "fecha": "2027-01-01",
+    "titulo": "III.1, día 2: ciclo de vida de los sistemas",
+    "pasos": [
+      {
+        "tipo": "tarea",
+        "texto": "Escribe el esquema del tema de memoria y a mano (30 min)"
+      },
+      {
+        "tipo": "test",
+        "texto": "Repite las 10 preguntas de ayer",
+        "banco": "gsi-iii1"
+      },
+      {
+        "tipo": "repaso",
+        "texto": "Repasa las que sigas fallando"
+      }
+    ]
+  },
+  {
+    "fecha": "2027-01-02",
+    "titulo": "Repaso de la semana: I.8 y III.1",
+    "pasos": [
+      {
+        "tipo": "repaso",
+        "texto": "Repasa todas tus falladas"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Prepara el simulacro de mañana: 100 minutos sin interrupciones"
+      }
     ]
   },
   {
     "fecha": "2027-01-03",
     "titulo": "Simulacro de partida: examen de 2022",
     "pasos": [
-      {"tipo": "examen", "texto": "Haz el examen completo: 100 preguntas en 100 minutos", "banco": "examen-gsi-2022"},
-      {"tipo": "tarea", "texto": "Copia el resultado y pégalo en el chat del preparador"}
+      {
+        "tipo": "examen",
+        "texto": "Haz el examen completo: 100 preguntas en 100 minutos",
+        "banco": "examen-gsi-2022"
+      },
+      {
+        "tipo": "tarea",
+        "texto": "Copia el resultado y pégalo en el chat del preparador"
+      }
     ]
   }
 ]

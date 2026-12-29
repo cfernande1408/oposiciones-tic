@@ -38,6 +38,8 @@ export const BANCOS: Banco[] = ctx
       titulo: meta.titulo ?? fichero,
       oficial: meta.oficial === true,
       reservado: meta.reservado === true,
+      ia: meta.ia === true,
+      practicaDesde: meta.practicaDesde,
       preguntas,
     };
   })

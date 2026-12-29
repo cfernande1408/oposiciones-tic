@@ -1,0 +1,749 @@
+{
+ "meta": {
+  "id": "gsi-iii1",
+  "titulo": "GSI III.1: ciclo de vida de los sistemas",
+  "ia": true,
+  "nota": "Primera tanda: 10 preguntas generadas por IA a partir del temario."
+ },
+ "preguntas": [
+  {
+   "id": "gsi-iii1-001",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Con qué acontecimiento se asocia la popularización del término «ingeniería del software»?",
+   "opciones": [
+    {
+     "texto": "La publicación del Manifiesto Ágil, en 2001.",
+     "correcta": false,
+     "explicacion": "El Manifiesto Ágil llegó más de treinta años después y es una reacción a los métodos pesados.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "La creación de UML, en los años noventa.",
+     "correcta": false,
+     "explicacion": "UML unificó notaciones de modelado. No dio nombre a la disciplina.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "La conferencia de la OTAN celebrada en Garmisch en 1968.",
+     "correcta": true,
+     "explicacion": "Allí se debatió la crisis del software y se propuso tratarlo como una ingeniería.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "El artículo de Royce sobre el modelo en cascada, de 1970.",
+     "correcta": false,
+     "explicacion": "Es la referencia habitual de la cascada, no del término ingeniería del software.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "La ingeniería del software nació como respuesta a la crisis del software: proyectos tarde, caros y con fallos.",
+    "tabla": {
+     "titulo": "Fechas para situarte",
+     "columnas": [
+      "Año",
+      "Hito"
+     ],
+     "filas": [
+      [
+       "1968",
+       "Conferencia de la OTAN en Garmisch"
+      ],
+      [
+       "1970",
+       "Artículo de Royce, asociado a la cascada"
+      ],
+      [
+       "1986",
+       "Modelo en espiral de Boehm"
+      ],
+      [
+       "2001",
+       "Manifiesto Ágil"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "68, 70, 86 y 01",
+      "texto": "crisis, cascada, espiral y ágil."
+     }
+    ],
+    "nota": "Royce describió la cascada, pero ya advertía de sus riesgos y proponía volver atrás entre fases.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-002",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Qué diferencia principalmente el desarrollo incremental del evolutivo?",
+   "opciones": [
+    {
+     "texto": "En el incremental los requisitos se conocen desde el principio y se implementan por partes; en el evolutivo se van descubriendo.",
+     "correcta": true,
+     "explicacion": "Es la diferencia clave: qué se sabe al empezar.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "En el incremental solo hay una entrega final y en el evolutivo hay varias.",
+     "correcta": false,
+     "explicacion": "Los dos entregan varias versiones.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "El incremental prescinde de las pruebas y el evolutivo no.",
+     "correcta": false,
+     "explicacion": "Ambos prueban cada versión.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "El evolutivo exige cerrar todos los requisitos antes de diseñar.",
+     "correcta": false,
+     "explicacion": "Es al revés: parte de requisitos incompletos.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "Los dos entregan por versiones. En el incremental ya sabes qué quieres y lo construyes a trozos. En el evolutivo lo vas averiguando con cada versión.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Incremental",
+      "Evolutivo"
+     ],
+     "filas": [
+      [
+       "Requisitos",
+       "Conocidos al inicio",
+       "Se descubren por el camino"
+      ],
+      [
+       "Cada versión",
+       "Añade funciones previstas",
+       "Refina o cambia lo anterior"
+      ],
+      [
+       "Encaja con",
+       "Entregas por fases",
+       "Requisitos inciertos"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Incremental, un puzle",
+      "texto": "sabes la imagen y vas poniendo piezas."
+     },
+     {
+      "titulo": "Evolutivo, un boceto",
+      "texto": "lo repintas hasta que convence."
+     }
+    ],
+    "nota": "iterativo significa repetir el ciclo e incremental, añadir funcionalidad. Muchos métodos son las dos cosas a la vez.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-003",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Un equipo construye en pocos días una maqueta para aclarar los requisitos con el cliente y, una vez aprobada, la descarta y empieza el desarrollo desde cero. ¿Qué técnica ha usado?",
+   "opciones": [
+    {
+     "texto": "Prototipado evolutivo.",
+     "correcta": false,
+     "explicacion": "En el evolutivo el prototipo no se tira: se va convirtiendo en el sistema.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Desarrollo en espiral.",
+     "correcta": false,
+     "explicacion": "La espiral puede incluir prototipos, pero lo que la define es la gestión de riesgos por ciclos.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Prototipado incremental.",
+     "correcta": false,
+     "explicacion": "Construye el sistema por capas y las conserva.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Prototipado rápido o desechable.",
+     "correcta": true,
+     "explicacion": "Se construye deprisa para validar la especificación y después se desecha.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "La pregunta que decide es qué pasa con el prototipo al final: se tira o se queda.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Rápido",
+      "Evolutivo"
+     ],
+     "filas": [
+      [
+       "Objetivo",
+       "Aclarar requisitos",
+       "Llegar al sistema final"
+      ],
+      [
+       "Destino",
+       "Se desecha",
+       "Se amplía y se entrega"
+      ],
+      [
+       "Calidad del código",
+       "Baja, da igual",
+       "Alta desde el inicio"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Rápido",
+      "texto": "de usar y tirar, una maqueta."
+     },
+     {
+      "titulo": "Evolutivo",
+      "texto": "la semilla que crece hasta ser el producto."
+     }
+    ],
+    "nota": "el riesgo del rápido es que el cliente vea la maqueta y crea que el sistema está casi terminado.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-004",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En el modelo en V, ¿con qué actividad de la rama descendente se corresponden las pruebas de integración?",
+   "opciones": [
+    {
+     "texto": "Con la especificación de requisitos de usuario.",
+     "correcta": false,
+     "explicacion": "A los requisitos de usuario les corresponden las pruebas de aceptación.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Con el diseño de la arquitectura del sistema.",
+     "correcta": true,
+     "explicacion": "La integración comprueba que los módulos encajan como dice la arquitectura.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Con la codificación.",
+     "correcta": false,
+     "explicacion": "La codificación es el vértice de la V, no tiene pareja enfrente.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Con el diseño detallado de los módulos.",
+     "correcta": false,
+     "explicacion": "Al diseño detallado le corresponden las pruebas unitarias.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "En la V, cada nivel de definición tiene enfrente un nivel de prueba. Cuanto más arriba, más cerca del usuario.",
+    "tabla": {
+     "titulo": "Parejas de la V",
+     "columnas": [
+      "Se define",
+      "Se prueba con"
+     ],
+     "filas": [
+      [
+       "Requisitos de usuario",
+       "Aceptación"
+      ],
+      [
+       "Especificación del sistema",
+       "Sistema"
+      ],
+      [
+       "Arquitectura",
+       "Integración"
+      ],
+      [
+       "Diseño detallado",
+       "Unitarias"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Dibuja la V",
+      "texto": "baja definiendo, codifica en el vértice y sube probando."
+     },
+     {
+      "titulo": "Arquitectura",
+      "texto": "cómo encajan las piezas: integración."
+     }
+    ],
+    "nota": "los nombres de los niveles varían según el autor. Fíjate en la idea de la pareja, no en la etiqueta exacta.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-005",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Cuál de estas características NO corresponde al Proceso Unificado de Desarrollo de Software?",
+   "opciones": [
+    {
+     "texto": "Está dirigido por casos de uso.",
+     "correcta": false,
+     "explicacion": "Es una de sus tres señas de identidad.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Está centrado en la arquitectura.",
+     "correcta": false,
+     "explicacion": "También lo es: la arquitectura guía el desarrollo.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Es secuencial, con una sola pasada por cada fase.",
+     "correcta": true,
+     "explicacion": "No corresponde: es iterativo e incremental, y cada fase puede tener varias iteraciones.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Es iterativo e incremental.",
+     "correcta": false,
+     "explicacion": "Es la tercera seña de identidad.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "El Proceso Unificado tiene tres rasgos y cuatro fases. Las fases van en orden, pero dentro de cada una hay iteraciones.",
+    "tabla": {
+     "titulo": "Las cuatro fases",
+     "columnas": [
+      "Fase",
+      "Para qué",
+      "Hito"
+     ],
+     "filas": [
+      [
+       "Inicio",
+       "Definir alcance y viabilidad",
+       "Objetivos"
+      ],
+      [
+       "Elaboración",
+       "Fijar la arquitectura y mitigar riesgos",
+       "Arquitectura"
+      ],
+      [
+       "Construcción",
+       "Desarrollar el producto",
+       "Capacidad operativa"
+      ],
+      [
+       "Transición",
+       "Entregar al usuario",
+       "Lanzamiento"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Los tres rasgos",
+      "texto": "casos de uso, arquitectura e iteraciones."
+     },
+     {
+      "titulo": "I-E-C-T",
+      "texto": "Inicio, Elaboración, Construcción y Transición."
+     }
+    ],
+    "nota": "no confundas fases con disciplinas. Análisis, diseño o pruebas son disciplinas y aparecen en todas las fases con distinta intensidad.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-006",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "En el Proceso Unificado, ¿en qué fase se establece la línea base de la arquitectura y se mitigan los principales riesgos técnicos?",
+   "opciones": [
+    {
+     "texto": "Inicio.",
+     "correcta": false,
+     "explicacion": "En Inicio se decide si el proyecto merece la pena y cuál es su alcance.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Elaboración.",
+     "correcta": true,
+     "explicacion": "Es su objetivo: arquitectura estable y riesgos principales bajo control antes de construir en serio.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Construcción.",
+     "correcta": false,
+     "explicacion": "Aquí se desarrolla sobre una arquitectura ya fijada.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Transición.",
+     "correcta": false,
+     "explicacion": "Consiste en llevar el producto a los usuarios.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "Cada fase responde a una pregunta. Elaboración responde a «¿sabemos cómo construirlo?».",
+    "tabla": {
+     "titulo": "Una pregunta por fase",
+     "columnas": [
+      "Fase",
+      "Pregunta que responde"
+     ],
+     "filas": [
+      [
+       "Inicio",
+       "¿Merece la pena?"
+      ],
+      [
+       "Elaboración",
+       "¿Sabemos cómo hacerlo?"
+      ],
+      [
+       "Construcción",
+       "¿Está hecho?"
+      ],
+      [
+       "Transición",
+       "¿Lo usa el cliente?"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Elaborar",
+      "texto": "es preparar la receta antes de cocinar para todos."
+     }
+    ],
+    "nota": "el mayor volumen de código se escribe en Construcción, aunque en Elaboración ya hay una arquitectura ejecutable.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-007",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Qué elemento distingue al modelo en espiral de otros modelos de ciclo de vida?",
+   "opciones": [
+    {
+     "texto": "El análisis de riesgos explícito en cada ciclo.",
+     "correcta": true,
+     "explicacion": "Es su rasgo propio: el riesgo decide cómo se avanza y si se continúa.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "La ausencia de prototipos.",
+     "correcta": false,
+     "explicacion": "Al contrario, suele usarlos para reducir riesgos.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "La prohibición de revisar fases anteriores.",
+     "correcta": false,
+     "explicacion": "Vuelve a pasar por las mismas actividades en cada vuelta.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "La entrega obligatoria cada dos semanas.",
+     "correcta": false,
+     "explicacion": "Los ciclos cortos de duración fija son propios de Scrum.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "La espiral, propuesta por Boehm, repite ciclos en los que se evalúan los riesgos antes de seguir. Si el riesgo es inaceptable, el proyecto se puede parar.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Cascada",
+      "Espiral"
+     ],
+     "filas": [
+      [
+       "Avance",
+       "Lineal, por fases",
+       "Por ciclos"
+      ],
+      [
+       "Riesgos",
+       "Aparecen tarde",
+       "Se analizan en cada vuelta"
+      ],
+      [
+       "Conviene en",
+       "Proyectos pequeños y estables",
+       "Proyectos grandes y con riesgo"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Espiral, riesgo",
+      "texto": "si la opción habla de riesgos, piensa en Boehm."
+     }
+    ],
+    "nota": "exige personas con experiencia en evaluar riesgos y resulta cara para proyectos pequeños.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-008",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Qué afirmación describe mejor la diferencia entre Scrum y Kanban?",
+   "opciones": [
+    {
+     "texto": "Kanban exige los roles de Product Owner y Scrum Master.",
+     "correcta": false,
+     "explicacion": "Esos roles son de Scrum. Kanban no obliga a crear roles.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Scrum no usa iteraciones y Kanban sí.",
+     "correcta": false,
+     "explicacion": "Es al revés: Scrum trabaja con sprints y Kanban, en flujo continuo.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Los dos prohíben usar un tablero visual.",
+     "correcta": false,
+     "explicacion": "El tablero es esencial en Kanban y habitual en Scrum.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Scrum organiza el trabajo en sprints de duración fija; Kanban limita el trabajo en curso y busca un flujo continuo.",
+     "correcta": true,
+     "explicacion": "Recoge lo esencial de cada uno.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "Scrum pone límites al tiempo, con sprints. Kanban pone límites a la cantidad de trabajo abierto a la vez.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Scrum",
+      "Kanban"
+     ],
+     "filas": [
+      [
+       "Ritmo",
+       "Sprints de un mes o menos",
+       "Flujo continuo"
+      ],
+      [
+       "Límite",
+       "El tiempo del sprint",
+       "El trabajo en curso (WIP)"
+      ],
+      [
+       "Roles",
+       "Tres responsabilidades definidas",
+       "Ninguno obligatorio"
+      ],
+      [
+       "Cambios",
+       "Sin poner en peligro el objetivo del sprint",
+       "En cualquier momento, si hay hueco"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Scrum, un tren",
+      "texto": "sale a su hora con lo que esté preparado."
+     },
+     {
+      "titulo": "Kanban, una autopista",
+      "texto": "lo importante es que no entren demasiados coches."
+     }
+    ],
+    "nota": "WIP significa Work In Progress. Limitarlo ayuda a detectar los cuellos de botella.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-009",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "¿Cuál de estas prácticas NO es propia de Extreme Programming (XP)?",
+   "opciones": [
+    {
+     "texto": "Programación en parejas.",
+     "correcta": false,
+     "explicacion": "Es una de las prácticas más conocidas de XP.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Desarrollo guiado por pruebas.",
+     "correcta": false,
+     "explicacion": "XP lo popularizó: la prueba se escribe antes que el código.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Firma de una especificación completa y cerrada antes de codificar.",
+     "correcta": true,
+     "explicacion": "No es de XP, que acepta el cambio y planifica con historias de usuario. Encaja con un enfoque en cascada.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Integración continua.",
+     "correcta": false,
+     "explicacion": "También forma parte de XP.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "Scrum dice cómo organizar el trabajo. XP dice cómo programar. Por eso se combinan bien.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Scrum",
+      "XP"
+     ],
+     "filas": [
+      [
+       "Se centra en",
+       "Gestión",
+       "Prácticas técnicas"
+      ],
+      [
+       "Aporta",
+       "Sprints, eventos y responsabilidades",
+       "Parejas, pruebas primero e integración continua"
+      ],
+      [
+       "Refactorización",
+       "No la prescribe",
+       "Práctica básica"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "XP",
+      "texto": "eXtrema en Programación: todo lo que suene a teclado."
+     }
+    ],
+    "nota": "los cinco valores de XP son comunicación, simplicidad, retroalimentación, coraje y respeto.",
+    "fuente": "Apuntes III.1"
+   }
+  },
+  {
+   "id": "gsi-iii1-010",
+   "gsi": "III.1",
+   "origen": "propia",
+   "verificada": false,
+   "confianza": "alta",
+   "anulada": false,
+   "enunciado": "Un equipo tiene siempre su software listo para producción, pero cada paso a producción necesita la aprobación de una persona. ¿Qué práctica aplica?",
+   "opciones": [
+    {
+     "texto": "Despliegue continuo.",
+     "correcta": false,
+     "explicacion": "En el despliegue continuo no hay aprobación manual: si pasa las pruebas, sale solo.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Entrega continua.",
+     "correcta": true,
+     "explicacion": "El software está siempre listo, pero una persona decide cuándo desplegar.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Solo integración continua.",
+     "correcta": false,
+     "explicacion": "La integración continua se queda en integrar y probar. Aquí se llega hasta dejarlo listo para producción.",
+     "fuente": "Apuntes III.1"
+    },
+    {
+     "texto": "Desarrollo en cascada.",
+     "correcta": false,
+     "explicacion": "La cascada entrega al final, no mantiene el software siempre desplegable.",
+     "fuente": "Apuntes III.1"
+    }
+   ],
+   "teoria": {
+    "texto": "Las tres prácticas son escalones. La diferencia entre las dos últimas es quién pulsa el botón de producción.",
+    "tabla": {
+     "titulo": "Hasta dónde llega cada una",
+     "columnas": [
+      "Práctica",
+      "Llega hasta",
+      "Paso a producción"
+     ],
+     "filas": [
+      [
+       "Integración continua",
+       "Integrar y probar",
+       "No lo incluye"
+      ],
+      [
+       "Entrega continua",
+       "Listo para producción",
+       "Manual"
+      ],
+      [
+       "Despliegue continuo",
+       "Producción",
+       "Automático"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Entrega",
+      "texto": "te lo dejo en la puerta."
+     },
+     {
+      "titulo": "Despliegue",
+      "texto": "entro y te lo instalo."
+     }
+    ],
+    "nota": "en inglés comparten siglas: CD puede ser Continuous Delivery (entrega) o Continuous Deployment (despliegue). Lee el enunciado completo.",
+    "fuente": "Apuntes III.1"
+   }
+  }
+ ]
+}

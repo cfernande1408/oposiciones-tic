@@ -6,7 +6,8 @@
   "cuestionario": "https://sede.inap.gob.es/documents/59312/2194953/Cuestionario_GSI-L_INAP.pdf/c7f32350-c713-c77a-e5c0-4e5cdda130e5",
   "plantilla": "https://sede.inap.gob.es/documents/59312/2194953/Plantilla+DEFINITIVA+respuestas+GSI-L_INAP.pdf/4b2c0913-84c7-0d76-103c-1ed45c591d22",
   "formato": "100 preguntas + 5 de reserva (101-105), 4 opciones, error resta 1/3",
-  "nota": "Realizado el 16/09/2023. Respuestas de la plantilla definitiva. Asignación a temas GSI no oficial."
+  "nota": "Realizado el 16/09/2023. Respuestas de la plantilla definitiva. Asignación a temas GSI no oficial.",
+  "practicaDesde": "2027-01-04"
  },
  "preguntas": [
   {
@@ -22,29 +23,79 @@
     {
      "texto": "La asistencia de abogado al detenido en las diligencias policiales y judiciales.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La asistencia letrada está en el art. 17.3, que solo se puede suspender en el estado de sitio.",
+     "fuente": "CE, art. 55.1"
     },
     {
      "texto": "El derecho a la intimidad personal.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La intimidad personal es el art. 18.1 y no está en la lista. Del art. 18 solo se suspenden el domicilio y las comunicaciones.",
+     "fuente": "CE, art. 55.1"
     },
     {
      "texto": "El derecho a la huelga de los trabajadores.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La huelga es el art. 28.2, incluido en la lista de derechos suspendibles.",
+     "fuente": "CE, arts. 28.2 y 55.1"
     },
     {
      "texto": "El derecho de asociación.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La asociación es el art. 22 y no está en la lista. La trampa es confundirla con la reunión, que es el art. 21 y sí se suspende.",
+     "fuente": "CE, art. 55.1"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "En los estados de excepción y de sitio se pueden suspender los derechos de una lista cerrada. En el de alarma no se suspende ninguno, solo se limitan.",
+    "tabla": {
+     "titulo": "Qué se suspende",
+     "columnas": [
+      "Derecho",
+      "Excepción",
+      "Sitio"
+     ],
+     "filas": [
+      [
+       "Libertad personal (17)",
+       "Sí, salvo 17.3",
+       "Sí, entero"
+      ],
+      [
+       "Domicilio y comunicaciones (18.2 y 18.3)",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Circulación (19)",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Expresión e información (20.1.a y d, 20.5)",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "Reunión (21), huelga (28.2) y conflicto colectivo (37.2)",
+       "Sí",
+       "Sí"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Reunión sí, asociación no",
+      "texto": "el 21 se suspende y el 22 no."
+     },
+     {
+      "titulo": "El abogado",
+      "texto": "solo lo puedes perder en el sitio (17.3)."
+     }
+    ],
+    "nota": "la suspensión individual por bandas armadas o terrorismo es otra cosa y está en el art. 55.2: afecta a los arts. 17.2, 18.2 y 18.3.",
+    "fuente": "CE, art. 55",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a55"
+   }
   },
   {
    "id": "examen-gsi-2022-002",
@@ -59,29 +110,73 @@
     {
      "texto": "Deberá ser propuesta por, como mínimo, una quinta parte de los senadores.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La moción de censura es cosa del Congreso. El Senado no interviene.",
+     "fuente": "CE, art. 113"
     },
     {
      "texto": "Deberá ser propuesta al menos por la décima parte de los diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Son los dos requisitos: un décimo de los diputados y un candidato a la Presidencia.",
+     "fuente": "CE, art. 113.2"
     },
     {
      "texto": "La moción de censura puede adoptarse por mayoría simple.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Hace falta mayoría absoluta del Congreso.",
+     "fuente": "CE, art. 113.1"
     },
     {
      "texto": "Debe ser propuesta al menos por la quinta parte de los diputados.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Basta con la décima parte, no la quinta.",
+     "fuente": "CE, art. 113.2"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "La censura la presentan los diputados para cambiar de Presidente. La confianza la plantea el propio Presidente para saber si conserva el apoyo.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Censura",
+      "Confianza"
+     ],
+     "filas": [
+      [
+       "Quién la inicia",
+       "1/10 de los diputados",
+       "El Presidente, previa deliberación del Consejo de Ministros"
+      ],
+      [
+       "Candidato",
+       "Obligatorio",
+       "No hay"
+      ],
+      [
+       "Mayoría",
+       "Absoluta",
+       "Simple"
+      ],
+      [
+       "Artículo",
+       "113",
+       "112"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Echar cuesta más",
+      "texto": "censura, mayoría absoluta. Seguir cuesta menos: confianza, mayoría simple."
+     },
+     {
+      "titulo": "Constructiva",
+      "texto": "no basta con derribar, hay que proponer sustituto."
+     }
+    ],
+    "nota": "no se vota hasta pasados cinco días desde su presentación, y en los dos primeros se pueden presentar mociones alternativas.",
+    "fuente": "CE, arts. 112 y 113",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a113"
+   }
   },
   {
    "id": "examen-gsi-2022-003",
@@ -96,29 +191,65 @@
     {
      "texto": "El Congreso de los Diputados.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El Congreso ejerce la potestad legislativa junto con el Senado, no la reglamentaria.",
+     "fuente": "CE, art. 66.2"
     },
     {
      "texto": "El Senado.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Igual que el Congreso: legisla, no dicta reglamentos del Gobierno.",
+     "fuente": "CE, art. 66.2"
     },
     {
      "texto": "El Consejo de Estado.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El Consejo de Estado es el supremo órgano consultivo del Gobierno.",
+     "fuente": "CE, art. 107"
     },
     {
      "texto": "El Gobierno, de acuerdo con la Constitución y las leyes.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El art. 97 atribuye al Gobierno la función ejecutiva y la potestad reglamentaria.",
+     "fuente": "CE, art. 97"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "Las leyes las hacen las Cortes y los reglamentos, el Gobierno. El reglamento siempre está por debajo de la ley.",
+    "tabla": {
+     "titulo": "Quién hace qué",
+     "columnas": [
+      "Órgano",
+      "Función",
+      "Artículo"
+     ],
+     "filas": [
+      [
+       "Cortes Generales",
+       "Potestad legislativa, Presupuestos y control del Gobierno",
+       "66.2"
+      ],
+      [
+       "Gobierno",
+       "Política interior y exterior, función ejecutiva y potestad reglamentaria",
+       "97"
+      ],
+      [
+       "Consejo de Estado",
+       "Órgano consultivo",
+       "107"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Ley, Legislativo",
+      "texto": "misma inicial. Reglamento, a quien «rige» el día a día: el Gobierno."
+     }
+    ],
+    "nota": "el Gobierno también dicta normas con rango de ley: decretos-leyes (art. 86) y decretos legislativos (arts. 82 a 85). No las confundas con la potestad reglamentaria.",
+    "fuente": "CE, arts. 66, 97 y 107",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229#a97"
+   }
   },
   {
    "id": "examen-gsi-2022-004",
@@ -133,29 +264,79 @@
     {
      "texto": "Dependiendo de la condición del solicitante se podrá aceptar o denegar el acceso a la información pública.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La condición del solicitante no cuenta: el derecho es de todas las personas.",
+     "fuente": "Ley 19/2013, art. 12"
     },
     {
      "texto": "Todas las personas tienen derecho a acceder a la información pública, en los términos previstos en el artículo 105. b) de la Constitución Española de 1978.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Es la regla del art. 12: el titular es cualquier persona, en los términos del art. 105.b) CE.",
+     "fuente": "Ley 19/2013, art. 12"
     },
     {
      "texto": "Salvo en lo que afecte a la seguridad y la defensa no hay limitaciones del derecho de acceso.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Hay más límites que la seguridad y la defensa: relaciones exteriores, intereses económicos, secreto profesional y otros.",
+     "fuente": "Ley 19/2013, art. 14"
     },
     {
      "texto": "No hay limitaciones del derecho de acceso en base al artículo 14 de la Constitución Española de 1978.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El art. 14 de la CE es la igualdad ante la ley. No elimina los límites que fija la Ley de transparencia.",
+     "fuente": "Ley 19/2013, arts. 14 y 15"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "No importa quién pide la información, sino qué información pide. El derecho es universal, pero tiene límites según el contenido.",
+    "tabla": {
+     "titulo": "El derecho de acceso",
+     "columnas": [
+      "Pregunta",
+      "Respuesta",
+      "Artículo"
+     ],
+     "filas": [
+      [
+       "¿Quién puede pedir?",
+       "Todas las personas",
+       "12"
+      ],
+      [
+       "¿Hay que motivar?",
+       "No es obligatorio",
+       "17.3"
+      ],
+      [
+       "¿Hay límites?",
+       "Sí, por la materia y por datos personales",
+       "14 y 15"
+      ],
+      [
+       "¿Cuánto tardan?",
+       "1 mes, ampliable a otro",
+       "20.1"
+      ],
+      [
+       "¿Y si callan?",
+       "Silencio desestimatorio",
+       "20.4"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Quién, da igual",
+      "texto": "mira el qué."
+     },
+     {
+      "titulo": "Publicidad activa o acceso",
+      "texto": "la activa la publican sin que pidas. El acceso lo solicitas tú."
+     }
+    ],
+    "nota": "el silencio negativo del acceso es una excepción a la regla general de la Ley 39/2015. Se puede reclamar ante el Consejo de Transparencia antes de ir al juez.",
+    "fuente": "Ley 19/2013, arts. 12 a 24",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887#a12"
+   }
   },
   {
    "id": "examen-gsi-2022-005",
@@ -170,29 +351,65 @@
     {
      "texto": "El Sistema para la Autonomía y Atención a la Dependencia se configura como una red de utilización pública que integra, de forma coordinada, centros y servicios sólo públicos.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La red integra centros públicos y privados, no solo públicos.",
+     "fuente": "Ley 39/2006, art. 6"
     },
     {
      "texto": "La integración en el Sistema para la Autonomía y Atención a la Dependencia de los centros y servicios que formen parte de la red del Sistema, no supondrá alteración alguna en el régimen jurídico de su titularidad.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Entrar en la red no cambia la titularidad: un centro privado sigue siendo privado.",
+     "fuente": "Ley 39/2006, art. 6"
     },
     {
      "texto": "El Gobierno no podrá establecer medidas de protección a favor de los españoles no residentes en España.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El Gobierno sí puede establecer medidas para los españoles no residentes.",
+     "fuente": "Ley 39/2006, art. 5"
     },
     {
      "texto": "El Gobierno establecerá, sin previo acuerdo de nadie, las condiciones de acceso al Sistema de Atención a la Dependencia de los emigrantes españoles retornados.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Se exige acuerdo previo del Consejo Territorial.",
+     "fuente": "Ley 39/2006, art. 5"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "El Sistema para la Autonomía y Atención a la Dependencia (SAAD) es una red de uso público que coordina centros de distinta titularidad. Se financia por niveles.",
+    "tabla": {
+     "titulo": "Niveles de protección",
+     "columnas": [
+      "Nivel de protección",
+      "Quién lo pone"
+     ],
+     "filas": [
+      [
+       "Mínimo",
+       "La Administración General del Estado"
+      ],
+      [
+       "Acordado",
+       "El Estado y cada comunidad, por convenio"
+      ],
+      [
+       "Adicional",
+       "Cada comunidad, si quiere"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Red pública",
+      "texto": "se refiere al uso, no a quién es el dueño."
+     },
+     {
+      "titulo": "Grados",
+      "texto": "I moderada, II severa, III gran dependencia."
+     }
+    ],
+    "nota": "desconfía de los «solo» y «sin acuerdo de nadie»: en esta ley casi todo se pacta en el Consejo Territorial.",
+    "fuente": "Ley 39/2006, arts. 5 a 7 y 26",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990#a6"
+   }
   },
   {
    "id": "examen-gsi-2022-006",
@@ -207,29 +424,60 @@
     {
      "texto": "Eje 1. Acceso de todos los ciudadanos a las sedes electrónicas. Eje 2. Transformación digital de Comunidades y Ayuntamientos. Eje 3: Proyectos de alto impacto en la digitalización del Sector Público.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Mezcla ejes reales con uno inventado, el acceso a las sedes electrónicas.",
+     "fuente": "Plan de Digitalización de las AAPP 2021-2025"
     },
     {
      "texto": "Eje 1. Transformación digital del Estado. Eje 2. Transformación digital de las Autoridades Administrativas Independientes. Eje 3. Transformación digital de los Organismos Autónomos.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El plan no dedica ejes a las autoridades independientes ni a los organismos autónomos.",
+     "fuente": "Plan de Digitalización de las AAPP 2021-2025"
     },
     {
      "texto": "Eje 1. Descarbonizar las actividades de las Administraciones Públicas. Eje 2. Transformación digital de las Comunidades Autónomas. Eje 3. Transformación digital de las Entidades Locales.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La descarbonización no es un eje de este plan.",
+     "fuente": "Plan de Digitalización de las AAPP 2021-2025"
     },
     {
      "texto": "Eje 1. Transformación digital de la Administración General del Estado. Eje 2. Proyectos de alto impacto en la digitalización del Sector Público. Eje 3.Transformación digital y modernización del Ministerio de Política Territorial, Comunidades Autónomas y Entidades Locales.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Son los tres ejes: AGE, proyectos de alto impacto, y Política Territorial con comunidades y entidades locales.",
+     "fuente": "Plan de Digitalización de las AAPP 2021-2025"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "Los tres ejes van de lo central a lo territorial, con los proyectos tractores en medio.",
+    "tabla": {
+     "titulo": "Los tres ejes",
+     "columnas": [
+      "Eje",
+      "Contenido"
+     ],
+     "filas": [
+      [
+       "1",
+       "Transformación digital de la AGE"
+      ],
+      [
+       "2",
+       "Proyectos de alto impacto en el sector público"
+      ],
+      [
+       "3",
+       "Ministerio de Política Territorial, comunidades autónomas y entidades locales"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Estado, impacto, territorio",
+      "texto": "ese es el orden de los tres ejes."
+     }
+    ],
+    "nota": "el período del plan terminó en 2025. Apréndelo como marco y comprueba qué plan está vigente antes del examen.",
+    "fuente": "Plan de Digitalización de las AAPP 2021-2025"
+   }
   },
   {
    "id": "examen-gsi-2022-007",
@@ -244,29 +492,80 @@
     {
      "texto": "Derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Son los seis del Capítulo II, arts. 13 a 18.",
+     "fuente": "LO 3/2018, arts. 13 a 18"
     },
     {
      "texto": "Derecho de información, acceso, rectificación, supresión, limitación del tratamiento, portabilidad y oposición.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El derecho de información está en el Capítulo I, junto con la transparencia.",
+     "fuente": "LO 3/2018, art. 11"
     },
     {
      "texto": "Derecho de acceso, rectificación, limitación del tratamiento, portabilidad y oposición.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Falta la supresión.",
+     "fuente": "LO 3/2018, art. 15"
     },
     {
      "texto": "Derecho de acceso, rectificación, supresión, limitación del tratamiento, corresponsabilidad, portabilidad y oposición.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La corresponsabilidad no es un derecho: es una figura entre responsables del tratamiento.",
+     "fuente": "RGPD, art. 26"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "Los derechos que ejerce el interesado son seis y tienen artículo propio en la LO 3/2018. La información se la debe dar el responsable sin que la pida, por eso va en otro capítulo.",
+    "tabla": {
+     "titulo": "Los seis derechos",
+     "columnas": [
+      "Derecho",
+      "LO 3/2018",
+      "RGPD"
+     ],
+     "filas": [
+      [
+       "Acceso",
+       "13",
+       "15"
+      ],
+      [
+       "Rectificación",
+       "14",
+       "16"
+      ],
+      [
+       "Supresión",
+       "15",
+       "17"
+      ],
+      [
+       "Limitación",
+       "16",
+       "18"
+      ],
+      [
+       "Portabilidad",
+       "17",
+       "20"
+      ],
+      [
+       "Oposición",
+       "18",
+       "21 y 22"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "ARSuLiPO",
+      "texto": "Acceso, Rectificación, Supresión, Limitación, Portabilidad y Oposición, en el orden de la ley."
+     }
+    ],
+    "nota": "el plazo para responder es de un mes, prorrogable otros dos según la complejidad (RGPD, art. 12.3).",
+    "fuente": "LO 3/2018, arts. 11 a 18",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673#a13"
+   }
   },
   {
    "id": "examen-gsi-2022-008",
@@ -281,29 +580,68 @@
     {
      "texto": "Los interesados podrán identificarse electrónicamente ante las Administraciones Públicas solamente a través de sistemas basados en certificados electrónicos cualificados de firma electrónica.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "También sirven los sellos electrónicos y otros sistemas que la Administración considere válidos, como Cl@ve.",
+     "fuente": "Ley 39/2015, art. 9.2"
     },
     {
      "texto": "Las administraciones públicas requerirán a los interesados el uso obligatorio de firma para realizar consultas.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Con carácter general basta con identificarse. La firma solo se exige en cinco casos y consultar no es uno.",
+     "fuente": "Ley 39/2015, art. 11"
     },
     {
      "texto": "Los interesados podrán firmar a través de cualquier medio que permita acreditar la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Es la definición del art. 10.1: autenticidad de la voluntad, integridad e inalterabilidad.",
+     "fuente": "Ley 39/2015, art. 10.1"
     },
     {
      "texto": "Las Administraciones Públicas procurarán que los interesados puedan relacionarse con la Administración a través de medios electrónicos.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "No «procurarán»: deben garantizarlo.",
+     "fuente": "Ley 39/2015, art. 12.1"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "Identificarse es decir quién eres. Firmar es dejar constancia de lo que quieres. Para casi todo basta con lo primero.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Identificación",
+      "Firma"
+     ],
+     "filas": [
+      [
+       "Qué acredita",
+       "Quién eres",
+       "Tu voluntad y que el documento no cambia"
+      ],
+      [
+       "Cuándo",
+       "Regla general",
+       "Solo en los casos del art. 11.2"
+      ],
+      [
+       "Artículo",
+       "9",
+       "10"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Los cinco de la firma",
+      "texto": "solicitar, declarar o comunicar, recurrir, desistir y renunciar."
+     },
+     {
+      "titulo": "Verbos trampa",
+      "texto": "la ley dice «garantizar». Si lees «procurar», sospecha."
+     }
+    ],
+    "nota": "la Administración puede admitir los sistemas de identificación también como firma cuando acrediten la voluntad del interesado (art. 10.3).",
+    "fuente": "Ley 39/2015, arts. 9 a 12",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a9"
+   }
   },
   {
    "id": "examen-gsi-2022-009",
@@ -318,29 +656,73 @@
     {
      "texto": "Las personas jurídicas.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Las personas jurídicas están obligadas.",
+     "fuente": "Ley 39/2015, art. 14.2.a)"
     },
     {
      "texto": "Las entidades sin personalidad jurídica.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Las entidades sin personalidad jurídica también están obligadas.",
+     "fuente": "Ley 39/2015, art. 14.2.b)"
     },
     {
      "texto": "Los notarios y registradores de la propiedad y mercantiles.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Son profesionales de colegiación obligatoria y la ley los cita expresamente.",
+     "fuente": "Ley 39/2015, art. 14.2.c)"
     },
     {
      "texto": "Las personas físicas.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Las personas físicas eligen el canal, salvo que otra regla las obligue.",
+     "fuente": "Ley 39/2015, art. 14.1"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "La persona física elige cómo se relaciona con la Administración. Las organizaciones y los profesionales colegiados, no.",
+    "tabla": {
+     "titulo": "Quién está obligado",
+     "columnas": [
+      "Quién",
+      "¿Obligado?"
+     ],
+     "filas": [
+      [
+       "Persona física",
+       "No, puede elegir y cambiar"
+      ],
+      [
+       "Persona jurídica",
+       "Sí"
+      ],
+      [
+       "Entidad sin personalidad jurídica",
+       "Sí"
+      ],
+      [
+       "Profesional de colegiación obligatoria, en su actividad",
+       "Sí"
+      ],
+      [
+       "Quien represente a un obligado",
+       "Sí"
+      ],
+      [
+       "Empleado público, en trámites por su condición",
+       "Sí"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "De carne y hueso, elige",
+      "texto": "todo lo demás, por internet."
+     }
+    ],
+    "nota": "por reglamento se puede obligar a colectivos de personas físicas que tengan acceso a los medios necesarios (art. 14.3). Pasa, por ejemplo, en procesos selectivos.",
+    "fuente": "Ley 39/2015, art. 14",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565#a14"
+   }
   },
   {
    "id": "examen-gsi-2022-010",
@@ -355,29 +737,63 @@
     {
      "texto": "Red TESTA.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "TESTA es la red que comunica las administraciones europeas.",
+     "fuente": "Portal de Administración Electrónica"
     },
     {
      "texto": "Red SARA.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "SARA enlaza las redes de las administraciones públicas españolas y da acceso a los servicios comunes.",
+     "fuente": "Portal de Administración Electrónica"
     },
     {
      "texto": "Red NEREA.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "NEREA es una red de ámbito andaluz.",
+     "fuente": "Junta de Andalucía"
     },
     {
      "texto": "RESGAL.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
+     "explicacion": "No es la red común de las administraciones españolas.",
      "fuente": "Plantilla definitiva del INAP"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "SARA es la red española y TESTA, la europea. SARA se conecta con TESTA para intercambiar datos con otros países.",
+    "tabla": {
+     "columnas": [
+      "Red",
+      "Ámbito",
+      "Uso"
+     ],
+     "filas": [
+      [
+       "SARA",
+       "España",
+       "Conecta AGE, comunidades y entidades locales"
+      ],
+      [
+       "TESTA",
+       "Unión Europea",
+       "Conecta las administraciones europeas"
+      ],
+      [
+       "NEREA",
+       "Andalucía",
+       "Conecta administraciones andaluzas"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "SARA, de casa",
+      "texto": "TESTA, de la Unión."
+     }
+    ],
+    "nota": "SARA es la red; los servicios que circulan por ella, como la Plataforma de Intermediación o @firma, son otra cosa.",
+    "fuente": "Portal de Administración Electrónica"
+   }
   },
   {
    "id": "examen-gsi-2022-011",
@@ -1058,29 +1474,61 @@
     {
      "texto": "Veinticuatro meses para alcanzar su plena adecuación al ENS, incluidos aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Son 24 meses e incluyen a los contratistas privados.",
+     "fuente": "RD 311/2022, disp. transitoria única"
     },
     {
      "texto": "Veinticuatro meses para alcanzar su plena adecuación al ENS, a excepción de aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El plazo es correcto, pero los contratistas no quedan fuera.",
+     "fuente": "RD 311/2022, disp. transitoria única"
     },
     {
      "texto": "Dieciocho meses para alcanzar su plena adecuación al ENS, a excepción de aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Ni el plazo ni la excepción son correctos.",
+     "fuente": "RD 311/2022, disp. transitoria única"
     },
     {
      "texto": "Doce meses para alcanzar su plena adecuación al ENS, a excepción de aquellos de los que sean titulares los contratistas del sector privado en los términos señalados en el artículo 2.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Ni el plazo ni la excepción son correctos.",
+     "fuente": "RD 311/2022, disp. transitoria única"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "El ENS de 2022 dio 24 meses de adaptación a los sistemas que ya existían. Los nuevos debían cumplirlo desde el principio.",
+    "tabla": {
+     "titulo": "Adaptación al ENS",
+     "columnas": [
+      "Sistema",
+      "Plazo"
+     ],
+     "filas": [
+      [
+       "Ya existente al entrar en vigor",
+       "24 meses"
+      ],
+      [
+       "Nuevo",
+       "Desde su concepción"
+      ],
+      [
+       "De un contratista privado que presta servicio público",
+       "Igual: 24 meses si ya existía"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "24 para adaptarse, 24 para auditarse",
+      "texto": "los dos grandes plazos del ENS son de dos años."
+     }
+    ],
+    "nota": "el plazo terminó en mayo de 2024. Hoy todos los sistemas incluidos deben cumplir el RD 311/2022.",
+    "fuente": "RD 311/2022, art. 2 y disp. transitoria única",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+   }
   },
   {
    "id": "examen-gsi-2022-030",
@@ -1095,29 +1543,64 @@
     {
      "texto": "Al menos cada dieciocho meses, pudiendo extenderse durante seis meses adicionales cuando concurran impedimentos de fuerza mayor no imputables a la entidad titular del sistema o sistemas de información concernidos.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Ni la frecuencia ni la prórroga son correctas.",
+     "fuente": "RD 311/2022, art. 31"
     },
     {
      "texto": "Al menos cada dos años, sin posibilidad de extensión.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La frecuencia es correcta, pero sí hay prórroga.",
+     "fuente": "RD 311/2022, art. 31"
     },
     {
      "texto": "Al menos cada dos años, pudiendo extenderse durante tres meses cuando concurran impedimentos de fuerza mayor no imputables a la entidad titular del sistema o sistemas de información concernidos.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Cada dos años, con tres meses más por fuerza mayor.",
+     "fuente": "RD 311/2022, art. 31"
     },
     {
      "texto": "Al menos cada doce meses, pudiendo extenderse en periodos de seis meses, hasta un máximo de treinta y seis cuando concurran impedimentos de fuerza mayor no imputables a la entidad titular del sistema o sistemas de información concernidos.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Ni la frecuencia ni la prórroga son correctas.",
+     "fuente": "RD 311/2022, art. 31"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "La auditoría ordinaria va por calendario: cada dos años. La extraordinaria va por sucesos: cuando el sistema cambia de forma sustancial.",
+    "tabla": {
+     "columnas": [
+      "",
+      "Ordinaria",
+      "Extraordinaria"
+     ],
+     "filas": [
+      [
+       "Cuándo",
+       "Al menos cada 2 años",
+       "Con cambios sustanciales del sistema"
+      ],
+      [
+       "Prórroga",
+       "3 meses, por fuerza mayor",
+       "No procede"
+      ],
+      [
+       "Efecto",
+       "Cumple el ciclo",
+       "Reinicia el cómputo de los 2 años"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "2 y 3",
+      "texto": "dos años y tres meses de margen."
+     }
+    ],
+    "nota": "los sistemas de categoría básica pueden cumplir con una autoevaluación. En media y alta la auditoría es obligatoria.",
+    "fuente": "RD 311/2022, art. 31 y anexo III",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191"
+   }
   },
   {
    "id": "examen-gsi-2022-031",
@@ -3759,29 +4242,61 @@
     {
      "texto": "Comunicar a la Comisión Europea la lista de los operadores de servicios esenciales nacionales establecidos para cada sector y subsector e informar a los puntos de contacto único de otros Estados sobre la intención de identificación de un operador de servicios esenciales de otro Estado miembro que ofrezca servicios en España.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Es función del punto de contacto único.",
+     "fuente": "RD 43/2021, art. 5"
     },
     {
      "texto": "Comunicar oportunamente a la Comisión Nacional para la Protección de las Infraestructuras Críticas las actualizaciones derivadas de cambios de operadores en la provisión de servicios esenciales básicos, que activarán las correspondientes notificaciones de alta o baja como operadores con incidencia en la Defensa Nacional tanto a los propios operadores como a sus equipos de respuesta a incidentes de seguridad de referencia.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
+     "explicacion": "Es la incorrecta según la plantilla: esa comunicación no figura entre las funciones del punto de contacto único.",
      "fuente": "Plantilla definitiva del INAP"
     },
     {
      "texto": "Recabar de las autoridades competentes un informe anual sobre el tipo y número de incidentes comunicados, sus efectos en los servicios prestados o en otros servicios y su carácter nacional o transfronterizo dentro de la Unión Europea.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Es función del punto de contacto único.",
+     "fuente": "RD 43/2021, art. 5"
     },
     {
      "texto": "Elaborar un informe anual resumido sobre las notificaciones recibidas para remitir al grupo de cooperación antes del 15 de febrero de cada año y, posteriormente, a las autoridades competentes y a los equipos de respuesta a incidentes de seguridad de referencia, para su conocimiento.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Es función del punto de contacto único.",
+     "fuente": "RD 43/2021, art. 5"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "El Consejo de Seguridad Nacional es el punto de contacto único: mira hacia Europa y coordina hacia dentro. No supervisa a los operadores ni atiende los incidentes.",
+    "tabla": {
+     "titulo": "Quién hace qué",
+     "columnas": [
+      "Figura",
+      "Qué hace"
+     ],
+     "filas": [
+      [
+       "Punto de contacto único",
+       "Enlaza con la Comisión y con otros Estados"
+      ],
+      [
+       "Autoridad competente",
+       "Supervisa a los operadores"
+      ],
+      [
+       "CSIRT de referencia",
+       "Recibe y ayuda a gestionar los incidentes"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Contacto, control y ayuda",
+      "texto": "el Consejo contacta, la autoridad controla y el CSIRT ayuda."
+     }
+    ],
+    "nota": "esta norma viene de la Directiva NIS de 2016, ya derogada por la NIS2 (Directiva 2022/2555). Comprueba el estado de la transposición española antes del examen.",
+    "fuente": "RD 43/2021, art. 5, y RDL 12/2018",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2021-1192#a5"
+   }
   },
   {
    "id": "examen-gsi-2022-103",
@@ -3796,29 +4311,81 @@
     {
      "texto": "Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet.",
      "correcta": true,
-     "explicacion": "Correcta según la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Es la regla de apertura del Título X: los derechos valen igual en Internet.",
+     "fuente": "LO 3/2018, art. 79"
     },
     {
      "texto": "Los usuarios tienen derecho a la seguridad de las comunicaciones que transmitan y reciban a través de Internet, salvo en el caso en que éstas hubieran tenido lugar en un ámbito laboral, en cuyo caso el empresario ostentará el pleno derecho de acceso a dichas comunicaciones.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "El derecho a la seguridad digital no tiene esa excepción laboral.",
+     "fuente": "LO 3/2018, art. 82"
     },
     {
      "texto": "Los proveedores de servicios de Internet proporcionarán una oferta transparente de servicios en función de los condicionantes particulares técnicos y económicos.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "La oferta debe ser transparente y sin discriminación por motivos técnicos o económicos.",
+     "fuente": "LO 3/2018, art. 80"
     },
     {
      "texto": "En materia de educación digital, no será necesario que los planes de estudio de los títulos universitarios garanticen la formación en el uso y seguridad de los medios digitales y en la garantía de los derechos fundamentales en Internet, al presumirse que el alumnado ya accede a la formación con estas competencias adquiridas con anterioridad.",
      "correcta": false,
-     "explicacion": "No es la respuesta de la plantilla definitiva del INAP. Explicación pendiente.",
-     "fuente": "Plantilla definitiva del INAP"
+     "explicacion": "Los planes universitarios sí deben garantizar esa formación.",
+     "fuente": "LO 3/2018, art. 83"
     }
    ],
-   "nota": "Examen de septiembre de 2023: la normativa y las versiones pueden haber cambiado."
+   "teoria": {
+    "texto": "El Título X recoge los derechos digitales. Parte de una idea: lo que vale fuera de Internet vale dentro.",
+    "tabla": {
+     "titulo": "Artículos clave del Título X",
+     "columnas": [
+      "Derecho",
+      "Artículo"
+     ],
+     "filas": [
+      [
+       "Derechos en la era digital",
+       "79"
+      ],
+      [
+       "Neutralidad de Internet",
+       "80"
+      ],
+      [
+       "Acceso universal",
+       "81"
+      ],
+      [
+       "Seguridad digital",
+       "82"
+      ],
+      [
+       "Educación digital",
+       "83"
+      ],
+      [
+       "Intimidad y dispositivos en el trabajo",
+       "87"
+      ],
+      [
+       "Desconexión digital",
+       "88"
+      ]
+     ]
+    },
+    "trucos": [
+     {
+      "titulo": "Neutral",
+      "texto": "no se discrimina por motivos técnicos ni económicos."
+     },
+     {
+      "titulo": "Excepciones añadidas",
+      "texto": "si una opción empieza bien y acaba en «salvo», revísala."
+     }
+    ],
+    "nota": "en el trabajo, la empresa puede acceder a los dispositivos que entrega solo para controlar obligaciones laborales y garantizar su integridad, con criterios de uso fijados antes (art. 87).",
+    "fuente": "LO 3/2018, arts. 79 a 88",
+    "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+   }
   },
   {
    "id": "examen-gsi-2022-104",

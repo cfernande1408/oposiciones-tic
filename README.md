@@ -46,6 +46,8 @@ Cada pregunta lleva `tema` (número del programa de Madrid), `gsi` (tema de GSI,
 En `meta` se puede añadir:
 
 - `"oficial": true`: examen real completo. Se puede hacer entero, en 100 minutos y con las anuladas sustituidas por reservas.
+- `"ia": true`: preguntas generadas por IA. Salen con su etiqueta y en el filtro «Generadas por IA». Sin esta marca se consideran de examen real.
+- `"practicaDesde": "2027-01-04"`: hasta esa fecha el banco no entra en prácticas, solo se puede hacer como examen completo.
 - `"reservado": true`: se guarda para los simulacros finales y no sale en ningún otro test.
 
 `src/data/sesiones.json` define la «Sesión de hoy»: fecha, título y pasos (`test`, `examen`, `repaso` o `tarea`).

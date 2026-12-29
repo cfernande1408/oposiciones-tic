@@ -1,7 +1,8 @@
 {
   "meta": {
     "id": "madrid-distritos",
-    "titulo": "Distritos de Madrid: RO 6/2021 (preguntas propias)",
+    "titulo": "Distritos de Madrid: RO 6/2021",
+    "ia": true,
     "fuentes": [
       "https://www.bocm.es/boletin/CM_Orden_BOCM/2021/06/16/BOCM-20210616-62.PDF"
     ],

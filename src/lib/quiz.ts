@@ -37,6 +37,8 @@ export type Banco = {
   titulo: string;
   oficial: boolean; // examen real completo, se puede hacer entero
   reservado: boolean; // guardado para el final: no entra en tests ni en simulacros
+  ia: boolean; // preguntas generadas por IA; el resto son de exámenes reales
+  practicaDesde?: string; // AAAA-MM-DD: hasta entonces solo se puede hacer entero
   preguntas: Pregunta[];
 };
 
