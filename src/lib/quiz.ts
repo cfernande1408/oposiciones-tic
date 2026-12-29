@@ -43,6 +43,7 @@ export type Sesion = {
   fin: number | null;
   simulacro?: TipoSimulacro['id'];
   titulo?: string;
+  paso?: string; // paso de la sesión de hoy que se marca al terminar
 };
 
 export const LETRAS = ['a', 'b', 'c', 'd', 'e'];

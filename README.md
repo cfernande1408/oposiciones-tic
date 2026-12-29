@@ -48,6 +48,8 @@ En `meta` se puede añadir:
 - `"oficial": true`: examen real completo. Se puede hacer entero, en 100 minutos y con las anuladas sustituidas por reservas.
 - `"reservado": true`: se guarda para los simulacros finales y no sale en ningún otro test.
 
+`src/data/sesiones.json` define la «Sesión de hoy»: fecha, título y pasos (`test`, `examen`, `repaso` o `tarea`).
+
 Enlaces directos a un test: `?temas=I.8&n=10` (GSI) o `?temas=9,10&n=30` (Madrid).
 
 Los `id` deben ser únicos entre todos los bancos. `npm run check:preguntas` valida el formato.

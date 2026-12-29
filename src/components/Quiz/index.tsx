@@ -23,7 +23,9 @@ import {
   type Sesion,
   type Stats,
 } from '../../lib/quiz';
+import {marcarPaso} from '../../lib/sesiones';
 import ExplicacionGemini from './Gemini';
+import SesionHoy from './SesionHoy';
 import styles from './styles.module.css';
 
 const TODAS = BANCOS.flatMap((b) => b.preguntas);
@@ -36,6 +38,11 @@ export default function Quiz(): React.ReactElement {
   const [sesion, setSesion] = useState<Sesion | null>(null);
 
   useEffect(() => setStats(cargarStats()), []);
+
+  const pasoHecho = sesion?.fin != null ? sesion.paso : undefined;
+  useEffect(() => {
+    if (pasoHecho) marcarPaso(pasoHecho, true);
+  }, [pasoHecho]);
 
   const fase = !sesion ? 'config' : sesion.fin == null ? 'curso' : 'resultados';
   useEffect(() => {
@@ -173,6 +180,7 @@ function Configuracion({
 
   return (
     <section className={styles.panel} aria-labelledby="cfg-titulo">
+      {!desdeEnlace && <SesionHoy stats={stats} crear={nuevaSesion} onEmpezar={onEmpezar} />}
       <h1 id="cfg-titulo" className={styles.titulo}>
         Prepara un test
       </h1>

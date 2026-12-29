@@ -58,6 +58,15 @@ for (const f of ficheros) {
   console.log(`✓ ${f}: ${lista.length} preguntas`);
 }
 
+const sesiones = JSON.parse(readFileSync(new URL('../src/data/sesiones.json', import.meta.url), 'utf8'));
+for (const s of sesiones) {
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(s.fecha)) fallo('sesiones.json', `fecha no válida: ${s.fecha}`);
+  for (const p of s.pasos) {
+    if (!['test', 'examen', 'repaso', 'tarea'].includes(p.tipo)) fallo('sesiones.json', `${s.fecha}: tipo no válido ${p.tipo}`);
+    if (['test', 'examen'].includes(p.tipo) && !ficheros.includes(`${p.banco}.json`)) fallo('sesiones.json', `${s.fecha}: no existe el banco ${p.banco}`);
+  }
+}
+
 if (errores) {
   console.error(`\n${errores} errores.`);
   process.exit(1);

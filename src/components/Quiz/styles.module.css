@@ -997,3 +997,42 @@ button.opcionBoton:hover {
   text-decoration: underline;
   cursor: pointer;
 }
+
+.hoy {
+  border: 2px solid var(--tinta);
+  border-radius: 12px;
+  background: var(--tinta-fondo);
+  padding: 1.1rem 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.hoyTitulo {
+  font-size: 1.35rem;
+  margin-bottom: 0.35rem;
+}
+
+.hoyTema {
+  font-weight: 700;
+  margin-bottom: 0.1rem;
+}
+
+.pasos {
+  list-style: none;
+  padding: 0;
+  margin: 0.75rem 0;
+}
+
+.pasos li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--linea);
+}
+
+.pasoHecho span {
+  text-decoration: line-through;
+  color: var(--grafito-suave);
+}
